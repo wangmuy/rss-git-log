@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-11-26",
     "newestItemDate": "2026-11-26",
-    "itemCount": 41,
-    "generatedAt": "2026-11-28T16:58:39.984Z"
+    "itemCount": 45,
+    "generatedAt": "2026-11-29T07:41:46.576Z"
   },
   "items": [
     {
@@ -252,6 +252,30 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ0cnluaXRvLmFpJTJGYmxvZyUyRmVuY3J5cHRlZC1pbmZlcmVuY2UtdGVlcyU3Q2h0dHBzJTNBJTJGJTJGdHJ5bml0by5haSUyRmJsb2clMkZlbmNyeXB0ZWQtaW5mZXJlbmNlLXRlZXMlN0NUaGUlMjBDb21wcmVoZW5zaXZlJTIwR3VpZGUlMjB0byUyMEVuY3J5cHRlZCUyMEluZmVyZW5jZSUyMHdpdGglMjBUZWVzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA2NTAyMTclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAyNiUyME5vdiUyMDIwMjYlMjAwMSUzQTI4JTNBNDAlMjAlMkIwMDAw",
       "title": "The Comprehensive Guide to Encrypted Inference with Tees",
       "pubDate": "Thu, 26 Nov 2026 01:28:40 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-26-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzcGVjdHJ1bS5pZWVlLm9yZyUyRmhhaXItZHllLWVlZy1lbGVjdHJvZW5jZXBoYWxvZ3JhcGh5JTdDaHR0cHMlM0ElMkYlMkZzcGVjdHJ1bS5pZWVlLm9yZyUyRmhhaXItZHllLWVlZy1lbGVjdHJvZW5jZXBoYWxvZ3JhcGh5JTdDQ29uZHVjdGl2ZSUyMER5ZXMlMjBDb3VsZCUyMFR1cm4lMjBIYWlyJTIwaW50byUyMEVFRyUyMEVsZWN0cm9kZXMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDY1OTg0NCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDI2JTIwTm92JTIwMjAyNiUyMDIxJTNBMDglM0ExMiUyMCUyQjAwMDA",
+      "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+      "pubDate": "Thu, 26 Nov 2026 21:08:12 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-26-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZyaXNoaWdvb21hci5jb20lMkZwb3N0Z3Jlc3FsLTE5LXdoYXQtY2hhbmdlcy13aGVuLXlvdS11cGdyYWRlLWZyb20tMTglN0NodHRwcyUzQSUyRiUyRnJpc2hpZ29vbWFyLmNvbSUyRnBvc3RncmVzcWwtMTktd2hhdC1jaGFuZ2VzLXdoZW4teW91LXVwZ3JhZGUtZnJvbS0xOCU3Q1doYXQlMjBDaGFuZ2VzJTIwV2hlbiUyMFlvdSUyMFVwZ3JhZGUlMjBmcm9tJTIwUG9zdGdyZVNRTCUyMDE4JTIwdG8lMjAxOSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNjU4MDYzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMjYlMjBOb3YlMjAyMDI2JTIwMTglM0EyNSUzQTIxJTIwJTJCMDAwMA",
+      "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+      "pubDate": "Thu, 26 Nov 2026 18:25:21 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-26-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cudGhlYXRsYW50aWMuY29tJTJGdGVjaG5vbG9neSUyRjIwMjYlMkYxMCUyRm1lZXQtdGhlLXVwZ3JhZGUtaG9sZG91dHMlMkY2ODg4NzQlMkYlN0NodHRwcyUzQSUyRiUyRnd3dy50aGVhdGxhbnRpYy5jb20lMkZ0ZWNobm9sb2d5JTJGMjAyNiUyRjEwJTJGbWVldC10aGUtdXBncmFkZS1ob2xkb3V0cyUyRjY4ODg3NCUyRiU3Q1Blb3BsZSUyMHdobyUyMHJlZnVzZSUyMHRvJTIwbGV0JTIwdGhlaXIlMjBnYWRnZXRzJTIwZGllJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA2NTYzNTAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAyNiUyME5vdiUyMDIwMjYlMjAxNSUzQTM0JTNBMDYlMjAlMkIwMDAw",
+      "title": "People who refuse to let their gadgets die",
+      "pubDate": "Thu, 26 Nov 2026 15:34:06 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-26-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnZWUuY3Mub3N3ZWdvLmVkdSUyRmRsJTJGaHRtbCUyRm1hbGxvYy5odG1sJTdDaHR0cHMlM0ElMkYlMkZnZWUuY3Mub3N3ZWdvLmVkdSUyRmRsJTJGaHRtbCUyRm1hbGxvYy5odG1sJTdDRG91ZyUyMExlYSdzJTIwTWFsbG9jJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA2NTEyODklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAyNiUyME5vdiUyMDIwMjYlMjAwNCUzQTA3JTNBNDQlMjAlMkIwMDAw",
+      "title": "Doug Lea's Malloc",
+      "pubDate": "Thu, 26 Nov 2026 04:07:44 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-26-0.json"
     }
   ]
