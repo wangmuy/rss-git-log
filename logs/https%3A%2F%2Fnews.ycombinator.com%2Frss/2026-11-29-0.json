@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-11-29",
     "newestItemDate": "2026-11-29",
-    "itemCount": 9,
-    "generatedAt": "2026-11-29T07:41:46.576Z"
+    "itemCount": 22,
+    "generatedAt": "2026-11-29T16:59:32.808Z"
   },
   "items": [
     {
@@ -60,6 +60,84 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZyZW15LndhbmclMkZibG9nJTJGbHVhLXFsLmh0bWwlN0NodHRwcyUzQSUyRiUyRnJlbXkud2FuZyUyRmJsb2clMkZsdWEtcWwuaHRtbCU3Q0x1YSUyMGFzJTIwYSUyMFF1ZXJ5JTIwTGFuZ3VhZ2UlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDY4MzU2NSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDI5JTIwTm92JTIwMjAyNiUyMDAwJTNBMDklM0EwNiUyMCUyQjAwMDA",
       "title": "Lua as a Query Language",
       "pubDate": "Sun, 29 Nov 2026 00:09:06 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZlbGFkb3JiYWNoLmNvbSUyRndyaXRpbmclMkZyb2xsaW5nLXNodXR0ZXItbXVsdGlzcGVjdHJhbCUyRiU3Q2h0dHBzJTNBJTJGJTJGZWxhZG9yYmFjaC5jb20lMkZ3cml0aW5nJTJGcm9sbGluZy1zaHV0dGVyLW11bHRpc3BlY3RyYWwlMkYlN0NTcGVjdHJhbCUyMGltYWdpbmclMjB0aHJvdWdoJTIwdGltZSUyMCVFMiU4MCU5MyUyMEVsYWQlMjBPcmJhY2glN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDY4OTUyMyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDI5JTIwTm92JTIwMjAyNiUyMDE2JTNBMzclM0ExNSUyMCUyQjAwMDA",
+      "title": "Spectral imaging through time – Elad Orbach",
+      "pubDate": "Sun, 29 Nov 2026 16:37:15 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZiYmVuY2hvZmYuY29tJTJGcGFnZXMlMkZTYWxlc2ZvcmNlLmh0bWwlN0NodHRwcyUzQSUyRiUyRmJiZW5jaG9mZi5jb20lMkZwYWdlcyUyRlNhbGVzZm9yY2UuaHRtbCU3Q1NhbGVzZm9yY2UlM0ElMjBUdXJuaW5nJTIwYSUyMEZyZWVzY2FsZSUyMERldiUyMEJvYXJkJTIwaW50byUyMGElMjBNYWNpbnRvc2glN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDY4OTQ2OSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDI5JTIwTm92JTIwMjAyNiUyMDE2JTNBMzIlM0E1MiUyMCUyQjAwMDA",
+      "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+      "pubDate": "Sun, 29 Nov 2026 16:32:52 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0b3JyZW50ZnJlYWsuY29tJTJGbnZpZGlhLXNlZWRlZC1waXJhdGVkLWJvb2tzLWFuZC1zaGFyZWQtdGhlbS13aXRoLWFkb2JlLWF1dGhvcnMtYWxsZWdlJTJGJTdDaHR0cHMlM0ElMkYlMkZ0b3JyZW50ZnJlYWsuY29tJTJGbnZpZGlhLXNlZWRlZC1waXJhdGVkLWJvb2tzLWFuZC1zaGFyZWQtdGhlbS13aXRoLWFkb2JlLWF1dGhvcnMtYWxsZWdlJTJGJTdDTnZpZGlhJTIwU2VlZGVkJTIwUGlyYXRlZCUyMEJvb2tzJTIwYW5kJTIwU2hhcmVkJTIwVGhlbSUyMHdpdGglMjBBZG9iZSUyQyUyMEF1dGhvcnMlMjBBbGxlZ2UlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDY4OTM4OSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDI5JTIwTm92JTIwMjAyNiUyMDE2JTNBMjQlM0EyNyUyMCUyQjAwMDA",
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "pubDate": "Sun, 29 Nov 2026 16:24:27 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGc2N0cGxhYiUyRnVzcnNjdHAlN0NodHRwcyUzQSUyRiUyRmdpdGh1Yi5jb20lMkZzY3RwbGFiJTJGdXNyc2N0cCU3Q0ElMjBwb3J0YWJsZSUyMFNDVFAlMjB1c2VybGFuZCUyMHN0YWNrJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA2ODkwODMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyOSUyME5vdiUyMDIwMjYlMjAxNSUzQTUxJTNBNDElMjAlMkIwMDAw",
+      "title": "A portable SCTP userland stack",
+      "pubDate": "Sun, 29 Nov 2026 15:51:41 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuaGlydW5kby5pbyUyRmJsb2clMkZwZXJwbGV4aXR5LWFuZC1jbG91ZGZsYXJlLWRlY2lzaW9uLW1vZGVscy1jYXJyeS1jaGluYS1iaWFzJTdDaHR0cHMlM0ElMkYlMkZ3d3cuaGlydW5kby5pbyUyRmJsb2clMkZwZXJwbGV4aXR5LWFuZC1jbG91ZGZsYXJlLWRlY2lzaW9uLW1vZGVscy1jYXJyeS1jaGluYS1iaWFzJTdDUGVycGxleGl0eSUyMGFuZCUyMENsb3VkZmxhcmUlMjBEZWNpc2lvbiUyME1vZGVscyUyMENhcnJ5JTIwQ2hpbmElMjBCaWFzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA2ODg5MzQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyOSUyME5vdiUyMDIwMjYlMjAxNSUzQTM4JTNBMDIlMjAlMkIwMDAw",
+      "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
+      "pubDate": "Sun, 29 Nov 2026 15:38:02 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0d2l0dGVyLmNvbSUyRmNvbXBsZXhfbWF0aHMlMkZzdGF0dXMlMkYyMTI2ODY0NjE2NTM4MTY1NTgxJTdDaHR0cHMlM0ElMkYlMkZ0d2l0dGVyLmNvbSUyRmNvbXBsZXhfbWF0aHMlMkZzdGF0dXMlMkYyMTI2ODY0NjE2NTM4MTY1NTgxJTdDR29vZ2xlJTIwYWNjb3VudCUyMGJhbm5lZCUyMGR1ZSUyMHRvJTIwR2VtaW5pJTIwdXNhZ2UlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDY4Nzk3MyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDI5JTIwTm92JTIwMjAyNiUyMDE0JTNBMDElM0EwNyUyMCUyQjAwMDA",
+      "title": "Google account banned due to Gemini usage",
+      "pubDate": "Sun, 29 Nov 2026 14:01:07 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZwZXF1YWxucC5jb20lMkZwbnAlN0NodHRwcyUzQSUyRiUyRnBlcXVhbG5wLmNvbSUyRnBucCU3Q0Nyb3dkc291cmNpbmclMjBBSSUyMEFnZW50cyUyMHRvJTIwU29sdmUlMjBQJTIwRXF1YWxzJTIwTlAlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDY4NzgxNyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDI5JTIwTm92JTIwMjAyNiUyMDEzJTNBNDMlM0EwNCUyMCUyQjAwMDA",
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "pubDate": "Sun, 29 Nov 2026 13:43:04 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzaGtzcHIubW9iaSUyRmJsb2clMkYyMDI2JTJGMTElMkZ5b3VyLWZhbWlseS1zaG91bGQtaGF2ZS1hLXNoYXJlZC10d28tZmFjdG9yLWF1dGhlbnRpY2F0aW9uLWNvZGUlMkYlN0NodHRwcyUzQSUyRiUyRnNoa3Nwci5tb2JpJTJGYmxvZyUyRjIwMjYlMkYxMSUyRnlvdXItZmFtaWx5LXNob3VsZC1oYXZlLWEtc2hhcmVkLXR3by1mYWN0b3ItYXV0aGVudGljYXRpb24tY29kZSUyRiU3Q1lvdXIlMjBmYW1pbHklMjBzaG91bGQlMjBoYXZlJTIwYSUyMHNoYXJlZCUyMHR3by1mYWN0b3IlMjBhdXRoZW50aWNhdGlvbiUyMGNvZGUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDY4NzUzOCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDI5JTIwTm92JTIwMjAyNiUyMDEzJTNBMDIlM0EwMCUyMCUyQjAwMDA",
+      "title": "Your family should have a shared two-factor authentication code",
+      "pubDate": "Sun, 29 Nov 2026 13:02:00 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGYWJlZGVnbm8lMkZib3JsYW5kLXJlYm9ybiU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRmFiZWRlZ25vJTJGYm9ybGFuZC1yZWJvcm4lN0NCb3JsYW5kJ3MlMjBET1MlMjBjb21waWxlcnMlMkMlMjByZWJ1aWx0JTIwZnJvbSUyMHRoZWlyJTIwb3duJTIwYmluYXJpZXMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDY4NzQ0OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDI5JTIwTm92JTIwMjAyNiUyMDEyJTNBNTElM0EzOSUyMCUyQjAwMDA",
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "pubDate": "Sun, 29 Nov 2026 12:51:39 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkYW5pbGFmZS5jb20lMkZibG9nJTJGdmVyaWZpYWJsZV9sYW5ndWFnZSUyRiU3Q2h0dHBzJTNBJTJGJTJGZGFuaWxhZmUuY29tJTJGYmxvZyUyRnZlcmlmaWFibGVfbGFuZ3VhZ2UlMkYlN0NTbyUyMFlvdSUyMFdhbnQlMjB0byUyMEJ1aWxkJTIwYSUyME1haW5zdHJlYW0lMjBGb3JtYWxseSUyMFZlcmlmaWFibGUlMjBMYW5ndWFnZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNjg3MDE3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjklMjBOb3YlMjAyMDI2JTIwMTElM0EzNyUzQTI0JTIwJTJCMDAwMA",
+      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+      "pubDate": "Sun, 29 Nov 2026 11:37:24 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGZ29vZ2xlLWFudGlncmF2aXR5JTJGYW50aWdyYXZpdHktY2xpJTJGaXNzdWVzJTJGMTg5MCU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRmdvb2dsZS1hbnRpZ3Jhdml0eSUyRmFudGlncmF2aXR5LWNsaSUyRmlzc3VlcyUyRjE4OTAlN0NHb29nbGUlMjBBbnRpZ3Jhdml0eSUyMEFDUCUyMHVzaW5nJTIwJTIyY3VzdG9tLWFnZW50JTIyJTIwY29uc3VtZXMlMjA0eCUyMHF1b3RhJTIwcGVyJTIwdG9rZW4lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDY4NjY4OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDI5JTIwTm92JTIwMjAyNiUyMDEwJTNBNDYlM0EzMSUyMCUyQjAwMDA",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "pubDate": "Sun, 29 Nov 2026 10:46:31 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuc2hlbHRlcnB1Yi5jb20lMkZkb21lcyU3Q2h0dHBzJTNBJTJGJTJGd3d3LnNoZWx0ZXJwdWIuY29tJTJGZG9tZXMlN0NEb21lcyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNjg2NjAzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjklMjBOb3YlMjAyMDI2JTIwMTAlM0EyNyUzQTQ2JTIwJTJCMDAwMA",
+      "title": "Domes",
+      "pubDate": "Sun, 29 Nov 2026 10:27:46 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cCUzQSUyRiUyRnRlbGVjb20uY3NhaWwubWl0LmVkdSUyRmp1ZHktc2FtbWVsLmh0bWwlN0NodHRwJTNBJTJGJTJGdGVsZWNvbS5jc2FpbC5taXQuZWR1JTJGanVkeS1zYW1tZWwuaHRtbCU3Q0dldCUyMGElMjBDYWJsZSUyME1vZGVtJTIwR28lMjB0byUyMEphaWwlMjAoMTk5OSklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDY4NjA3OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDI5JTIwTm92JTIwMjAyNiUyMDA4JTNBMzclM0E0OSUyMCUyQjAwMDA",
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "pubDate": "Sun, 29 Nov 2026 08:37:49 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
     }
   ]

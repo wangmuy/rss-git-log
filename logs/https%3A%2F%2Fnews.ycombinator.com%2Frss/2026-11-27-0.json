@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-11-27",
     "newestItemDate": "2026-11-27",
-    "itemCount": 34,
-    "generatedAt": "2026-11-28T08:02:19.331Z"
+    "itemCount": 37,
+    "generatedAt": "2026-11-29T16:59:32.808Z"
   },
   "items": [
     {
@@ -210,6 +210,24 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuY2l0cm9lbmV0Lm9yZy51ayUyRm1pc2NlbGxhbmVvdXMlMkZoeWRyYXVsaWNzJTJGaHlkcmF1bGljcy0xLmh0bWwlN0NodHRwcyUzQSUyRiUyRnd3dy5jaXRyb2VuZXQub3JnLnVrJTJGbWlzY2VsbGFuZW91cyUyRmh5ZHJhdWxpY3MlMkZoeWRyYXVsaWNzLTEuaHRtbCU3Q0NpdHJvJUMzJUFCbiUyMEh5ZHJhdWxpYyUyMFN5c3RlbSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNjYyMzEzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMjclMjBOb3YlMjAyMDI2JTIwMDMlM0ExMCUzQTE5JTIwJTJCMDAwMA",
       "title": "Citroën Hydraulic System",
       "pubDate": "Fri, 27 Nov 2026 03:10:19 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-27-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuY2xhd2R0aW1lLmNvbSUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LmNsYXdkdGltZS5jb20lMkYlN0NTaG93JTIwSE4lM0ElMjBDbGF3ZFRpbWUlMkMlMjBhJTIwQ1VBJTIwYWdlbnQlMjBmb3IlMjBsb25nJTIwdGFza3MlMjB0aGF0JTIwRmFjZVRpbWVzJTIweW91JTIwd2hlbiUyMHN0dWNrJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA2NzA5NDAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAyNyUyME5vdiUyMDIwMjYlMjAxOSUzQTUyJTNBMDclMjAlMkIwMDAw",
+      "title": "Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck",
+      "pubDate": "Fri, 27 Nov 2026 19:52:07 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-27-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGQm9iQ2xhd2JsYXclMkZ0b3Jxd2F2ZSU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRkJvYkNsYXdibGF3JTJGdG9ycXdhdmUlN0NUb3Jxd2F2ZSUyMCVFMiU4MCU5MyUyME9wZW4tc291cmNlJTIwQyUyQiUyQjIwJTJGSlVDRSUyMHNwZWN0cmFsJTIwYXVkaW8lMjBlZGl0b3IlMjBhbmQlMjBEQVclMjAoQUdQTC0zLjApJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA2NjcxNTQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAyNyUyME5vdiUyMDIwMjYlMjAxNCUzQTEwJTNBMzclMjAlMkIwMDAw",
+      "title": "Torqwave – Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0)",
+      "pubDate": "Fri, 27 Nov 2026 14:10:37 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-27-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZoZWFsZXljb2Rlcy5jb20lMkZ0aGUtbWF0aC1iZWhpbmQtY291bnRlci1zdHJpa2Utc3VyZmluZyU3Q2h0dHBzJTNBJTJGJTJGaGVhbGV5Y29kZXMuY29tJTJGdGhlLW1hdGgtYmVoaW5kLWNvdW50ZXItc3RyaWtlLXN1cmZpbmclN0NUaGUlMjBNYXRoJTIwQmVoaW5kJTIwQ291bnRlci1TdHJpa2UlMjBTdXJmaW5nJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA2NjUzMzclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAyNyUyME5vdiUyMDIwMjYlMjAxMCUzQTQ3JTNBMjAlMjAlMkIwMDAw",
+      "title": "The Math Behind Counter-Strike Surfing",
+      "pubDate": "Fri, 27 Nov 2026 10:47:20 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-27-0.json"
     }
   ]
