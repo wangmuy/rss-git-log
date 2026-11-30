@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-11-29",
     "newestItemDate": "2026-11-29",
-    "itemCount": 22,
-    "generatedAt": "2026-11-29T16:59:32.808Z"
+    "itemCount": 36,
+    "generatedAt": "2026-11-30T08:41:42.075Z"
   },
   "items": [
     {
@@ -138,6 +138,90 @@
       "itemId": "aHR0cCUzQSUyRiUyRnRlbGVjb20uY3NhaWwubWl0LmVkdSUyRmp1ZHktc2FtbWVsLmh0bWwlN0NodHRwJTNBJTJGJTJGdGVsZWNvbS5jc2FpbC5taXQuZWR1JTJGanVkeS1zYW1tZWwuaHRtbCU3Q0dldCUyMGElMjBDYWJsZSUyME1vZGVtJTIwR28lMjB0byUyMEphaWwlMjAoMTk5OSklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDY4NjA3OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDI5JTIwTm92JTIwMjAyNiUyMDA4JTNBMzclM0E0OSUyMCUyQjAwMDA",
       "title": "Get a Cable Modem Go to Jail (1999)",
       "pubDate": "Sun, 29 Nov 2026 08:37:49 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZoZWFsdGguY2xldmVsYW5kY2xpbmljLm9yZyUyRm96ZW1waWMtYmFiaWVzJTdDaHR0cHMlM0ElMkYlMkZoZWFsdGguY2xldmVsYW5kY2xpbmljLm9yZyUyRm96ZW1waWMtYmFiaWVzJTdDT3plbXBpYyUyMGluZGlyZWN0bHklMjBib29zdHMlMjBmZXJ0aWxpdHklMkMlMjBjYXVzaW5nJTIwc3VycHJpc2UlMjBwcmVnbmFuY2llcyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNjkzNzAxJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjklMjBOb3YlMjAyMDI2JTIwMjMlM0E0MiUzQTQyJTIwJTJCMDAwMA",
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "pubDate": "Sun, 29 Nov 2026 23:42:42 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuam9zaHVhd29say5jb20lMkZ3cml0aW5nJTJGY2xhdWRlLWFuZC1pLWZvdW5kLWEtZHdhcmYtcGxhbmV0LWNhbmRpZGF0ZSU3Q2h0dHBzJTNBJTJGJTJGd3d3Lmpvc2h1YXdvbGsuY29tJTJGd3JpdGluZyUyRmNsYXVkZS1hbmQtaS1mb3VuZC1hLWR3YXJmLXBsYW5ldC1jYW5kaWRhdGUlN0NDbGF1ZGUlMjBhbmQlMjBJJTIwZm91bmQlMjBhJTIwZHdhcmYlMjBwbGFuZXQlMjBjYW5kaWRhdGUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDY5MzY0OSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDI5JTIwTm92JTIwMjAyNiUyMDIzJTNBMzklM0EzNyUyMCUyQjAwMDA",
+      "title": "Claude and I found a dwarf planet candidate",
+      "pubDate": "Sun, 29 Nov 2026 23:39:37 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmdpbmdlcmJlYXJkbWFuLmNvbSUyRjIwMjYlMkYxMSUyRjI5JTJGcG9ydGluZy1vbGQtbGxhbWFzb2Z0LWdhbWVzLXRvLWlvcyUyRiU3Q2h0dHBzJTNBJTJGJTJGYmxvZy5naW5nZXJiZWFyZG1hbi5jb20lMkYyMDI2JTJGMTElMkYyOSUyRnBvcnRpbmctb2xkLWxsYW1hc29mdC1nYW1lcy10by1pb3MlMkYlN0NQb3J0aW5nJTIwT2xkJTIwTGxhbWFzb2Z0JTIwR2FtZXMlMjB0byUyMGlPUyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNjkzNjMxJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjklMjBOb3YlMjAyMDI2JTIwMjMlM0EzNyUzQTQ5JTIwJTJCMDAwMA",
+      "title": "Porting Old Llamasoft Games to iOS",
+      "pubDate": "Sun, 29 Nov 2026 23:37:49 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZiaW9lbmdpbmVlci5vcmclMkZzaW11bGF0ZWQtbWFydGlhbi1jb25kaXRpb25zLXJlc2hhcGUtY3lhbm9iYWN0ZXJpYWwtZ3Jvd3RoLWFuZC1saXBpZC1tZXRhYm9saXNtLWZvci1zcGFjZS1taXNzaW9ucyUyRiU3Q2h0dHBzJTNBJTJGJTJGYmlvZW5naW5lZXIub3JnJTJGc2ltdWxhdGVkLW1hcnRpYW4tY29uZGl0aW9ucy1yZXNoYXBlLWN5YW5vYmFjdGVyaWFsLWdyb3d0aC1hbmQtbGlwaWQtbWV0YWJvbGlzbS1mb3Itc3BhY2UtbWlzc2lvbnMlMkYlN0NDeWFub2JhY3Rlcml1bSUyMGNhbiUyMGFkYXB0JTIwdG8lMjBzaW11bGF0ZWQlMjBNYXJ0aWFuJTIwY29uZGl0aW9ucyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNjkzNjIzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjklMjBOb3YlMjAyMDI2JTIwMjMlM0EzNiUzQTU0JTIwJTJCMDAwMA",
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "pubDate": "Sun, 29 Nov 2026 23:36:54 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZrdWRtaXRyeS5jb20lMkZhcnRpY2xlcyUyRnNlbGYtaG9zdGVkLXNvZnR3YXJlLWRldmVsb3BtZW50LWZhY3RvcnklMkYlN0NodHRwcyUzQSUyRiUyRmt1ZG1pdHJ5LmNvbSUyRmFydGljbGVzJTJGc2VsZi1ob3N0ZWQtc29mdHdhcmUtZGV2ZWxvcG1lbnQtZmFjdG9yeSUyRiU3Q1NlbGYtaG9zdGVkJTIwc29mdHdhcmUlMjBkZXZlbG9wbWVudCUyMGZhY3RvcnklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDY5MzYxNyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDI5JTIwTm92JTIwMjAyNiUyMDIzJTNBMzYlM0ExOSUyMCUyQjAwMDA",
+      "title": "Self-hosted software development factory",
+      "pubDate": "Sun, 29 Nov 2026 23:36:19 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZyYWRhci5jbG91ZGZsYXJlLmNvbSUyRnBvc3QtcXVhbnR1bSU3Q2h0dHBzJTNBJTJGJTJGcmFkYXIuY2xvdWRmbGFyZS5jb20lMkZwb3N0LXF1YW50dW0lN0NQb3N0LXF1YW50dW0lMjBlbmNyeXB0aW9uJTIwYWRvcHRpb24lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDY5MzU2OSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDI5JTIwTm92JTIwMjAyNiUyMDIzJTNBMzElM0E0OCUyMCUyQjAwMDA",
+      "title": "Post-quantum encryption adoption",
+      "pubDate": "Sun, 29 Nov 2026 23:31:48 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZiYW5uZWRmcm9tZ29vZ2xlLmNvbSUyRiU3Q2h0dHBzJTNBJTJGJTJGYmFubmVkZnJvbWdvb2dsZS5jb20lMkYlN0NCYW5uZWQlMjBmcm9tJTIwR29vZ2xlJTNGJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA2OTMzMTUlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyOSUyME5vdiUyMDIwMjYlMjAyMyUzQTAyJTNBMjclMjAlMkIwMDAw",
+      "title": "Banned from Google?",
+      "pubDate": "Sun, 29 Nov 2026 23:02:27 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0d2l0dGVyLmNvbSUyRkFuZHJld0N1cnJhbl8lMkZzdGF0dXMlMkYyMTI3MTI3ODczODAyOTExODY0JTdDaHR0cHMlM0ElMkYlMkZ0d2l0dGVyLmNvbSUyRkFuZHJld0N1cnJhbl8lMkZzdGF0dXMlMkYyMTI3MTI3ODczODAyOTExODY0JTdDQW50aHJvcGljJTIwaGFzJTIwbWFkZSUyMGElMjBtYWpvciUyMGJyZWFrdGhyb3VnaCUyMGluJTIwdGhlb3JldGljYWwlMjBjcnlwdGFuYWx5c2lzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA2OTE0NjYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyOSUyME5vdiUyMDIwMjYlMjAxOSUzQTU0JTNBMDIlMjAlMkIwMDAw",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "pubDate": "Sun, 29 Nov 2026 19:54:02 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuamFubmlzLmlvJTJGd2h5LWktY2FudC1zZWxsLXlvdS1hLWV1cjEtZW1haWwtaW5ib3glMkYlN0NodHRwcyUzQSUyRiUyRnd3dy5qYW5uaXMuaW8lMkZ3aHktaS1jYW50LXNlbGwteW91LWEtZXVyMS1lbWFpbC1pbmJveCUyRiU3Q1doeSUyMEklMjBjYW4ndCUyMHNlbGwlMjB5b3UlMjBhJTIwJUUyJTgyJUFDMSUyMGVtYWlsJTIwaW5ib3glN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDY5MDY4NSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDI5JTIwTm92JTIwMjAyNiUyMDE4JTNBMzUlM0EwMiUyMCUyQjAwMDA",
+      "title": "Why I can't sell you a €1 email inbox",
+      "pubDate": "Sun, 29 Nov 2026 18:35:02 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkeW5vbWlnaHQubmV0JTJGdGhhbmtzLTYlMkYlN0NodHRwcyUzQSUyRiUyRmR5bm9taWdodC5uZXQlMkZ0aGFua3MtNiUyRiU3Q1VuZGVycmF0ZWQlMjByZWFzb25zJTIwdG8lMjBiZSUyMHRoYW5rZnVsJTIwVkklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDY5MDQwNCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDI5JTIwTm92JTIwMjAyNiUyMDE4JTNBMDMlM0E0NyUyMCUyQjAwMDA",
+      "title": "Underrated reasons to be thankful VI",
+      "pubDate": "Sun, 29 Nov 2026 18:03:47 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZpZHctb25saW5lLmRlJTJGZW4lMkZuZXdzODgxNDUyJTdDaHR0cHMlM0ElMkYlMkZpZHctb25saW5lLmRlJTJGZW4lMkZuZXdzODgxNDUyJTdDTWljcm9wbGFzdGljcyUyMGluJTIwaG91c2Vob2xkJTIwZHVzdCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNjkwMjY3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjklMjBOb3YlMjAyMDI2JTIwMTclM0E0OCUzQTQyJTIwJTJCMDAwMA",
+      "title": "Microplastics in household dust",
+      "pubDate": "Sun, 29 Nov 2026 17:48:42 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuZXhwcmVzc3Zwbi5jb20lMkZyZXNlYXJjaCUyRjJiaWxsaW9uLWNyZWRlbnRpYWxzLWV4cG9zZWQlN0NodHRwcyUzQSUyRiUyRnd3dy5leHByZXNzdnBuLmNvbSUyRnJlc2VhcmNoJTJGMmJpbGxpb24tY3JlZGVudGlhbHMtZXhwb3NlZCU3Q05lYXJseSUyMDJCJTIwY3JlZGVudGlhbHMlMjBleHBvc2VkJTIwaW4lMjBhJTIwcHVibGljbHklMjBhY2Nlc3NpYmxlJTIwZGF0YWJhc2UlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDY5MDA0MyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDI5JTIwTm92JTIwMjAyNiUyMDE3JTNBMjYlM0EwOSUyMCUyQjAwMDA",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "pubDate": "Sun, 29 Nov 2026 17:26:09 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhcnhpdi5vcmclMkZhYnMlMkYyNjExLjI3NDI1JTdDaHR0cHMlM0ElMkYlMkZhcnhpdi5vcmclMkZhYnMlMkYyNjExLjI3NDI1JTdDVHJvamFuTWF4eGluZyUzQSUyME9uZS1zaG90dGluZyUyMFZMTSUyMGJhY2tkb29ycyUyMHdpdGglMjB3ZWlnaHQtc3BhY2UlMjBwcm9ncmFtbWluZyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNjg5OTAzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjklMjBOb3YlMjAyMDI2JTIwMTclM0ExMiUzQTAyJTIwJTJCMDAwMA",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "pubDate": "Sun, 29 Nov 2026 17:12:02 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZiZW5jYW5lLmNvbSUyRnBvc3RzJTJGMjAyNi0xMS0yNS1mYWlsb3Zlci1vZnRlbiUyRiU3Q2h0dHBzJTNBJTJGJTJGYmVuY2FuZS5jb20lMkZwb3N0cyUyRjIwMjYtMTEtMjUtZmFpbG92ZXItb2Z0ZW4lMkYlN0NJZiUyMHlvdSUyMHdhbnQlMjBmYWlsb3ZlciUyMHRvJTIwd29yayUyMHdlbGwlMkMlMjB1c2UlMjBpdCUyMG9mdGVuJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA2ODk4MTYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyOSUyME5vdiUyMDIwMjYlMjAxNyUzQTAyJTNBNTQlMjAlMkIwMDAw",
+      "title": "If you want failover to work well, use it often",
+      "pubDate": "Sun, 29 Nov 2026 17:02:54 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
     }
   ]

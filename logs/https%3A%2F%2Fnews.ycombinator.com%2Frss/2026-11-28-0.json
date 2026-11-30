@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-11-28",
     "newestItemDate": "2026-11-28",
-    "itemCount": 28,
-    "generatedAt": "2026-11-29T16:59:32.808Z"
+    "itemCount": 34,
+    "generatedAt": "2026-11-30T08:41:42.075Z"
   },
   "items": [
     {
@@ -174,6 +174,42 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZlY2xlY3RpY2xpZ2h0LmNvJTJGMjAyNiUyRjExJTJGMjglMkZkaXNrLXV0aWxpdHktbmVlZHMtbG92aW5nLWNhcmUtYW5kLWF0dGVudGlvbiUyRiU3Q2h0dHBzJTNBJTJGJTJGZWNsZWN0aWNsaWdodC5jbyUyRjIwMjYlMkYxMSUyRjI4JTJGZGlzay11dGlsaXR5LW5lZWRzLWxvdmluZy1jYXJlLWFuZC1hdHRlbnRpb24lMkYlN0NEaXNrJTIwVXRpbGl0eSUyMG5lZWRzJTIwbG92aW5nJTIwY2FyZSUyMGFuZCUyMGF0dGVudGlvbiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNjc4MTUzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU2F0JTJDJTIwMjglMjBOb3YlMjAyMDI2JTIwMTQlM0EzNyUzQTQ1JTIwJTJCMDAwMA",
       "title": "Disk Utility needs loving care and attention",
       "pubDate": "Sat, 28 Nov 2026 14:37:45 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ1bnN1bmcuYXJlc2x1bmEub3JnJTJGdGhpcy1tZXNzYWdlLWhhcy1iZWVuLW9uLXRoZS1zY3JlZW4tZm9yLWFsbW9zdC10d28taG91cnMtbm93JTJGJTdDaHR0cHMlM0ElMkYlMkZ1bnN1bmcuYXJlc2x1bmEub3JnJTJGdGhpcy1tZXNzYWdlLWhhcy1iZWVuLW9uLXRoZS1zY3JlZW4tZm9yLWFsbW9zdC10d28taG91cnMtbm93JTJGJTdDJTIyVGhpcyUyMG1lc3NhZ2UlMjBoYXMlMjBiZWVuJTIwb24lMjB0aGUlMjBzY3JlZW4lMjBmb3IlMjBhbG1vc3QlMjB0d28lMjBob3VycyUyMG5vdy4lMjIlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDY4MDg0MSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1NhdCUyQyUyMDI4JTIwTm92JTIwMjAyNiUyMDE4JTNBNTclM0E0NyUyMCUyQjAwMDA",
+      "title": "\"This message has been on the screen for almost two hours now.\"",
+      "pubDate": "Sat, 28 Nov 2026 18:57:47 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cucGVyY29uYS5jb20lMkZibG9nJTJGd2h5LW15c3FsLW9yLWlzLXNsb3dlci10aGFuLWluJTJGJTdDaHR0cHMlM0ElMkYlMkZ3d3cucGVyY29uYS5jb20lMkZibG9nJTJGd2h5LW15c3FsLW9yLWlzLXNsb3dlci10aGFuLWluJTJGJTdDV2h5JTIwTXlTUUwlMjBPUiUyMGlzJTIwc2xvd2VyJTIwdGhhbiUyMElOJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA2NzY5MDclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTYXQlMkMlMjAyOCUyME5vdiUyMDIwMjYlMjAxMiUzQTIxJTNBMzElMjAlMkIwMDAw",
+      "title": "Why MySQL OR is slower than IN",
+      "pubDate": "Sat, 28 Nov 2026 12:21:31 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjZXRyYTMuZ2l0aHViLmlvJTJGYmxvZyUyRnN0YXRlLW9mLWFsbG9jYXRvcnMtMjAyNi1maW5hbGx5LXN0YWJpbGlzZWQlMkYlN0NodHRwcyUzQSUyRiUyRmNldHJhMy5naXRodWIuaW8lMkZibG9nJTJGc3RhdGUtb2YtYWxsb2NhdG9ycy0yMDI2LWZpbmFsbHktc3RhYmlsaXNlZCUyRiU3Q1RoZSUyMHN0YXRlJTIwb2YlMjBSdXN0JTIwYWxsb2NhdG9ycyUyMGluJTIwMjAyNiUzQSUyMHN0YWJpbGlzZWQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDY3NjEzMCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1NhdCUyQyUyMDI4JTIwTm92JTIwMjAyNiUyMDA5JTNBNDIlM0EwOSUyMCUyQjAwMDA",
+      "title": "The state of Rust allocators in 2026: stabilised",
+      "pubDate": "Sat, 28 Nov 2026 09:42:09 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZyb2JlcnRib3kxOC5naXRodWIuaW8lMkZUb3JjaExlYW4tVmVyaWZpZWQtRXhhbXBsZXMlMkZ3ZWVrLTA5LWZsb2F0bGliLWJlbmNobWFya3MlMkYlN0NodHRwcyUzQSUyRiUyRnJvYmVydGJveTE4LmdpdGh1Yi5pbyUyRlRvcmNoTGVhbi1WZXJpZmllZC1FeGFtcGxlcyUyRndlZWstMDktZmxvYXRsaWItYmVuY2htYXJrcyUyRiU3Q1NvJTJDJTIwaG93JTIwZmFzdCUyMGlzJTIwbnVtZXJpY2FsJTIwY29tcHV0YXRpb24lMjBpbiUyMExlYW4lM0YlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDY3NTUyNiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1NhdCUyQyUyMDI4JTIwTm92JTIwMjAyNiUyMDA3JTNBMjglM0EzNiUyMCUyQjAwMDA",
+      "title": "So, how fast is numerical computation in Lean?",
+      "pubDate": "Sat, 28 Nov 2026 07:28:36 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtYXJpdGltZS1leGVjdXRpdmUuY29tJTJGYXJ0aWNsZSUyRmhpc3RvcmljLWdyZWF0LWxha2VzLWJ1bGtlci1zZXQtdG8tZGVwYXJ0LWZvci1ib25leWFyZCU3Q2h0dHBzJTNBJTJGJTJGbWFyaXRpbWUtZXhlY3V0aXZlLmNvbSUyRmFydGljbGUlMkZoaXN0b3JpYy1ncmVhdC1sYWtlcy1idWxrZXItc2V0LXRvLWRlcGFydC1mb3ItYm9uZXlhcmQlN0NIaXN0b3JpYyUyMEdyZWF0JTIwTGFrZXMlMjBCdWxrZXIlMjBEZXBhcnRzJTIwZm9yJTIwQm9uZXlhcmQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDY3MzM3NSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1NhdCUyQyUyMDI4JTIwTm92JTIwMjAyNiUyMDAxJTNBMDglM0EzMCUyMCUyQjAwMDA",
+      "title": "Historic Great Lakes Bulker Departs for Boneyard",
+      "pubDate": "Sat, 28 Nov 2026 01:08:30 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZoeXBlcnRpZXMub3JnJTJGbWFjaGluZSUyRmdhbWVzJTJGem9yayUyRiU3Q2h0dHBzJTNBJTJGJTJGaHlwZXJ0aWVzLm9yZyUyRm1hY2hpbmUlMkZnYW1lcyUyRnpvcmslMkYlN0NIYXBweSUyMDYwdGglMjBCaXJ0aGRheSUyMHRvJTIwUERQLTEwJTJDJTIwcnVubmluZyUyMElUUyUyMGFuZCUyMFpvcmslN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDY3MzA4MiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1NhdCUyQyUyMDI4JTIwTm92JTIwMjAyNiUyMDAwJTNBMjUlM0EwNiUyMCUyQjAwMDA",
+      "title": "Happy 60th Birthday to PDP-10, running ITS and Zork",
+      "pubDate": "Sat, 28 Nov 2026 00:25:06 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-28-0.json"
     }
   ]
