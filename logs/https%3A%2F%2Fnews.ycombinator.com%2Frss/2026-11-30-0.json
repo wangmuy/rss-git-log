@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-11-30",
     "newestItemDate": "2026-11-30",
-    "itemCount": 4,
-    "generatedAt": "2026-11-30T08:41:42.075Z"
+    "itemCount": 23,
+    "generatedAt": "2026-12-01T07:01:16.769Z"
   },
   "items": [
     {
@@ -30,6 +30,120 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ2aWRlb2NhcmR6LmNvbSUyRm5ld3olMkZudmlkaWEtcmVwb3J0ZWRseS1jdXRzLWdhbWluZy1ncHUtc3VwcGx5LWJ5LWFub3RoZXItMjAtMzAtZm9yLXE0JTdDaHR0cHMlM0ElMkYlMkZ2aWRlb2NhcmR6LmNvbSUyRm5ld3olMkZudmlkaWEtcmVwb3J0ZWRseS1jdXRzLWdhbWluZy1ncHUtc3VwcGx5LWJ5LWFub3RoZXItMjAtMzAtZm9yLXE0JTdDTnZpZGlhJTIwcmVwb3J0ZWRseSUyMGN1dHMlMjBnYW1pbmclMjBHUFUlMjBzdXBwbHklMjBieSUyMGFub3RoZXIlMjAyMC0zMCUyNSUyMGZvciUyMFE0JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA2OTQzMDQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAzMCUyME5vdiUyMDIwMjYlMjAwMCUzQTUzJTNBMjclMjAlMkIwMDAw",
       "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
       "pubDate": "Mon, 30 Nov 2026 00:53:27 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGYW50aHJvcGljcyUyRmZvcm1hbC1tYXRoJTJGYmxvYiUyRm1haW4lMkZsYXR0aWNlcyUyRnBhcGVycyUyRjAxLXF1YXNpLXBvbHlub21pYWwtcXVhbnR1bS1hbGdvcml0aG1zLnBkZiU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRmFudGhyb3BpY3MlMkZmb3JtYWwtbWF0aCUyRmJsb2IlMkZtYWluJTJGbGF0dGljZXMlMkZwYXBlcnMlMkYwMS1xdWFzaS1wb2x5bm9taWFsLXF1YW50dW0tYWxnb3JpdGhtcy5wZGYlN0NHYWxhY3RpYyUyMHF1YXNpLXBvbHlub21pYWwlMjBxdWFudHVtJTIwYWxnb3JpdGhtcyUyMGZvciUyMGludGVncmFsJTIwYW5kJTIwbW9kdWxlJTIwbGF0dGljZXMlMjAlNUJwZGYlNUQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDcwNzkwNCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDMwJTIwTm92JTIwMjAyNiUyMDIzJTNBMDAlM0E0MiUyMCUyQjAwMDA",
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "pubDate": "Mon, 30 Nov 2026 23:00:42 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtZWRpYTRrLnBhZ2VzLmRldiUyRmJlc3QtYnV5LXdpbGwtb2ZmaWNpYWxseS1zZWxsLXBoeXNpY2FsLW1lZGlhLWluLXN0b3Jlcy1hZ2FpbiUyRiU3Q2h0dHBzJTNBJTJGJTJGbWVkaWE0ay5wYWdlcy5kZXYlMkZiZXN0LWJ1eS13aWxsLW9mZmljaWFsbHktc2VsbC1waHlzaWNhbC1tZWRpYS1pbi1zdG9yZXMtYWdhaW4lMkYlN0NCZXN0JTIwQnV5JTIwd2lsbCUyMG9mZmljaWFsbHklMjBzZWxsJTIwcGh5c2ljYWwlMjBtZWRpYSUyMGluJTIwc3RvcmVzJTIwYWdhaW4lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDcwNzg2NiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDMwJTIwTm92JTIwMjAyNiUyMDIyJTNBNTglM0EyNiUyMCUyQjAwMDA",
+      "title": "Best Buy will officially sell physical media in stores again",
+      "pubDate": "Mon, 30 Nov 2026 22:58:26 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjaXJnLm9yZyUyRnN0YXRlbWVudHMlMkYxJTJGJTdDaHR0cHMlM0ElMkYlMkZjaXJnLm9yZyUyRnN0YXRlbWVudHMlMkYxJTJGJTdDSW5pdGlhbCUyMEFzc2Vzc21lbnQlMjBvZiUyMEFudGhyb3BpYydzJTIwRmluZGluZ3MlMjBvbiUyMExhdHRpY2UlMjBDcnlwdG9ncmFwaHklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDcwNzgzNCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDMwJTIwTm92JTIwMjAyNiUyMDIyJTNBNTUlM0EzMiUyMCUyQjAwMDA",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "pubDate": "Mon, 30 Nov 2026 22:55:32 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZiZWwuYmVsZm9ydGxhYnMuY29tJTJGJTdDaHR0cHMlM0ElMkYlMkZiZWwuYmVsZm9ydGxhYnMuY29tJTJGJTdDSG9tb21vcnBoaWMlMjBlbmNyeXB0ZWQlMjBMbGFtYSUyMDMuMSUyMDhCJTIwYXQlMjAxLjclMjB0b2tlbnMlMjBwZXIlMjBzZWNvbmQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDcwNzQ5MCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDMwJTIwTm92JTIwMjAyNiUyMDIyJTNBMjclM0ExOSUyMCUyQjAwMDA",
+      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+      "pubDate": "Mon, 30 Nov 2026 22:27:19 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZpdGFsaWFjaXYuaXQlMkYlN0NodHRwcyUzQSUyRiUyRml0YWxpYWNpdi5pdCUyRiU3Q0l0YWxpYUNpdiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzA3MzYzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMzAlMjBOb3YlMjAyMDI2JTIwMjIlM0ExOCUzQTQ4JTIwJTJCMDAwMA",
+      "title": "ItaliaCiv",
+      "pubDate": "Mon, 30 Nov 2026 22:18:48 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZsZW1pcmUubWUlMkZibG9nJTJGMjAyNiUyRjExJTJGMzAlMkZ3cml0aW5nLWEtcGFwZXItaXMtbm8tbG9uZ2VyLWEtc2lnbmFsJTJGJTdDaHR0cHMlM0ElMkYlMkZsZW1pcmUubWUlMkZibG9nJTJGMjAyNiUyRjExJTJGMzAlMkZ3cml0aW5nLWEtcGFwZXItaXMtbm8tbG9uZ2VyLWEtc2lnbmFsJTJGJTdDV3JpdGluZyUyMGElMjBwYXBlciUyMGlzJTIwbm8lMjBsb25nZXIlMjBhJTIwc2lnbmFsJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3MDY2MzUlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAzMCUyME5vdiUyMDIwMjYlMjAyMSUzQTI3JTNBMTMlMjAlMkIwMDAw",
+      "title": "Writing a paper is no longer a signal",
+      "pubDate": "Mon, 30 Nov 2026 21:27:13 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ1c2Iyc2hlbGwuY29tJTJGJTdDaHR0cHMlM0ElMkYlMkZ1c2Iyc2hlbGwuY29tJTJGJTdDVXNiMnNoZWxsJTNBJTIwUm9vdCUyMG9uJTIwTGludXglMjBmcm9tJTIwYSUyMFVTQiUyMFBsdWctSW4lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDcwNjYxNCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDMwJTIwTm92JTIwMjAyNiUyMDIxJTNBMjYlM0EwNCUyMCUyQjAwMDA",
+      "title": "Usb2shell: Root on Linux from a USB Plug-In",
+      "pubDate": "Mon, 30 Nov 2026 21:26:04 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuY3Jvd2RncHQubmV0JTJGJTdDaHR0cHMlM0ElMkYlMkZ3d3cuY3Jvd2RncHQubmV0JTJGJTdDQ3Jvd2RHUFQlMjAlRTIlODAlOTMlMjBBJTIwQ29sbGFib3JhdGl2ZWx5JTIwVHJhaW5lZCUyMEFJJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3MDUxMzYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAzMCUyME5vdiUyMDIwMjYlMjAxOSUzQTQ4JTNBMDElMjAlMkIwMDAw",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "pubDate": "Mon, 30 Nov 2026 19:48:01 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkZXZpY2VkYXcuZ2l0aHViLmlvJTJGJTdDaHR0cHMlM0ElMkYlMkZkZXZpY2VkYXcuZ2l0aHViLmlvJTJGJTdDU2hvdyUyMEhOJTNBJTIwRGV2aWNlJTJDJTIwYSUyMGZyZWUlMjBvcGVuLXNvdXJjZSUyMERBVyUyMGZvciUyME1hYyUyQyUyMFdpbmRvd3MlMjBhbmQlMjBMaW51eCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzA0NTk1JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMzAlMjBOb3YlMjAyMDI2JTIwMTklM0ExOCUzQTE0JTIwJTJCMDAwMA",
+      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+      "pubDate": "Mon, 30 Nov 2026 19:18:14 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXRmbGl4dGVjaGJsb2cuY29tJTJGaG93LW5ldGZsaXgtdHVybnMtbG93LWZpZGVsaXR5LW1lZGlhLWludG8tcHJvZHVjdGlvbi1ncmFkZS1oZHItd2l0aC1nbG93bmV0LWExM2I4YjFhZThkYSU3Q2h0dHBzJTNBJTJGJTJGbmV0ZmxpeHRlY2hibG9nLmNvbSUyRmhvdy1uZXRmbGl4LXR1cm5zLWxvdy1maWRlbGl0eS1tZWRpYS1pbnRvLXByb2R1Y3Rpb24tZ3JhZGUtaGRyLXdpdGgtZ2xvd25ldC1hMTNiOGIxYWU4ZGElN0NOZXRmbGl4JTIwdHVybnMlMjBsb3ctZmlkZWxpdHklMjBtZWRpYSUyMGludG8lMjBwcm9kdWN0aW9uLWdyYWRlJTIwSERSJTIwd2l0aCUyMEdsb3dOZXQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDcwNDE4NCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDMwJTIwTm92JTIwMjAyNiUyMDE4JTNBNTYlM0EzNyUyMCUyQjAwMDA",
+      "title": "Netflix turns low-fidelity media into production-grade HDR with GlowNet",
+      "pubDate": "Mon, 30 Nov 2026 18:56:37 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZvcGVuYWkuY29tJTJGaW5kZXglMkZwZW9wbGUtbXVzdC1yZW1haW4taW4tY29udHJvbC1vZi10aGUtZnV0dXJlJTJGJTdDaHR0cHMlM0ElMkYlMkZvcGVuYWkuY29tJTJGaW5kZXglMkZwZW9wbGUtbXVzdC1yZW1haW4taW4tY29udHJvbC1vZi10aGUtZnV0dXJlJTJGJTdDUGVvcGxlJTIwbXVzdCUyMHJlbWFpbiUyMGluJTIwY29udHJvbCUyMG9mJTIwdGhlJTIwZnV0dXJlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3MDQwNjMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAzMCUyME5vdiUyMDIwMjYlMjAxOCUzQTQ5JTNBMDYlMjAlMkIwMDAw",
+      "title": "People must remain in control of the future",
+      "pubDate": "Mon, 30 Nov 2026 18:49:06 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjYXJlZXJzYXRkb29yZGFzaC5jb20lMkZibG9nJTJGaG93LWRvb3JkYXNoLXJlZHVjZWQtbGxtLXNlYXJjaC1jb3N0cy1ieS05OC13aXRob3V0LWxvc2luZy1hY2N1cmFjeSUyRiU3Q2h0dHBzJTNBJTJGJTJGY2FyZWVyc2F0ZG9vcmRhc2guY29tJTJGYmxvZyUyRmhvdy1kb29yZGFzaC1yZWR1Y2VkLWxsbS1zZWFyY2gtY29zdHMtYnktOTgtd2l0aG91dC1sb3NpbmctYWNjdXJhY3klMkYlN0NEb29yRGFzaCUyMHJlZHVjZWQlMjBMTE0lMjBzZWFyY2glMjBjb3N0cyUyMGJ5JTIwOTglMjUlMjB3aXRob3V0JTIwbG9zaW5nJTIwYWNjdXJhY3klN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDcwMzU2MyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDMwJTIwTm92JTIwMjAyNiUyMDE4JTNBMTElM0E0NSUyMCUyQjAwMDA",
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "pubDate": "Mon, 30 Nov 2026 18:11:45 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzbGV0dGVyLm1hYXJ0ZW5ncm9vdGVuZG9yc3QuY29tJTJGcCUyRmEtdmlzdWFsLWd1aWRlLXRvLWFnZW50LWhhcm5lc3NlcyU3Q2h0dHBzJTNBJTJGJTJGbmV3c2xldHRlci5tYWFydGVuZ3Jvb3RlbmRvcnN0LmNvbSUyRnAlMkZhLXZpc3VhbC1ndWlkZS10by1hZ2VudC1oYXJuZXNzZXMlN0NBJTIwVmlzdWFsJTIwR3VpZGUlMjB0byUyMEFnZW50JTIwSGFybmVzc2VzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3MDIxNzElMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAzMCUyME5vdiUyMDIwMjYlMjAxNiUzQTQ1JTNBMTclMjAlMkIwMDAw",
+      "title": "A Visual Guide to Agent Harnesses",
+      "pubDate": "Mon, 30 Nov 2026 16:45:17 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjbGF1ZGUuY29tJTJGcmVzb3VyY2VzJTJGYXJ0aWNsZXMlMkZjbGF1ZGUtbXl0aG9zLTUtMi1pbi1hd3MtZ292Y2xvdWQlN0NodHRwcyUzQSUyRiUyRmNsYXVkZS5jb20lMkZyZXNvdXJjZXMlMkZhcnRpY2xlcyUyRmNsYXVkZS1teXRob3MtNS0yLWluLWF3cy1nb3ZjbG91ZCU3Q1VTJTIwcHVibGljJTIwc2VjdG9yJTIwY3liZXJkZWZlbmRlcnMlMjBjYW4lMjBmaW5kJTIwdnVsbmVyYWJpbGl0aWVzJTIwd2l0aCUyME15dGhvcyUyMGluJTIwR292Q2xvdWQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDcwMTQzMCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDMwJTIwTm92JTIwMjAyNiUyMDE1JTNBNTIlM0EwNSUyMCUyQjAwMDA",
+      "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+      "pubDate": "Mon, 30 Nov 2026 15:52:05 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkYXJpb2Ftb2RlaS5jb20lMkZwb3N0JTJGd2UtbXVzdC1wYWNlLXRoZS1mcm9udGllci1wYXJ0LTIlN0NodHRwcyUzQSUyRiUyRmRhcmlvYW1vZGVpLmNvbSUyRnBvc3QlMkZ3ZS1tdXN0LXBhY2UtdGhlLWZyb250aWVyLXBhcnQtMiU3Q1dlJTIwTXVzdCUyMFBhY2UlMjB0aGUlMjBGcm9udGllciUyQyUyMFBhcnQlMjAyJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA2OTk2MDklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAzMCUyME5vdiUyMDIwMjYlMjAxMyUzQTM1JTNBNTIlMjAlMkIwMDAw",
+      "title": "We Must Pace the Frontier, Part 2",
+      "pubDate": "Mon, 30 Nov 2026 13:35:52 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuY2RuNzcuY29tJTJGYmxvZyUyRmRlYnVnZ2luZy1uZ2lueC1saW51eC1jb250cmlidXRpb24lN0NodHRwcyUzQSUyRiUyRnd3dy5jZG43Ny5jb20lMkZibG9nJTJGZGVidWdnaW5nLW5naW54LWxpbnV4LWNvbnRyaWJ1dGlvbiU3Q1VuY292ZXJpbmclMjBIaWRkZW4lMjBUQ1AlMjBUaHJvdHRsaW5nJTIwaW4lMjB0aGUlMjBMaW51eCUyMEtlcm5lbCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNjk5MzkxJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMzAlMjBOb3YlMjAyMDI2JTIwMTMlM0ExNSUzQTMyJTIwJTJCMDAwMA",
+      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "pubDate": "Mon, 30 Nov 2026 13:15:32 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGUXVpeGlBSSUyRm52ZHJpdmVyJTdDaHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGUXVpeGlBSSUyRm52ZHJpdmVyJTdDTnZkcml2ZXIlMjBpcyUyMGElMjBjbGVhbi1yb29tJTJDJTIwb3Blbi1zb3VyY2UlMjBSdXN0JTIwTGludXglMjBrZXJuZWwlMjBkcml2ZXIlMjBmb3IlMjBOdmlkaWElMjBHUFVzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA2OTg5MDMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAzMCUyME5vdiUyMDIwMjYlMjAxMiUzQTI0JTNBNDclMjAlMkIwMDAw",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "pubDate": "Mon, 30 Nov 2026 12:24:47 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYmJjLmNvLnVrJTJGbmV3cyUyRmFydGljbGVzJTJGYzU0Z256M3I4bWwybyU3Q2h0dHBzJTNBJTJGJTJGd3d3LmJiYy5jby51ayUyRm5ld3MlMkZhcnRpY2xlcyUyRmM1NGduejNyOG1sMm8lN0MnVHJlbWVuZG91cyclMjBzaWdodCUyMG9mJTIwYmlyZCUyMDEwNiUyMG1pbGVzJTIwZnJvbSUyMGhvbWUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDY5NzEwNiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDMwJTIwTm92JTIwMjAyNiUyMDA4JTNBMTElM0EwMCUyMCUyQjAwMDA",
+      "title": "'Tremendous' sight of bird 106 miles from home",
+      "pubDate": "Mon, 30 Nov 2026 08:11:00 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZsaW9yc2luYWkuZ2l0aHViLmlvJTJGbWF0aGVtYXRpY3MlMkYyMDI2JTJGMTElMkYyOCUyRmdyYXBoLWNvbXB1dGF0aW9uLmh0bWwlN0NodHRwcyUzQSUyRiUyRmxpb3JzaW5haS5naXRodWIuaW8lMkZtYXRoZW1hdGljcyUyRjIwMjYlMkYxMSUyRjI4JTJGZ3JhcGgtY29tcHV0YXRpb24uaHRtbCU3Q05vdGVzJTIwb24lMjB0aGUlMjBNYXJ0aW5lei1SdWVkYSUyMFBvbHlnb24lMjBDbGlwcGluZyUyMEFsZ29yaXRobSUzQSUyMFNlZ21lbnRzJTIwdG8lMjBQYXRocyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNjk2NjYyJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMzAlMjBOb3YlMjAyMDI2JTIwMDclM0ExMiUzQTU5JTIwJTJCMDAwMA",
+      "title": "Notes on the Martinez-Rueda Polygon Clipping Algorithm: Segments to Paths",
+      "pubDate": "Mon, 30 Nov 2026 07:12:59 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-30-0.json"
     }
   ]

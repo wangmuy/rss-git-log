@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-11-29",
     "newestItemDate": "2026-11-29",
-    "itemCount": 36,
-    "generatedAt": "2026-11-30T08:41:42.075Z"
+    "itemCount": 39,
+    "generatedAt": "2026-12-01T07:01:16.769Z"
   },
   "items": [
     {
@@ -222,6 +222,24 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZiZW5jYW5lLmNvbSUyRnBvc3RzJTJGMjAyNi0xMS0yNS1mYWlsb3Zlci1vZnRlbiUyRiU3Q2h0dHBzJTNBJTJGJTJGYmVuY2FuZS5jb20lMkZwb3N0cyUyRjIwMjYtMTEtMjUtZmFpbG92ZXItb2Z0ZW4lMkYlN0NJZiUyMHlvdSUyMHdhbnQlMjBmYWlsb3ZlciUyMHRvJTIwd29yayUyMHdlbGwlMkMlMjB1c2UlMjBpdCUyMG9mdGVuJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA2ODk4MTYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyOSUyME5vdiUyMDIwMjYlMjAxNyUzQTAyJTNBNTQlMjAlMkIwMDAw",
       "title": "If you want failover to work well, use it often",
       "pubDate": "Sun, 29 Nov 2026 17:02:54 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZoYXNlbi5kZXYlMkZmcmFjdGFsLWNsdXN0ZXIlMkYlN0NodHRwcyUzQSUyRiUyRmhhc2VuLmRldiUyRmZyYWN0YWwtY2x1c3RlciUyRiU3Q0ZyYWN0YWwlMjBDbHVzdGVyJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA2ODcwMzYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyOSUyME5vdiUyMDIwMjYlMjAxMSUzQTQxJTNBMjAlMjAlMkIwMDAw",
+      "title": "Fractal Cluster",
+      "pubDate": "Sun, 29 Nov 2026 11:41:20 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cudGhla3Jlbm92Zm91bmRhdGlvbi5vcmclMkZrcmVub3YxMDAlMkZoYW5kLXBsYW5lcyU3Q2h0dHBzJTNBJTJGJTJGd3d3LnRoZWtyZW5vdmZvdW5kYXRpb24ub3JnJTJGa3Jlbm92MTAwJTJGaGFuZC1wbGFuZXMlN0NLcmVub3YncyUyMEhhbmQlMjBQbGFuZXMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDY4NjczNyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDI5JTIwTm92JTIwMjAyNiUyMDEwJTNBNTclM0EwNiUyMCUyQjAwMDA",
+      "title": "Krenov's Hand Planes",
+      "pubDate": "Sun, 29 Nov 2026 10:57:06 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGVGgwcmdhbCUyRnNhdG11eCU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRlRoMHJnYWwlMkZzYXRtdXglN0NTYXRtdXglM0ElMjAzLjZ4JTIwZmFzdGVyJTIwaW5mbGlnaHQlMjBXaS1GaSUyMHZpYSUyMEJCUiUyMFRDUCUyMG11bHRpcGxleGluZyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNjg2NDIyJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjklMjBOb3YlMjAyMDI2JTIwMDklM0E1MCUzQTE2JTIwJTJCMDAwMA",
+      "title": "Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing",
+      "pubDate": "Sun, 29 Nov 2026 09:50:16 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-29-0.json"
     }
   ]
