@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-11-30",
     "newestItemDate": "2026-11-30",
-    "itemCount": 23,
-    "generatedAt": "2026-12-01T07:01:16.769Z"
+    "itemCount": 27,
+    "generatedAt": "2026-12-02T05:53:58.207Z"
   },
   "items": [
     {
@@ -144,6 +144,30 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZsaW9yc2luYWkuZ2l0aHViLmlvJTJGbWF0aGVtYXRpY3MlMkYyMDI2JTJGMTElMkYyOCUyRmdyYXBoLWNvbXB1dGF0aW9uLmh0bWwlN0NodHRwcyUzQSUyRiUyRmxpb3JzaW5haS5naXRodWIuaW8lMkZtYXRoZW1hdGljcyUyRjIwMjYlMkYxMSUyRjI4JTJGZ3JhcGgtY29tcHV0YXRpb24uaHRtbCU3Q05vdGVzJTIwb24lMjB0aGUlMjBNYXJ0aW5lei1SdWVkYSUyMFBvbHlnb24lMjBDbGlwcGluZyUyMEFsZ29yaXRobSUzQSUyMFNlZ21lbnRzJTIwdG8lMjBQYXRocyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNjk2NjYyJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMzAlMjBOb3YlMjAyMDI2JTIwMDclM0ExMiUzQTU5JTIwJTJCMDAwMA",
       "title": "Notes on the Martinez-Rueda Polygon Clipping Algorithm: Segments to Paths",
       "pubDate": "Mon, 30 Nov 2026 07:12:59 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhbWJyb29rLmNvbSUyRm9mZnJhbmdlJTJGY3JvcHMlMkZjeWNsb3Nwb3JhLWZvcmV2ZXIlN0NodHRwcyUzQSUyRiUyRmFtYnJvb2suY29tJTJGb2ZmcmFuZ2UlMkZjcm9wcyUyRmN5Y2xvc3BvcmEtZm9yZXZlciU3Q0N5Y2xvc3BvcmElMjBGb3JldmVyJTNGJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA2OTg4NjAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAzMCUyME5vdiUyMDIwMjYlMjAxMiUzQTIwJTNBMDglMjAlMkIwMDAw",
+      "title": "Cyclospora Forever?",
+      "pubDate": "Mon, 30 Nov 2026 12:20:08 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhZHZlbnRvZmNvZGUuY29tJTJGJTdDaHR0cHMlM0ElMkYlMkZhZHZlbnRvZmNvZGUuY29tJTJGJTdDQWR2ZW50JTIwb2YlMjBDb2RlJTIwMjAyNiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNjk4NzE3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMzAlMjBOb3YlMjAyMDI2JTIwMTElM0E1MiUzQTUwJTIwJTJCMDAwMA",
+      "title": "Advent of Code 2026",
+      "pubDate": "Mon, 30 Nov 2026 11:52:50 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhd3MuYW1hem9uLmNvbSUyRmFib3V0LWF3cyUyRndoYXRzLW5ldyUyRjIwMjYlMkYxMSUyRmFtYXpvbi1zMy1zdXBwb3J0cy1yZWFkaW5nLXBhcnRzLW11bHRpcGFydC11cGxvYWRzJTJGJTdDaHR0cHMlM0ElMkYlMkZhd3MuYW1hem9uLmNvbSUyRmFib3V0LWF3cyUyRndoYXRzLW5ldyUyRjIwMjYlMkYxMSUyRmFtYXpvbi1zMy1zdXBwb3J0cy1yZWFkaW5nLXBhcnRzLW11bHRpcGFydC11cGxvYWRzJTJGJTdDQW1hem9uJTIwUzMlMjBub3clMjBzdXBwb3J0cyUyMHJlYWRpbmclMjBwYXJ0cyUyMG9mJTIwbXVsdGlwYXJ0JTIwdXBsb2FkcyUyMGluJTIwcHJvZ3Jlc3MlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDY5NTc0MCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDMwJTIwTm92JTIwMjAyNiUyMDA0JTNBMjUlM0EyNSUyMCUyQjAwMDA",
+      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+      "pubDate": "Mon, 30 Nov 2026 04:25:25 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLmFydG5ldC5jb20lMkZtYXJrZXQlMkZzby15b3UtanVzdC1ib3VnaHQtYS00NTAtbWlsbGlvbi1kYS12aW5jaS1ub3ctd2hhdC0xMTU2MjY4JTdDaHR0cHMlM0ElMkYlMkZuZXdzLmFydG5ldC5jb20lMkZtYXJrZXQlMkZzby15b3UtanVzdC1ib3VnaHQtYS00NTAtbWlsbGlvbi1kYS12aW5jaS1ub3ctd2hhdC0xMTU2MjY4JTdDU28lMjB5b3UlMjBqdXN0JTIwYm91Z2h0JTIwYSUyMCUyNDQ1ME0lMjBMZW9uYXJkbyUyMGRhJTIwVmluY2klMjBwYWludGluZy4lMjBOb3clMjB3aGF0JTNGJTIwKDIwMTcpJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA2OTQwNjAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAzMCUyME5vdiUyMDIwMjYlMjAwMCUzQTIxJTNBMDUlMjAlMkIwMDAw",
+      "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
+      "pubDate": "Mon, 30 Nov 2026 00:21:05 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-11-30-0.json"
     }
   ]

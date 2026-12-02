@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-01",
     "newestItemDate": "2026-12-01",
-    "itemCount": 6,
-    "generatedAt": "2026-12-01T07:01:16.769Z"
+    "itemCount": 22,
+    "generatedAt": "2026-12-02T05:53:58.207Z"
   },
   "items": [
     {
@@ -42,6 +42,102 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZhZHZlbnRvZnB1enpsZXMuaW8lMkYlN0NodHRwcyUzQSUyRiUyRmFkdmVudG9mcHV6emxlcy5pbyUyRiU3Q0FkdmVudCUyMG9mJTIwUHV6emxlcyUyMCVFMiU4MCU5MyUyMEFuJTIwYWR2ZW50JTIwY2FsZW5kYXIlMjB3aXRoJTIwMjUlMjBsb2dpYyUyMHB1enpsZXMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDcwODY1NyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDAxJTIwRGVjJTIwMjAyNiUyMDAwJTNBMDElM0ExMSUyMCUyQjAwMDA",
       "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
       "pubDate": "Tue, 01 Dec 2026 00:01:11 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuY25iYy5jb20lMkYyMDI2JTJGMTIlMkYwMSUyRndhcnJlbi1idWZmZXR0LWRpZXMtYXQtYWdlLTk2Lmh0bWwlN0NodHRwcyUzQSUyRiUyRnd3dy5jbmJjLmNvbSUyRjIwMjYlMkYxMiUyRjAxJTJGd2FycmVuLWJ1ZmZldHQtZGllcy1hdC1hZ2UtOTYuaHRtbCU3Q1dhcnJlbiUyMEJ1ZmZldHQlMjBoYXMlMjBkaWVkJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3MjIzMTclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAwMSUyMERlYyUyMDIwMjYlMjAyMyUzQTA0JTNBMTIlMjAlMkIwMDAw",
+      "title": "Warren Buffett has died",
+      "pubDate": "Tue, 01 Dec 2026 23:04:12 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubWljcm9jb250cm9sYW5kLm9yZyUyRmVuJTJGcHJvamV0Lmh0bWwlN0NodHRwcyUzQSUyRiUyRnd3dy5taWNyb2NvbnRyb2xhbmQub3JnJTJGZW4lMkZwcm9qZXQuaHRtbCU3Q01pY3JvY29udHIlQzMlQjRsYW5kJTNBJTIwQSUyMGZpY3Rpb25hbCUyMGNvdW50cnklMjBzaW11bGF0ZWQlMjBieSUyMDclMjBFU1AzMiUyMG1pY3JvY29udHJvbGxlcnMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDcyMTUwOSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDAxJTIwRGVjJTIwMjAyNiUyMDIxJTNBNDclM0E0NyUyMCUyQjAwMDA",
+      "title": "Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers",
+      "pubDate": "Tue, 01 Dec 2026 21:47:47 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjYXZlbWFuLnNvJTJGbmV3cyUyRmludHJvZHVjaW5nLWNhdmVsaW5nLTItbWluaSU3Q2h0dHBzJTNBJTJGJTJGY2F2ZW1hbi5zbyUyRm5ld3MlMkZpbnRyb2R1Y2luZy1jYXZlbGluZy0yLW1pbmklN0NDYXZlbGluZy0yLU1pbmklMjAocG9zdC10cmFpbmVkJTJGZmluZS10dW5lZCUyMElua2xpbmctMi1NaW5pKSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzIxMTYwJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMDElMjBEZWMlMjAyMDI2JTIwMjElM0EyMCUzQTAxJTIwJTJCMDAwMA",
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "pubDate": "Tue, 01 Dec 2026 21:20:01 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuc2x0cmliLmNvbSUyRmFubnVhbC1yZXBvcnQtMjAyNiUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LnNsdHJpYi5jb20lMkZhbm51YWwtcmVwb3J0LTIwMjYlMkYlN0NUaGUlMjBjb3N0JTIwb2YlMjBhJTIwc3RvcnklMkMlMjBhbmQlMjBob3clMjBpdCVFMiU4MCU5OXMlMjBnb25lJTIwc2luY2UlMjB3ZSUyMHJlbW92ZWQlMjB0aGUlMjBwYXl3YWxsJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3MjEwOTclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAwMSUyMERlYyUyMDIwMjYlMjAyMSUzQTE0JTNBMjElMjAlMkIwMDAw",
+      "title": "The cost of a story, and how it’s gone since we removed the paywall",
+      "pubDate": "Tue, 01 Dec 2026 21:14:21 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubHJiLmNvLnVrJTJGYmxvZyUyRjIwMjYlMkZkZWNlbWJlciUyRnVubmF0dXJhbC1tYXRocyU3Q2h0dHBzJTNBJTJGJTJGd3d3LmxyYi5jby51ayUyRmJsb2clMkYyMDI2JTJGZGVjZW1iZXIlMkZ1bm5hdHVyYWwtbWF0aHMlN0NVbm5hdHVyYWwlMjBNYXRocyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzIwOTY5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMDElMjBEZWMlMjAyMDI2JTIwMjElM0EwMCUzQTUxJTIwJTJCMDAwMA",
+      "title": "Unnatural Maths",
+      "pubDate": "Tue, 01 Dec 2026 21:00:51 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0b2RheS51Y3NkLmVkdSUyRnN0b3J5JTJGYmFjdGVyaWEtbGlua2VkLXRvLWluZmxhbW1hdG9yeS1ib3dlbC1kaXNlYXNlLWlkZW50aWZpZWQtd2l0aC1oZWxwLWZyb20tbWlsbGlvbnMtb2YtZ2FtZXJzJTdDaHR0cHMlM0ElMkYlMkZ0b2RheS51Y3NkLmVkdSUyRnN0b3J5JTJGYmFjdGVyaWEtbGlua2VkLXRvLWluZmxhbW1hdG9yeS1ib3dlbC1kaXNlYXNlLWlkZW50aWZpZWQtd2l0aC1oZWxwLWZyb20tbWlsbGlvbnMtb2YtZ2FtZXJzJTdDQmFjdGVyaWElMjBsaW5rZWQlMjB0byUyMGluZmxhbW1hdG9yeSUyMGJvd2VsJTIwZGlzZWFzZSUyMGlkZW50aWZpZWQlMjB3aXRoJTIwaGVscCUyMGZyb20lMjBnYW1lcnMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDcyMDczNCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDAxJTIwRGVjJTIwMjAyNiUyMDIwJTNBMzklM0E0NSUyMCUyQjAwMDA",
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "pubDate": "Tue, 01 Dec 2026 20:39:45 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzcGVjdHJ1bS5pZWVlLm9yZyUyRnNyYW0tbWVtb3J5LXoycmFtJTdDaHR0cHMlM0ElMkYlMkZzcGVjdHJ1bS5pZWVlLm9yZyUyRnNyYW0tbWVtb3J5LXoycmFtJTdDWjJSQU0lMjBDbGFpbXMlMjBTUkFNJTIwTWVtb3J5JTIwU3BlZWRzJTIwYXQlMjBNdWNoJTIwR3JlYXRlciUyMERlbnNpdHklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDcyMDYzMCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDAxJTIwRGVjJTIwMjAyNiUyMDIwJTNBMzAlM0E0NSUyMCUyQjAwMDA",
+      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "pubDate": "Tue, 01 Dec 2026 20:30:45 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhdHByb3RvLmNvbSUyRmJsb2clMkZ0aGUtc3BhY2VzLXB1YmxpYy1iZXRhLWlzLW5vdy1saXZlJTdDaHR0cHMlM0ElMkYlMkZhdHByb3RvLmNvbSUyRmJsb2clMkZ0aGUtc3BhY2VzLXB1YmxpYy1iZXRhLWlzLW5vdy1saXZlJTdDQVRQcm90bydzJTIwcHJpdmF0ZSUyMGRhdGElMjBwcm90b2NvbCUyMGlzJTIwbm93JTIwaW4lMjBiZXRhJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3MTk0ODUlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAwMSUyMERlYyUyMDIwMjYlMjAxOSUzQTA3JTNBMzclMjAlMkIwMDAw",
+      "title": "ATProto's private data protocol is now in beta",
+      "pubDate": "Tue, 01 Dec 2026 19:07:37 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cucXVhbnRhbWFnYXppbmUub3JnJTJGZG9lcy1iZWhhdmlvci1lbWVyZ2UtZnJvbS1iZXlvbmQtdGhlLXBoeXNpY2FsLXdvcmxkLTIwMjYxMTMwJTJGJTdDaHR0cHMlM0ElMkYlMkZ3d3cucXVhbnRhbWFnYXppbmUub3JnJTJGZG9lcy1iZWhhdmlvci1lbWVyZ2UtZnJvbS1iZXlvbmQtdGhlLXBoeXNpY2FsLXdvcmxkLTIwMjYxMTMwJTJGJTdDTWljaGFlbCUyMExldmluJ3MlMjAlMjJQbGF0b25pYyUyMFNwYWNlJTIwSHlwb3RoZXNpcyUyMiUyMGFpbXMlMjB0byUyMGV4cGxhaW4lMjBlbWVyZ2VudCUyMGJlaGF2aW9yJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3MTg1OTQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAwMSUyMERlYyUyMDIwMjYlMjAxOCUzQTA1JTNBNTUlMjAlMkIwMDAw",
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "pubDate": "Tue, 01 Dec 2026 18:05:55 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYWJvdXRhbWF6b24uY29tJTJGYW1hem9uLWVyZ28lN0NodHRwcyUzQSUyRiUyRnd3dy5hYm91dGFtYXpvbi5jb20lMkZhbWF6b24tZXJnbyU3Q0FtYXpvbiUyMEVyZ28lM0ElMjBBJTIwZmFzdCUyQyUyMGNvc3QtZWZmZWN0aXZlJTIwb3Blbi13ZWlnaHRzJTIwbW9kZWwlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDcxODQwMiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDAxJTIwRGVjJTIwMjAyNiUyMDE3JTNBNTIlM0EzMCUyMCUyQjAwMDA",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "pubDate": "Tue, 01 Dec 2026 17:52:30 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmdvb2dsZSUyRmlubm92YXRpb24tYW5kLWFpJTJGbW9kZWxzLWFuZC1yZXNlYXJjaCUyRmdvb2dsZS1kZWVwbWluZCUyRmNlbGxnZW1tYSUyRiU3Q2h0dHBzJTNBJTJGJTJGYmxvZy5nb29nbGUlMkZpbm5vdmF0aW9uLWFuZC1haSUyRm1vZGVscy1hbmQtcmVzZWFyY2glMkZnb29nbGUtZGVlcG1pbmQlMkZjZWxsZ2VtbWElMkYlN0NDZWxsR2VtbWElM0ElMjBQcmVkaWN0aW5nJTIwY2VsbCUyMHJlc3BvbnNlcyUyMHRvJTIwaGVscCUyMGFjY2VsZXJhdGUlMjBjYW5jZXIlMjByZXNlYXJjaCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzE3NjE0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMDElMjBEZWMlMjAyMDI2JTIwMTclM0EwNiUzQTI3JTIwJTJCMDAwMA",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "pubDate": "Tue, 01 Dec 2026 17:06:27 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhc3RyYWwuc2glMkZibG9nJTJGdHktMS4wJTdDaHR0cHMlM0ElMkYlMkZhc3RyYWwuc2glMkZibG9nJTJGdHktMS4wJTdDVHklMjAxLjAlM0ElMjBGYXN0JTIwUHl0aG9uJTIwdHlwZSUyMGNoZWNrZXIlMjBhbmQlMjBsYW5ndWFnZSUyMHNlcnZlciU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzE3NDQ0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMDElMjBEZWMlMjAyMDI2JTIwMTYlM0E1NSUzQTIwJTIwJTJCMDAwMA",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "pubDate": "Tue, 01 Dec 2026 16:55:20 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cucmVxdWVzdHkuYWklMkZibG9nJTJGY2xhdWRlLTUtbWludXRlLXByb21wdC1jYWNoZSU3Q2h0dHBzJTNBJTJGJTJGd3d3LnJlcXVlc3R5LmFpJTJGYmxvZyUyRmNsYXVkZS01LW1pbnV0ZS1wcm9tcHQtY2FjaGUlN0NDbGF1ZGUlMjA1LW1pbnV0ZSUyMHByb21wdCUyMGNhY2hlJTIwdnMlMjBHUFQlMjAzMC1taW51dGUlMjBjYWNoZSUzQSUyMHRoZSUyMGNvc3QlMjBvZiUyMHBhdXNlcyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzE3MDI5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMDElMjBEZWMlMjAyMDI2JTIwMTYlM0EyNyUzQTU5JTIwJTJCMDAwMA",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "pubDate": "Tue, 01 Dec 2026 16:27:59 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYXJnbWluLm5ldCUyRnAlMkZjcnlwdG9wb2NhbHlwc2UlN0NodHRwcyUzQSUyRiUyRnd3dy5hcmdtaW4ubmV0JTJGcCUyRmNyeXB0b3BvY2FseXBzZSU3Q0NyeXB0b3BvY2FseXBzZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzE2MzA1JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMDElMjBEZWMlMjAyMDI2JTIwMTUlM0EzNyUzQTQ5JTIwJTJCMDAwMA",
+      "title": "Cryptopocalypse",
+      "pubDate": "Tue, 01 Dec 2026 15:37:49 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZodWdvMC5jb20lMkZtaWNyb21vcnRzJTdDaHR0cHMlM0ElMkYlMkZodWdvMC5jb20lMkZtaWNyb21vcnRzJTdDTWljcm9tb3J0cyUyMCVFMiU4MCU5MyUyMHZpc3VhbGl6aW5nJTIweW91ciUyMGNoYW5jZXMlMjBvZiUyMGR5aW5nJTIwZG9pbmclMjBldmVyeWRheSUyMGFjdGl2aXRpZXMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDcxNTI3NSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDAxJTIwRGVjJTIwMjAyNiUyMDE0JTNBMTMlM0E1OSUyMCUyQjAwMDA",
+      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "pubDate": "Tue, 01 Dec 2026 14:13:59 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhZGFtLmNpJTJGdHJhaW4lMkZnb2Fscy1kby1ub3Qtd29yayUyRiU3Q2h0dHBzJTNBJTJGJTJGYWRhbS5jaSUyRnRyYWluJTJGZ29hbHMtZG8tbm90LXdvcmslMkYlN0NHb2FscyUyMGRvbid0JTIwd29yay4lMjBSZWx5JTIwb24lMjB5b3VyJTIwdmFsdWVzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3MTMzNDIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAwMSUyMERlYyUyMDIwMjYlMjAxMSUzQTAwJTNBMDklMjAlMkIwMDAw",
+      "title": "Goals don't work. Rely on your values",
+      "pubDate": "Tue, 01 Dec 2026 11:00:09 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-01-0.json"
     }
   ]
