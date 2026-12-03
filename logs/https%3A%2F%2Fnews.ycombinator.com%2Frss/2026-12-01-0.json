@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-01",
     "newestItemDate": "2026-12-01",
-    "itemCount": 22,
-    "generatedAt": "2026-12-02T05:53:58.207Z"
+    "itemCount": 27,
+    "generatedAt": "2026-12-03T10:21:24.689Z"
   },
   "items": [
     {
@@ -138,6 +138,36 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZhZGFtLmNpJTJGdHJhaW4lMkZnb2Fscy1kby1ub3Qtd29yayUyRiU3Q2h0dHBzJTNBJTJGJTJGYWRhbS5jaSUyRnRyYWluJTJGZ29hbHMtZG8tbm90LXdvcmslMkYlN0NHb2FscyUyMGRvbid0JTIwd29yay4lMjBSZWx5JTIwb24lMjB5b3VyJTIwdmFsdWVzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3MTMzNDIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAwMSUyMERlYyUyMDIwMjYlMjAxMSUzQTAwJTNBMDklMjAlMkIwMDAw",
       "title": "Goals don't work. Rely on your values",
       "pubDate": "Tue, 01 Dec 2026 11:00:09 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuamFsb3BuaWsuY29tJTJGMjMyOTE5OSUyRmhpZ2h3YXktbWljaGlnYW4tbGVmdC10dXJuLWNyYXNoZXMtbWVkaWFuLXUtdHVybiUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LmphbG9wbmlrLmNvbSUyRjIzMjkxOTklMkZoaWdod2F5LW1pY2hpZ2FuLWxlZnQtdHVybi1jcmFzaGVzLW1lZGlhbi11LXR1cm4lMkYlN0NUaGUlMjBNaWNoaWdhbiUyMExlZnQlMjBpcyUyMGElMjBjbGV2ZXIlMjBoaWdod2F5JTIwZml4JTIwZm9yJTIwY3V0dGluZyUyMGxlZnQtdHVybiUyMGNyYXNoZXMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDcxOTI3NiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDAxJTIwRGVjJTIwMjAyNiUyMDE4JTNBNTIlM0EyNyUyMCUyQjAwMDA",
+      "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+      "pubDate": "Tue, 01 Dec 2026 18:52:27 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuY21wbmQuYWklMkZibG9nJTJGb3B0aW1pemluZy1kZWNpc2lvbi1tb2RlbHMtc2lkZS1xdWVzdGlvbnMuaHRtbCU3Q2h0dHBzJTNBJTJGJTJGd3d3LmNtcG5kLmFpJTJGYmxvZyUyRm9wdGltaXppbmctZGVjaXNpb24tbW9kZWxzLXNpZGUtcXVlc3Rpb25zLmh0bWwlN0NPcHRpbWl6aW5nJTIwRGVjaXNpb24lMjBNb2RlbHMlMjBieSUyMEFza2luZyUyMFNpZGUlMjBRdWVzdGlvbnMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDcxNjg4MiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDAxJTIwRGVjJTIwMjAyNiUyMDE2JTNBMTYlM0E0MiUyMCUyQjAwMDA",
+      "title": "Optimizing Decision Models by Asking Side Questions",
+      "pubDate": "Tue, 01 Dec 2026 16:16:42 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzE2NjA2JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzE2NjA2JTdDQXNrJTIwSE4lM0ElMjBXaG8lMjBpcyUyMGhpcmluZyUzRiUyMChEZWNlbWJlciUyMDIwMjYpJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3MTY2MDYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAwMSUyMERlYyUyMDIwMjYlMjAxNiUzQTAxJTNBNDAlMjAlMkIwMDAw",
+      "title": "Ask HN: Who is hiring? (December 2026)",
+      "pubDate": "Tue, 01 Dec 2026 16:01:40 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGam9yZG9uZCUyRmRmZHUlN0NodHRwcyUzQSUyRiUyRmdpdGh1Yi5jb20lMkZqb3Jkb25kJTJGZGZkdSU3Q0RmZHUlM0ElMjBGYXN0JTIwZGlzayUyMHVzYWdlJTIwYnJvd3NlciUyMGZvciUyMHRoZSUyMHRlcm1pbmFsJTIwYW5kJTIwZGVza3RvcCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzE1OTIyJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMDElMjBEZWMlMjAyMDI2JTIwMTUlM0EwOCUzQTA4JTIwJTJCMDAwMA",
+      "title": "Dfdu: Fast disk usage browser for the terminal and desktop",
+      "pubDate": "Tue, 01 Dec 2026 15:08:08 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuaHRtaGVsbC5kZXYlMkZhZHZlbnRjYWxlbmRhciUyRjIwMjYlMkYxJTJGJTdDaHR0cHMlM0ElMkYlMkZ3d3cuaHRtaGVsbC5kZXYlMkZhZHZlbnRjYWxlbmRhciUyRjIwMjYlMkYxJTJGJTdDSFRNTCUyMGVzb3RlcmljYSUyMCVFMiU4MCU5MyUyMGVuLUdCJTIwdnMuJTIwZW5fR0IlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDcxMTc2MyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDAxJTIwRGVjJTIwMjAyNiUyMDA3JTNBMTclM0E0MiUyMCUyQjAwMDA",
+      "title": "HTML esoterica – en-GB vs. en_GB",
+      "pubDate": "Tue, 01 Dec 2026 07:17:42 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-01-0.json"
     }
   ]

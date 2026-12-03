@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-02",
     "newestItemDate": "2026-12-02",
-    "itemCount": 7,
-    "generatedAt": "2026-12-02T05:53:58.207Z"
+    "itemCount": 21,
+    "generatedAt": "2026-12-03T10:21:24.689Z"
   },
   "items": [
     {
@@ -48,6 +48,90 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ4ZXRlcmEuZGV2JTJGYXJ0aWNsZSUyRmZpbmRpbmcteW91ci1pc3Atcm91dGVycy1jcmVkZW50aWFscyU3Q2h0dHBzJTNBJTJGJTJGeGV0ZXJhLmRldiUyRmFydGljbGUlMkZmaW5kaW5nLXlvdXItaXNwLXJvdXRlcnMtY3JlZGVudGlhbHMlN0NGaW5kaW5nJTIweW91ciUyMElTUCUyMHJvdXRlcidzJTIwY3JlZGVudGlhbHMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDcyMzEwNSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDAyJTIwRGVjJTIwMjAyNiUyMDAwJTNBMDglM0EyOSUyMCUyQjAwMDA",
       "title": "Finding your ISP router's credentials",
       "pubDate": "Wed, 02 Dec 2026 00:08:29 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-02-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0d2l0dGVyLmNvbSUyRlN0ZXZlX1llZ2dlJTJGc3RhdHVzJTJGMjEyNzk3Nzg1NDk0NDI4ODkyMyU3Q2h0dHBzJTNBJTJGJTJGdHdpdHRlci5jb20lMkZTdGV2ZV9ZZWdnZSUyRnN0YXR1cyUyRjIxMjc5Nzc4NTQ5NDQyODg5MjMlN0NBZnRlciUyMGElMjB5ZWFyJTIwb2YlMjB0aW5rZXJpbmclMkMlMjBteSUyMGZhY3RvcnklMjBpcyUyMGZpbmFsbHklMjBydW5uaW5nJTIwc21vb3RobHklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDczNjg2NCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDAyJTIwRGVjJTIwMjAyNiUyMDIxJTNBNTIlM0E0MyUyMCUyQjAwMDA",
+      "title": "After a year of tinkering, my factory is finally running smoothly",
+      "pubDate": "Wed, 02 Dec 2026 21:52:43 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-02-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZsaXN0cy56eDJjNC5jb20lMkZwaXBlcm1haWwlMkZ3aXJlZ3VhcmQlMkYyMDI2LURlY2VtYmVyJTJGMDA5ODE3Lmh0bWwlN0NodHRwcyUzQSUyRiUyRmxpc3RzLnp4MmM0LmNvbSUyRnBpcGVybWFpbCUyRndpcmVndWFyZCUyRjIwMjYtRGVjZW1iZXIlMkYwMDk4MTcuaHRtbCU3Q1Bvc3QlMjBRdWFudHVtJTIwV2lyZUd1YXJkJTJDJTIwV2lyZUd1YXJkJTIwdjIlMkMlMjBvbmdvaW5nJTIwQUklMjBkaXNjb3ZlcmllcyUyQyUyMGFuZCUyMHNvJTIwZm9ydGglN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDczNjQ2NCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDAyJTIwRGVjJTIwMjAyNiUyMDIxJTNBMjYlM0EwMCUyMCUyQjAwMDA",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "pubDate": "Wed, 02 Dec 2026 21:26:00 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-02-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZndWl0YXJpc3QudG9vbHMlN0NodHRwcyUzQSUyRiUyRmd1aXRhcmlzdC50b29scyUyRiU3Q1Nob3clMjBITiUzQSUyME9wZW4tc291cmNlJTIwZ3VpdGFyJTIwcHJhY3RpY2UlMjBzdHVkaW8lMjB3aXRoJTIwc3RlbSUyMGV4dHJhY3Rpb24lMjBhbmQlMjBOQU0lMjByaWdzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3MzU3OTUlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAwMiUyMERlYyUyMDIwMjYlMjAyMCUzQTQwJTNBMzglMjAlMkIwMDAw",
+      "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+      "pubDate": "Wed, 02 Dec 2026 20:40:38 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-02-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuZHdhcmtlc2guY29tJTJGcCUyRm5vLWludGVybmFsLWV4dGVybmFsLWdhcCU3Q2h0dHBzJTNBJTJGJTJGd3d3LmR3YXJrZXNoLmNvbSUyRnAlMkZuby1pbnRlcm5hbC1leHRlcm5hbC1nYXAlN0NBbnRocm9waWMlMjBhbmQlMjBPcGVuQUklMjBzaG91bGQlMjByZWxlYXNlJTIwdGhlaXIlMjBzZWNyZXQlMjBpbnRlcm5hbCUyMG1vZGVscyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzM1NTcyJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMDIlMjBEZWMlMjAyMDI2JTIwMjAlM0EyOCUzQTU0JTIwJTJCMDAwMA",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "pubDate": "Wed, 02 Dec 2026 20:28:54 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-02-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3b3Jkcy5maWxpcHBvLmlvJTJGbnNhLWFkdmlzb3J5JTJGJTdDaHR0cHMlM0ElMkYlMkZ3b3Jkcy5maWxpcHBvLmlvJTJGbnNhLWFkdmlzb3J5JTJGJTdDV2hhdCUyMHRvJTIwTWFrZSUyMG9mJTIwdGhlJTIwTlNBJTIwQWR2aXNvcnklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDczNDQ1MiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDAyJTIwRGVjJTIwMjAyNiUyMDE5JTNBMjQlM0E0MSUyMCUyQjAwMDA",
+      "title": "What to Make of the NSA Advisory",
+      "pubDate": "Wed, 02 Dec 2026 19:24:41 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-02-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjb2RlYmVyZy5vcmclMkZ6aWdsYW5nJTJGemlnJTJGcHVsbHMlMkYzNzc5MyU3Q2h0dHBzJTNBJTJGJTJGY29kZWJlcmcub3JnJTJGemlnbGFuZyUyRnppZyUyRnB1bGxzJTJGMzc3OTMlN0NaaWclMjBnZXRzJTIwaW1wcm92ZWQlMjBmbG9hdCUyMHBhcnNlciUyRmZvcm1hdHRlciU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzMzNjI0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMDIlMjBEZWMlMjAyMDI2JTIwMTglM0E0MiUzQTIxJTIwJTJCMDAwMA",
+      "title": "Zig gets improved float parser/formatter",
+      "pubDate": "Wed, 02 Dec 2026 18:42:21 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-02-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkY4ZTlmLmdpdGh1Yi5pbyUyRmFtYmVyX2V5ZSUyRiU3Q2h0dHBzJTNBJTJGJTJGOGU5Zi5naXRodWIuaW8lMkZhbWJlcl9leWUlMkYlN0NBbWJlciUyMEV5ZSUzQSUyMGElMjBTbGF5JTIwdGhlJTIwU3BpcmUlMjBlbmdpbmUlMjBhcHByb2FjaGluZyUyMHRvcC1sZXZlbCUyMHBsYXklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDczMzU1MiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDAyJTIwRGVjJTIwMjAyNiUyMDE4JTNBMzglM0EzNSUyMCUyQjAwMDA",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "pubDate": "Wed, 02 Dec 2026 18:38:35 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-02-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjb3R0YWdlaW5kdXN0cnkuYWklMkZwJTJGYWktYWRvcHRpb24taXMtYW4tb3JnLWRlc2lnbi1wcm9ibGVtJTdDaHR0cHMlM0ElMkYlMkZjb3R0YWdlaW5kdXN0cnkuYWklMkZwJTJGYWktYWRvcHRpb24taXMtYW4tb3JnLWRlc2lnbi1wcm9ibGVtJTdDQUklMjBhZG9wdGlvbiUyMGlzJTIwYW4lMjBvcmclMjBkZXNpZ24lMjBwcm9ibGVtJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3MzMyMTUlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAwMiUyMERlYyUyMDIwMjYlMjAxOCUzQTIyJTNBMzIlMjAlMkIwMDAw",
+      "title": "AI adoption is an org design problem",
+      "pubDate": "Wed, 02 Dec 2026 18:22:32 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-02-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGbGFyYXZlbCUyRmdvJTdDaHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGbGFyYXZlbCUyRmdvJTdDTGFyYXZlbCUyMEdvJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3MzMwODMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAwMiUyMERlYyUyMDIwMjYlMjAxOCUzQTE2JTNBMTElMjAlMkIwMDAw",
+      "title": "Laravel Go",
+      "pubDate": "Wed, 02 Dec 2026 18:16:11 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-02-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtYXJjYXJlYS5jb20lMkZ3ZWJsb2clMkYyMDI2JTJGMTElMkYwNCUyRmFpLWFuZC1tZSU3Q2h0dHBzJTNBJTJGJTJGbWFyY2FyZWEuY29tJTJGd2VibG9nJTJGMjAyNiUyRjExJTJGMDQlMkZhaS1hbmQtbWUlN0NUaGUlMjBlbmQlMjBvZiUyMGZyZWVsYW5jZSUyMHdlYiUyMGRldmVsb3BtZW50JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3MzI4NjQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAwMiUyMERlYyUyMDIwMjYlMjAxOCUzQTAwJTNBNDElMjAlMkIwMDAw",
+      "title": "The end of freelance web development",
+      "pubDate": "Wed, 02 Dec 2026 18:00:41 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-02-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuY2JjLmNhJTJGbmV3cyUyRmNhbmFkYSUyRm5vcnRoLWtvcmVhLXJlbW90ZS13b3JrZXJzLWhvbWUtcmFpZC05Ljc0MzIzOTYlN0NodHRwcyUzQSUyRiUyRnd3dy5jYmMuY2ElMkZuZXdzJTJGY2FuYWRhJTJGbm9ydGgta29yZWEtcmVtb3RlLXdvcmtlcnMtaG9tZS1yYWlkLTkuNzQzMjM5NiU3Q0IuQy4lMjBob21lJTIwc3VzcGVjdGVkJTIwb2YlMjBob3N0aW5nJTIwTm9ydGglMjBLb3JlYW4lMjAnbGFwdG9wJTIwZmFybSclMjByYWlkZWQlMjBieSUyMFJDTVAlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDczMTUxMiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDAyJTIwRGVjJTIwMjAyNiUyMDE2JTNBMzUlM0EyMiUyMCUyQjAwMDA",
+      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+      "pubDate": "Wed, 02 Dec 2026 16:35:22 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-02-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubnNhLmdvdiUyRlByZXNzLVJvb20lMkZQcmVzcy1SZWxlYXNlcy1TdGF0ZW1lbnRzJTJGUHJlc3MtUmVsZWFzZS1WaWV3JTJGQXJ0aWNsZSUyRjQ2NjI0MzAlMkZuc2EtYWR2aXNlcy1pbW1lZGlhdGUtdHJhbnNpdGlvbi10by1wb3N0LXF1YW50dW0tY3J5cHRvZ3JhcGh5LXRvLXByb3RlY3QtbmF0aW9uJTJGJTdDaHR0cHMlM0ElMkYlMkZ3d3cubnNhLmdvdiUyRlByZXNzLVJvb20lMkZQcmVzcy1SZWxlYXNlcy1TdGF0ZW1lbnRzJTJGUHJlc3MtUmVsZWFzZS1WaWV3JTJGQXJ0aWNsZSUyRjQ2NjI0MzAlMkZuc2EtYWR2aXNlcy1pbW1lZGlhdGUtdHJhbnNpdGlvbi10by1wb3N0LXF1YW50dW0tY3J5cHRvZ3JhcGh5LXRvLXByb3RlY3QtbmF0aW9uJTJGJTdDTlNBJTIwYWR2aXNlcyUyMGltbWVkaWF0ZSUyMHRyYW5zaXRpb24lMjB0byUyMHBvc3QtcXVhbnR1bSUyMGNyeXB0b2dyYXBoeSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzMwNzM4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMDIlMjBEZWMlMjAyMDI2JTIwMTUlM0E1MiUzQTI3JTIwJTJCMDAwMA",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "pubDate": "Wed, 02 Dec 2026 15:52:27 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-02-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubmV4dHBsYXRmb3JtLmNvbSUyRmNvbXB1dGUlMkYyMDI2JTJGMTIlMkYwMiUyRm52aWRpYS1wYXJ0bmVycy13aXRoLXNwYWNleC10by1sYXVuY2gtZGF0YWNlbnRlcnMtaW50by1zcGFjZSUyRjUzMTM4ODAlN0NodHRwcyUzQSUyRiUyRnd3dy5uZXh0cGxhdGZvcm0uY29tJTJGY29tcHV0ZSUyRjIwMjYlMkYxMiUyRjAyJTJGbnZpZGlhLXBhcnRuZXJzLXdpdGgtc3BhY2V4LXRvLWxhdW5jaC1kYXRhY2VudGVycy1pbnRvLXNwYWNlJTJGNTMxMzg4MCU3Q052aWRpYSUyMHBhcnRuZXJzJTIwd2l0aCUyMFNwYWNlWCUyMHRvJTIwbGF1bmNoJTIwZGF0YWNlbnRlcnMlMjBpbnRvJTIwc3BhY2UlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDczMDU1NiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDAyJTIwRGVjJTIwMjAyNiUyMDE1JTNBNDElM0E1MSUyMCUyQjAwMDA",
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
+      "pubDate": "Wed, 02 Dec 2026 15:41:51 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-02-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZwYW5rYWpwaXBhZGEuY29tJTJGcG9zdHMlMkYyMDI2LTExLTMwLXN0YW5pc2xhdy1sZW0td29ya3MlMkYlN0NodHRwcyUzQSUyRiUyRnBhbmthanBpcGFkYS5jb20lMkZwb3N0cyUyRjIwMjYtMTEtMzAtc3RhbmlzbGF3LWxlbS13b3JrcyUyRiU3Q05hdmlnYXRpbmclMjBTdGFuaXMlQzUlODJhdyUyMExlbSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzI2NzQwJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMDIlMjBEZWMlMjAyMDI2JTIwMDglM0E0OSUzQTMwJTIwJTJCMDAwMA",
+      "title": "Navigating Stanisław Lem",
+      "pubDate": "Wed, 02 Dec 2026 08:49:30 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-02-0.json"
     }
   ]
