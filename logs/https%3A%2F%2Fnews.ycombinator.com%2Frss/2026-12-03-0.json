@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-03",
     "newestItemDate": "2026-12-03",
-    "itemCount": 7,
-    "generatedAt": "2026-12-03T10:21:24.689Z"
+    "itemCount": 23,
+    "generatedAt": "2026-12-04T08:57:52.136Z"
   },
   "items": [
     {
@@ -48,6 +48,102 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ1bm1pdGlnYXRlZHJpc2suY29tJTJGMjAyNiUyRjEyJTJGd2h5LXRoZS1uc2Etd2FudHMteW91LXRvLWh1cnJ5JTJGJTdDaHR0cHMlM0ElMkYlMkZ1bm1pdGlnYXRlZHJpc2suY29tJTJGMjAyNiUyRjEyJTJGd2h5LXRoZS1uc2Etd2FudHMteW91LXRvLWh1cnJ5JTJGJTdDV2h5JTIwdGhlJTIwTlNBJTIwV2FudHMlMjBZb3UlMjB0byUyMEh1cnJ5JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3MzkyMDUlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAwMyUyMERlYyUyMDIwMjYlMjAwMSUzQTA3JTNBNDIlMjAlMkIwMDAw",
       "title": "Why the NSA Wants You to Hurry",
       "pubDate": "Thu, 03 Dec 2026 01:07:42 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-03-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cucG9saXRpY28uY29tJTJGbmV3cyUyRjIwMjYlMkYxMiUyRjAzJTJGamVuc2VuLWh1YW5nLXNlbmF0ZS10ZXN0aW1vbnktMDExOTIwMzElN0NodHRwcyUzQSUyRiUyRnd3dy5wb2xpdGljby5jb20lMkZuZXdzJTJGMjAyNiUyRjEyJTJGMDMlMkZqZW5zZW4taHVhbmctc2VuYXRlLXRlc3RpbW9ueS0wMTE5MjAzMSU3Q0plbnNlbiUyMEh1YW5nJUUyJTgwJTk5cyUyMGRlZmlhbnQlMjBhcHByb2FjaCUyMGR1cmluZyUyMGFwcGVhcmFuY2UlMjBiZWZvcmUlMjBTZW5hdGUlMjBjb21taXR0ZWUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc1MzgwNCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDAzJTIwRGVjJTIwMjAyNiUyMDIzJTNBMDklM0E0NyUyMCUyQjAwMDA",
+      "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+      "pubDate": "Thu, 03 Dec 2026 23:09:47 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-03-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3b2pjaWVjaGt1bGlrLnBsJTJGYmxvZyUyRm1hY29zLTI3LTMtbmV3LWFjY2Vzc2liaWxpdHktcGVybWlzc2lvbi13YXJuaW5nLWlzLWJleW9uZC1yaWRpY3Vsb3VzJTJGJTdDaHR0cHMlM0ElMkYlMkZ3b2pjaWVjaGt1bGlrLnBsJTJGYmxvZyUyRm1hY29zLTI3LTMtbmV3LWFjY2Vzc2liaWxpdHktcGVybWlzc2lvbi13YXJuaW5nLWlzLWJleW9uZC1yaWRpY3Vsb3VzJTJGJTdDbWFjT1MlMjAyNy4zJTNBJTIwTmV3JTIwJTIyQWNjZXNzaWJpbGl0eSUyMiUyMFBlcm1pc3Npb24lMjBXYXJuaW5nJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3NTI4NjElMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAwMyUyMERlYyUyMDIwMjYlMjAyMSUzQTQxJTNBMTglMjAlMkIwMDAw",
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "pubDate": "Thu, 03 Dec 2026 21:41:18 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-03-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGTmVidVNlYyUyRkFydGV4UG90JTdDaHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGTmVidVNlYyUyRkFydGV4UG90JTdDSG9uZXlwb3RzJTIwdGhhdCUyMGhhY2slMjB0aGUlMjBoYWNraW5nJTIwYWdlbnQlMjBiYWNrJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3NTI2MjUlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAwMyUyMERlYyUyMDIwMjYlMjAyMSUzQTIwJTNBMzQlMjAlMkIwMDAw",
+      "title": "Honeypots that hack the hacking agent back",
+      "pubDate": "Thu, 03 Dec 2026 21:20:34 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-03-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZheGVsLWxhYnMuY29tJTJGcmVzZWFyY2glMkZkZWVwc2Vlay12NC0xLWZsYXNoLW9uLW9uZS1ydHgtNDA5MCU3Q2h0dHBzJTNBJTJGJTJGYXhlbC1sYWJzLmNvbSUyRnJlc2VhcmNoJTJGZGVlcHNlZWstdjQtMS1mbGFzaC1vbi1vbmUtcnR4LTQwOTAlN0NVbm1vZGlmaWVkJTIwNzQ4QiUyMERlZXBTZWVrLXY0LjEtRmxhc2glMjBvbiUyMG9uZSUyMFJUWCUyMDQwOTAlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc1MTk3MCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDAzJTIwRGVjJTIwMjAyNiUyMDIwJTNBMzAlM0E1NCUyMCUyQjAwMDA",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "pubDate": "Thu, 03 Dec 2026 20:30:54 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-03-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZldGhyZXNlYXIuY2glMkZ0JTJGaG93LXRvLWhhcmQtZm9yay10by1zYXZlLW1vc3QtdXNlcnMtZnVuZHMtaW4tYS1xdWFudHVtLWVtZXJnZW5jeSUyRjE4OTAxJTdDaHR0cHMlM0ElMkYlMkZldGhyZXNlYXIuY2glMkZ0JTJGaG93LXRvLWhhcmQtZm9yay10by1zYXZlLW1vc3QtdXNlcnMtZnVuZHMtaW4tYS1xdWFudHVtLWVtZXJnZW5jeSUyRjE4OTAxJTdDSG93JTIwdG8lMjBoYXJkLWZvcmslMjB0byUyMHNhdmUlMjBtb3N0JTIwZnVuZHMlMjBpbiUyMGElMjBxdWFudHVtJTIwZW1lcmdlbmN5JTIwKDIwMjQpJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3NTE3NjMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAwMyUyMERlYyUyMDIwMjYlMjAyMCUzQTE1JTNBMTklMjAlMkIwMDAw",
+      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "pubDate": "Thu, 03 Dec 2026 20:15:19 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-03-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZiZmwuYWklMkZibG9nJTJGZmx1eC0zLTElN0NodHRwcyUzQSUyRiUyRmJmbC5haSUyRmJsb2clMkZmbHV4LTMtMSU3Q0ZsdXglMjAzLjElMjBJbWFnZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzUwMjkzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMDMlMjBEZWMlMjAyMDI2JTIwMTglM0EzMCUzQTIwJTIwJTJCMDAwMA",
+      "title": "Flux 3.1 Image",
+      "pubDate": "Thu, 03 Dec 2026 18:30:20 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-03-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0YWlsc2NhbGUuY29tJTJGYmxvZyUyRnBxYy1rZXktZXhjaGFuZ2UlN0NodHRwcyUzQSUyRiUyRnRhaWxzY2FsZS5jb20lMkZibG9nJTJGcHFjLWtleS1leGNoYW5nZSU3Q1Bvc3QtcXVhbnR1bSUyMGtleSUyMGV4Y2hhbmdlJTIwaW4lMjBUYWlsc2NhbGUlMjB2MS4xMDYlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc1MDI3NiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDAzJTIwRGVjJTIwMjAyNiUyMDE4JTNBMjklM0EwMiUyMCUyQjAwMDA",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "pubDate": "Thu, 03 Dec 2026 18:29:02 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-03-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZvcGVuZXVyb2xsbS5ldSUyRmJsb2clMkZwcmVsdWRlLWFubm91bmNlbWVudCU3Q2h0dHBzJTNBJTJGJTJGb3BlbmV1cm9sbG0uZXUlMkZibG9nJTJGcHJlbHVkZS1hbm5vdW5jZW1lbnQlN0NQcmVsdWRlJTIwOUIlMjBvcGVuJTIwRXVyb3BlYW4lMjBtb2RlbCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzQ5Mzc2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMDMlMjBEZWMlMjAyMDI2JTIwMTclM0EzMiUzQTUxJTIwJTJCMDAwMA",
+      "title": "Prelude 9B open European model",
+      "pubDate": "Thu, 03 Dec 2026 17:32:51 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-03-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuc3VwZXJsb2dpY2FsLmNvbSUyRnVwZGF0ZXMlMkZyZXgtYXZhaWxhYmxlLXRvLWV2ZXJ5b25lJTdDaHR0cHMlM0ElMkYlMkZ3d3cuc3VwZXJsb2dpY2FsLmNvbSUyRnVwZGF0ZXMlMkZyZXgtYXZhaWxhYmxlLXRvLWV2ZXJ5b25lJTdDUmV4JTIwaXMlMjBub3clMjBhdmFpbGFibGUlMjB0byUyMGV2ZXJ5b25lJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3NDkxMzklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAwMyUyMERlYyUyMDIwMjYlMjAxNyUzQTIwJTNBNTMlMjAlMkIwMDAw",
+      "title": "Rex is now available to everyone",
+      "pubDate": "Thu, 03 Dec 2026 17:20:53 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-03-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGcGloZWR5JTJGbGFyYXZlbC1jb2JvbCU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRnBpaGVkeSUyRmxhcmF2ZWwtY29ib2wlN0NMYXJhdmVsJTIwZm9yJTIwQ09CT0wlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc0ODQzMyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDAzJTIwRGVjJTIwMjAyNiUyMDE2JTNBMzclM0E0NCUyMCUyQjAwMDA",
+      "title": "Laravel for COBOL",
+      "pubDate": "Thu, 03 Dec 2026 16:37:44 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-03-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzZWJhc3RpYW5yYXNjaGthLmNvbSUyRmJsb2clMkYyMDI2JTJGaG93LWZhci1iZWhpbmQtYXJlLW9wZW4td2VpZ2h0LW1vZGVscy5odG1sJTdDaHR0cHMlM0ElMkYlMkZzZWJhc3RpYW5yYXNjaGthLmNvbSUyRmJsb2clMkYyMDI2JTJGaG93LWZhci1iZWhpbmQtYXJlLW9wZW4td2VpZ2h0LW1vZGVscy5odG1sJTdDSG93JTIwZmFyJTIwYmVoaW5kJTIwYXJlJTIwb3Blbi13ZWlnaHQlMjBtb2RlbHMlM0YlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc0ODE2OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDAzJTIwRGVjJTIwMjAyNiUyMDE2JTNBMjIlM0E1NyUyMCUyQjAwMDA",
+      "title": "How far behind are open-weight models?",
+      "pubDate": "Thu, 03 Dec 2026 16:22:57 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-03-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGTWluaU1heC1BSSUyRk1pbmlNYXgtTTQlN0NodHRwcyUzQSUyRiUyRmdpdGh1Yi5jb20lMkZNaW5pTWF4LUFJJTJGTWluaU1heC1NNCU3Q01pbmlNYXgtTTQlMkMlMjBhbiUyMG9wZW4td2VpZ2h0JTJDJTIwbmF0aXZlbHklMjBtdWx0aW1vZGFsJTIwTWl4dHVyZS1vZi1FeHBlcnRzJTIwbW9kZWwlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc0NzYyNCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDAzJTIwRGVjJTIwMjAyNiUyMDE1JTNBNTIlM0EzNCUyMCUyQjAwMDA",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "pubDate": "Thu, 03 Dec 2026 15:52:34 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-03-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZoZWFsZXljb2Rlcy5jb20lMkZmaW5nZXJwcmludGluZy1jaGVzcy1wbGF5ZXJzLWJ5LXRoZWlyLW1vdmUtdGltaW5ncyU3Q2h0dHBzJTNBJTJGJTJGaGVhbGV5Y29kZXMuY29tJTJGZmluZ2VycHJpbnRpbmctY2hlc3MtcGxheWVycy1ieS10aGVpci1tb3ZlLXRpbWluZ3MlN0NGaW5nZXJwcmludGluZyUyMENoZXNzJTIwUGxheWVycyUyMGJ5JTIwVGhlaXIlMjBNb3ZlJTIwVGltaW5ncyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzQ3NDI2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMDMlMjBEZWMlMjAyMDI2JTIwMTUlM0E0MCUzQTUzJTIwJTJCMDAwMA",
+      "title": "Fingerprinting Chess Players by Their Move Timings",
+      "pubDate": "Thu, 03 Dec 2026 15:40:53 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-03-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZoYXJtZnVsLmNhdC12Lm9yZyUyRnNvZnR3YXJlJTJGJTdDaHR0cHMlM0ElMkYlMkZoYXJtZnVsLmNhdC12Lm9yZyUyRnNvZnR3YXJlJTJGJTdDQWxsJTIwc29mdHdhcmUlMjBzdWNrcyUyMCgyMDA3KSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzQ1MTY0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMDMlMjBEZWMlMjAyMDI2JTIwMTMlM0ExNiUzQTU2JTIwJTJCMDAwMA",
+      "title": "All software sucks (2007)",
+      "pubDate": "Thu, 03 Dec 2026 13:16:56 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-03-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmNsb3VkZmxhcmUuY29tJTJGcHJvamVjdC1xdWFudHVtLWxlYXAlMkYlN0NodHRwcyUzQSUyRiUyRmJsb2cuY2xvdWRmbGFyZS5jb20lMkZwcm9qZWN0LXF1YW50dW0tbGVhcCUyRiU3Q0Nsb3VkZmxhcmUlMjB3aWxsJTIwYmUlMjBmdWxseSUyMHBvc3QtcXVhbnR1bSUyMGluJTIwMjAyNyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzQ0NjA5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMDMlMjBEZWMlMjAyMDI2JTIwMTIlM0EyNiUzQTM4JTIwJTJCMDAwMA",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "pubDate": "Thu, 03 Dec 2026 12:26:38 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-03-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGYWRyaWFudGlwcyUyRmJvbHRvc3NvdXJjZSU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRmFkcmlhbnRpcHMlMkZib2x0b3Nzb3VyY2UlN0NTaG93JTIwSE4lM0ElMjBDdXN0b20lMjBYNjQtODYlMjBPcGVyYXRpbmclMjBTeXN0ZW0lMjBXcml0dGVuJTIwZnJvbSUyMFNjcmF0Y2glN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc0MTcyMCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDAzJTIwRGVjJTIwMjAyNiUyMDA2JTNBNTElM0ExMiUyMCUyQjAwMDA",
+      "title": "Show HN: Custom X64-86 Operating System Written from Scratch",
+      "pubDate": "Thu, 03 Dec 2026 06:51:12 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-03-0.json"
     }
   ]
