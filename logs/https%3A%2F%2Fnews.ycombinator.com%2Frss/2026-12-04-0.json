@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-04",
     "newestItemDate": "2026-12-04",
-    "itemCount": 10,
-    "generatedAt": "2026-12-04T08:57:52.136Z"
+    "itemCount": 38,
+    "generatedAt": "2026-12-04T23:20:45.858Z"
   },
   "items": [
     {
@@ -66,6 +66,174 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZjbGF1ZGUuY29tJTJGcmVzb3VyY2VzJTJGYXJ0aWNsZXMlMkZpbnRyb2R1Y2luZy1wZXJzb25hbC1maW5hbmNlLWluLWNsYXVkZSU3Q2h0dHBzJTNBJTJGJTJGY2xhdWRlLmNvbSUyRnJlc291cmNlcyUyRmFydGljbGVzJTJGaW50cm9kdWNpbmctcGVyc29uYWwtZmluYW5jZS1pbi1jbGF1ZGUlN0NQZXJzb25hbCUyMEZpbmFuY2UlMjBpbiUyMENsYXVkZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzU0NTQ5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMDQlMjBEZWMlMjAyMDI2JTIwMDAlM0EyMyUzQTA1JTIwJTJCMDAwMA",
       "title": "Personal Finance in Claude",
       "pubDate": "Fri, 04 Dec 2026 00:23:05 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzZXRobWxhcnNvbi5kZXYlMkZob3ctdG8tZmluZC1hbmQtdXBncmFkZS0yNTYtYml0LWN1cnZlLWtleXMlN0NodHRwcyUzQSUyRiUyRnNldGhtbGFyc29uLmRldiUyRmhvdy10by1maW5kLWFuZC11cGdyYWRlLTI1Ni1iaXQtY3VydmUta2V5cyU3Q0hvdyUyMHRvJTIwZmluZCUyMGFuZCUyMHVwZ3JhZGUlMjBTU0glMjBhbmQlMjBQR1AlMjBrZXlzJTIwdXNpbmclMjBQJUUyJTgwJTkxMjU2JTJDJTIwRUQyNTUxOSUyQyUyMGFuZCUyMEN1cnZlMjU1MTklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc2Nzc4OSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDA0JTIwRGVjJTIwMjAyNiUyMDIyJTNBMjglM0E1MSUyMCUyQjAwMDA",
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "pubDate": "Fri, 04 Dec 2026 22:28:51 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZiYXVlci5jb2RlcyUyRnBvc3QlMkYyMDI2JTJGMTIlMkZwb3N0LXF1YW50dW0tZ2l0aHViLXNzaCUyRiU3Q2h0dHBzJTNBJTJGJTJGYmF1ZXIuY29kZXMlMkZwb3N0JTJGMjAyNiUyRjEyJTJGcG9zdC1xdWFudHVtLWdpdGh1Yi1zc2glMkYlN0NQb3N0LVF1YW50dW0lMjBHaXRIdWIlMjBTU0glN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc2NzE1NCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDA0JTIwRGVjJTIwMjAyNiUyMDIxJTNBMjklM0E0MyUyMCUyQjAwMDA",
+      "title": "Post-Quantum GitHub SSH",
+      "pubDate": "Fri, 04 Dec 2026 21:29:43 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuc2NobmVpZXIuY29tJTJGYmxvZyUyRmFyY2hpdmVzJTJGMjAyNiUyRjEyJTJGbnNhLXVyZ2luZy10cmFuc2l0aW9uLXRvLXBvc3QtcXVhbnR1bS1jcnlwdG9ncmFwaHkuaHRtbCU3Q2h0dHBzJTNBJTJGJTJGd3d3LnNjaG5laWVyLmNvbSUyRmJsb2clMkZhcmNoaXZlcyUyRjIwMjYlMkYxMiUyRm5zYS11cmdpbmctdHJhbnNpdGlvbi10by1wb3N0LXF1YW50dW0tY3J5cHRvZ3JhcGh5Lmh0bWwlN0NJJTIwanVzdCUyMGhlYXJkJTIwZnJvbSUyMGElMjByZWxpYWJsZSUyMHNvdXJjZSUyMHRoYXQlMjBFQ0MlMjBQLTI1NiUyMHdhcyUyMGJyb2tlbiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzY3MTAwJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMDQlMjBEZWMlMjAyMDI2JTIwMjElM0EyNSUzQTI5JTIwJTJCMDAwMA",
+      "title": "I just heard from a reliable source that ECC P-256 was broken",
+      "pubDate": "Fri, 04 Dec 2026 21:25:29 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZvZmZsYW5lYWkuY29tJTJGJTdDaHR0cHMlM0ElMkYlMkZvZmZsYW5lYWkuY29tJTJGJTdDU2hvdyUyMEhOJTNBJTIwQUklMjB0b29scyUyMHRoYXQlMjBydW4lMjBpbiUyMGJyb3dzZXIlMjB2aWElMjBXZWJHUFUlMjB3aXRoJTIwbm8lMjB1cGxvYWRzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3NjY3NTQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAwNCUyMERlYyUyMDIwMjYlMjAyMCUzQTU4JTNBMTIlMjAlMkIwMDAw",
+      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "pubDate": "Fri, 04 Dec 2026 20:58:12 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhcnRpZmljaWFsYW5hbHlzaXMuYWklMkZtb2RlbHMlMkZtaW5pbWF4LW00JTdDaHR0cHMlM0ElMkYlMkZhcnRpZmljaWFsYW5hbHlzaXMuYWklMkZtb2RlbHMlMkZtaW5pbWF4LW00JTdDTWluaW1heCUyME00JTIwQmVuY2htYXJrcyUyMG9uJTIwQXJ0aWZpY2lhbCUyMEFuYWx5c2lzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3NjY0NTMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAwNCUyMERlYyUyMDIwMjYlMjAyMCUzQTM1JTNBMjclMjAlMkIwMDAw",
+      "title": "Minimax M4 Benchmarks on Artificial Analysis",
+      "pubDate": "Fri, 04 Dec 2026 20:35:27 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGbmVlZGxlc3RhY2slMkZsZXN0LWM2NCU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRm5lZWRsZXN0YWNrJTJGbGVzdC1jNjQlN0NDNjQlMjAzRCUyMGZpcnN0JTIwcGVyc29uJTIwZ2FtZSUyMHdyaXR0ZW4lMjBpbiUyMGFzc2VtYmx5JTIwYnklMjBhbiUyMExMTSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzY1NzA4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMDQlMjBEZWMlMjAyMDI2JTIwMTklM0EzMyUzQTI1JTIwJTJCMDAwMA",
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "pubDate": "Fri, 04 Dec 2026 19:33:25 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYW50aHJvcGljLmNvbSUyRnJlc2VhcmNoJTJGbWVhc3VyaW5nLWNhcGFiaWxpdGllcy1wYWNpbmctZnJvbnRpZXIlN0NodHRwcyUzQSUyRiUyRnd3dy5hbnRocm9waWMuY29tJTJGcmVzZWFyY2glMkZtZWFzdXJpbmctY2FwYWJpbGl0aWVzLXBhY2luZy1mcm9udGllciU3Q01lYXN1cmluZyUyMG1vZGVsJTIwY2FwYWJpbGl0aWVzJTIwZm9yJTIwcGFjaW5nJTIwdGhlJTIwZnJvbnRpZXIlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc2NTcwMCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDA0JTIwRGVjJTIwMjAyNiUyMDE5JTNBMzIlM0EzNSUyMCUyQjAwMDA",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "pubDate": "Fri, 04 Dec 2026 19:32:35 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhbWlnYS1uZXdzLmRlJTJGZW4lMkZuZXdzJTJGQU4tMjAyNi0xMi0wMDAyMy1FTi5odG1sJTdDaHR0cHMlM0ElMkYlMkZhbWlnYS1uZXdzLmRlJTJGZW4lMkZuZXdzJTJGQU4tMjAyNi0xMi0wMDAyMy1FTi5odG1sJTdDSGFmZW5iYXJvbiUyMCVFMiU4MCU5MyUyMGFuJTIwZWNvbm9taWMlMjBzaW11bGF0aW9uJTIwaW4lMjB0aGUlMjBzdHlsZSUyMG9mJTIwJ1BvcnRzJTIwb2YlMjBDYWxsJyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzY1NTc2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMDQlMjBEZWMlMjAyMDI2JTIwMTklM0EyMyUzQTMxJTIwJTJCMDAwMA",
+      "title": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
+      "pubDate": "Fri, 04 Dec 2026 19:23:31 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmRhcmxpbmdocS5vcmclMkYyMDI2JTJGMTIlMkYwMyUyRnN0ZWFtLXdlYmtpdC1hbmQtdGhlLXJvYWQtdG8tbWFjLW9zLTklMkYlN0NodHRwcyUzQSUyRiUyRmJsb2cuZGFybGluZ2hxLm9yZyUyRjIwMjYlMkYxMiUyRjAzJTJGc3RlYW0td2Via2l0LWFuZC10aGUtcm9hZC10by1tYWMtb3MtOSUyRiU3Q0RhcmxpbmclM0ElMjBTdGVhbSUyQyUyMFdlYktpdCUyMGFuZCUyMHRoZSUyMFJvYWQlMjB0byUyME1hYyUyME9TJTIwOSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzY0ODE2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMDQlMjBEZWMlMjAyMDI2JTIwMTglM0EyOCUzQTA4JTIwJTJCMDAwMA",
+      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+      "pubDate": "Fri, 04 Dec 2026 18:28:08 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLnRodW5kZXJiaXJkLm5ldCUyRjIwMjYlMkYxMiUyRm91ci1uZXh0LWNoYXB0ZXItdGh1bmRlcmJpcmQtdGVjaG5vbG9naWVzLWNvcnBvcmF0aW9uJTJGJTdDaHR0cHMlM0ElMkYlMkZibG9nLnRodW5kZXJiaXJkLm5ldCUyRjIwMjYlMkYxMiUyRm91ci1uZXh0LWNoYXB0ZXItdGh1bmRlcmJpcmQtdGVjaG5vbG9naWVzLWNvcnBvcmF0aW9uJTJGJTdDT3VyJTIwbmV4dCUyMGNoYXB0ZXIlM0ElMjBUaHVuZGVyYmlyZCUyMFRlY2hub2xvZ2llcyUyMENvcnBvcmF0aW9uJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3NjQ2MDIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAwNCUyMERlYyUyMDIwMjYlMjAxOCUzQTEyJTNBNTElMjAlMkIwMDAw",
+      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "pubDate": "Fri, 04 Dec 2026 18:12:51 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzcGVjdHJ1bS5pZWVlLm9yZyUyRmFudGhyb3BpYy1pcG8tc2VjdXJpdHklN0NodHRwcyUzQSUyRiUyRnNwZWN0cnVtLmllZWUub3JnJTJGYW50aHJvcGljLWlwby1zZWN1cml0eSU3Q0NsYXVkZSUyMHN0aWxsJTIwZmFsbHMlMjBmb3IlMjBvbGQlMjBqYWlsYnJlYWslMjBleHBsb2l0cyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzY0NDc1JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMDQlMjBEZWMlMjAyMDI2JTIwMTglM0EwMyUzQTE5JTIwJTJCMDAwMA",
+      "title": "Claude still falls for old jailbreak exploits",
+      "pubDate": "Fri, 04 Dec 2026 18:03:19 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZyaXRtcHMuZ2l0aHViLmlvJTJGY2h1bXBzJTJGJTdDaHR0cHMlM0ElMkYlMkZyaXRtcHMuZ2l0aHViLmlvJTJGY2h1bXBzJTJGJTdDT3BlbiUyMFNvdXJjZSUyMFZvbHVtZXRyaWMlMjBDYXB0dXJlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3NjQ0NTclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAwNCUyMERlYyUyMDIwMjYlMjAxOCUzQTAxJTNBNTklMjAlMkIwMDAw",
+      "title": "Open Source Volumetric Capture",
+      "pubDate": "Fri, 04 Dec 2026 18:01:59 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZvYWtsYW5kc2lkZS5vcmclMkYyMDI2JTJGMTElMkYyNSUyRnByYXR1bS1yYXJlLWJvb2tzLWJpZy1yaWctY3Jhc2gtd3V1bSUyRiU3Q2h0dHBzJTNBJTJGJTJGb2FrbGFuZHNpZGUub3JnJTJGMjAyNiUyRjExJTJGMjUlMkZwcmF0dW0tcmFyZS1ib29rcy1iaWctcmlnLWNyYXNoLXd1dW0lMkYlN0NSYXJlJTIwYm9va3MlMjBkZXN0cm95ZWQlMjBpbiUyMHRydWNrJTIwY3Jhc2glMkMlMjB1cGVuZGluZyUyME9ha2xhbmQlMjBtYW4ncyUyMGZ1dHVyZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzY0MzY0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMDQlMjBEZWMlMjAyMDI2JTIwMTclM0E1NiUzQTEyJTIwJTJCMDAwMA",
+      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+      "pubDate": "Fri, 04 Dec 2026 17:56:12 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibGVzc3dyb25nLmNvbSU3Q2h0dHBzJTNBJTJGJTJGYmxlc3N3cm9uZy5jb20lMkYlN0NJbnRvJTIwd2hpY2glMjB0cmluaXRhcmlhbiUyMGhlcmVzeSUyMGhhdGglMjB5ZSUyMGZhbGxlbiUzRiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzY0MjM1JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMDQlMjBEZWMlMjAyMDI2JTIwMTclM0E0OCUzQTU0JTIwJTJCMDAwMA",
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "pubDate": "Fri, 04 Dec 2026 17:48:54 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZwc3ljbmV0LmFwYS5vcmclMkZmdWxsdGV4dCUyRjIwMjYtNzY3NDEtMDAxLmh0bWwlN0NodHRwcyUzQSUyRiUyRnBzeWNuZXQuYXBhLm9yZyUyRmZ1bGx0ZXh0JTJGMjAyNi03Njc0MS0wMDEuaHRtbCU3Q0FjdXRlJTIwRWZmZWN0cyUyMG9mJTIwRmFzdGluZyUyMG9uJTIwQ29nbml0aXZlJTIwUGVyZm9ybWFuY2UlM0ElMjBBJTIwU3lzdGVtYXRpYyUyMFJldmlldyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzYzOTY2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMDQlMjBEZWMlMjAyMDI2JTIwMTclM0EzMSUzQTM5JTIwJTJCMDAwMA",
+      "title": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
+      "pubDate": "Fri, 04 Dec 2026 17:31:39 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuZmlsZnJlLm5ldCUyRjIwMjYlMkYxMiUyRmljZXdpbmQtZGFsZSUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LmZpbGZyZS5uZXQlMkYyMDI2JTJGMTIlMkZpY2V3aW5kLWRhbGUlMkYlN0NJY2V3aW5kJTIwRGFsZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzYzNjI2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMDQlMjBEZWMlMjAyMDI2JTIwMTclM0EwOCUzQTI1JTIwJTJCMDAwMA",
+      "title": "Icewind Dale",
+      "pubDate": "Fri, 04 Dec 2026 17:08:25 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZoYXJtb25pcXVlLm9uZSUyRnBvc3RzJTJGaS1wZW4tcGxvdHRlZC1zZWNwMjU2azEtYml0Y29pbi1zLWVsbGlwdGljLWN1cnZlJTdDaHR0cHMlM0ElMkYlMkZoYXJtb25pcXVlLm9uZSUyRnBvc3RzJTJGaS1wZW4tcGxvdHRlZC1zZWNwMjU2azEtYml0Y29pbi1zLWVsbGlwdGljLWN1cnZlJTdDSSUyMHBlbiUyMHBsb3R0ZWQlMjBzZWNwMjU2azElMjAoQml0Y29pbidzJTIwZWxsaXB0aWMlMjBjdXJ2ZSklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc2MzMwOCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDA0JTIwRGVjJTIwMjAyNiUyMDE2JTNBNDclM0EyOSUyMCUyQjAwMDA",
+      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+      "pubDate": "Fri, 04 Dec 2026 16:47:29 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkbWl0cnlmcmFuay5jb20lMkZhcnRpY2xlcyUyRmFpX2Zvcl9jb2RpbmdfaW5fMjAyNiU3Q2h0dHBzJTNBJTJGJTJGZG1pdHJ5ZnJhbmsuY29tJTJGYXJ0aWNsZXMlMkZhaV9mb3JfY29kaW5nX2luXzIwMjYlN0NUaGUlMjBzcGVjdHJ1bSUyMGJldHdlZW4lMjBjb2RpbmclMjBhbmQlMjB2aWJlJTIwY29kaW5nJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3NjMwODQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAwNCUyMERlYyUyMDIwMjYlMjAxNiUzQTMzJTNBNTMlMjAlMkIwMDAw",
+      "title": "The spectrum between coding and vibe coding",
+      "pubDate": "Fri, 04 Dec 2026 16:33:53 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGd2Vhdm9uJTJGd2Vhdm9uJTdDaHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGd2Vhdm9uJTJGd2Vhdm9uJTdDU2hvdyUyMEhOJTNBJTIwV2Vhdm9uJTJDJTIwOTkuOTMlMjUlMjBQYW5kb2MlMjBpbiUyMDkuMyUyME1CJTIwb2YlMjBSdXN0JTJDJTIwMTUtNTB4JTIwZmFzdGVyJTJDJTIwUERGJTIwd2l0aG91dCUyMFRlWCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzYyNjI1JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMDQlMjBEZWMlMjAyMDI2JTIwMTYlM0EwMyUzQTE5JTIwJTJCMDAwMA",
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "pubDate": "Fri, 04 Dec 2026 16:03:19 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhbi5keXdhLm5nJTJGZWNjLmh0bWwlN0NodHRwcyUzQSUyRiUyRmFuLmR5d2EubmclMkZlY2MuaHRtbCU3Q0RpZCUyMEFJJTIwcmVkaXNjb3ZlciUyMGElMjBjcnlwdG9ncmFwaGljJTIwYXR0YWNrJTIwTlNBJTIwaGFkJTIwa25vd24lMjBzaW5jZSUyMDIwMTUlM0YlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc2MjU4NSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDA0JTIwRGVjJTIwMjAyNiUyMDE2JTNBMDAlM0ExMSUyMCUyQjAwMDA",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "pubDate": "Fri, 04 Dec 2026 16:00:11 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZobmpvYnMubWF0aGlldWxhcm9zZS5jb20lMkYlN0NodHRwcyUzQSUyRiUyRmhuam9icy5tYXRoaWV1bGFyb3NlLmNvbSUyRiU3Q0hOJTIwSm9icyUyMFRyZW5kcyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzYyNTU0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMDQlMjBEZWMlMjAyMDI2JTIwMTUlM0E1NyUzQTU3JTIwJTJCMDAwMA",
+      "title": "HN Jobs Trends",
+      "pubDate": "Fri, 04 Dec 2026 15:57:57 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjbGVhbnlvdXIudHYlN0NodHRwcyUzQSUyRiUyRmNsZWFueW91ci50diUyRiU3Q0NsZWFuWW91clRWJTNBJTIwUmVtb3ZlJTIwQWRzJTIwYW5kJTIwQmxvYXQlMjBmcm9tJTIwQW5kcm9pZCUyMFRWJTIwYW5kJTIwR29vZ2xlJTIwVFYlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc2MjM2OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDA0JTIwRGVjJTIwMjAyNiUyMDE1JTNBNDQlM0EyOSUyMCUyQjAwMDA",
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "pubDate": "Fri, 04 Dec 2026 15:44:29 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0YXJpZGVzLmNvbSUyRmJsb2clMkYyMDI2LTExLTI2LXdheCUyRiU3Q2h0dHBzJTNBJTJGJTJGdGFyaWRlcy5jb20lMkZibG9nJTJGMjAyNi0xMS0yNi13YXglMkYlN0NXYXglM0ElMjBBJTIwVXNlci1GcmllbmRseSUyMFN5bnRheCUyMGZvciUyMFdlYkFzc2VtYmx5JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3NjE4ODUlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAwNCUyMERlYyUyMDIwMjYlMjAxNSUzQTEyJTNBMjElMjAlMkIwMDAw",
+      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "pubDate": "Fri, 04 Dec 2026 15:12:21 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubWVsdXJuYS5jb20lMkZyZXNlYXJjaCUyRnBzYS1vbmxpbmUtZm9ybXMtY2FuLWNvbGxlY3QteW91ci1kYXRhLWV2ZW4taWYteW91LW5ldmVyLWhpdC1zdWJtaXQlMkYlN0NodHRwcyUzQSUyRiUyRnd3dy5tZWx1cm5hLmNvbSUyRnJlc2VhcmNoJTJGcHNhLW9ubGluZS1mb3Jtcy1jYW4tY29sbGVjdC15b3VyLWRhdGEtZXZlbi1pZi15b3UtbmV2ZXItaGl0LXN1Ym1pdCUyRiU3Q1VTJTIwYmFua3MlMjBhcmUlMjBzaGFyaW5nJTIwU29jaWFsJTIwU2VjdXJpdHklMjBudW1iZXJzJTIwd2l0aCUyMGFkdmVydGlzaW5nJTIwZ2lhbnRzJTIwUmVkZGl0JTJDJTIwWCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzU5OTU3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMDQlMjBEZWMlMjAyMDI2JTIwMTIlM0EzNyUzQTUyJTIwJTJCMDAwMA",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "pubDate": "Fri, 04 Dec 2026 12:37:52 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuZ290cHFjLmNvbSU3Q2h0dHBzJTNBJTJGJTJGd3d3LmdvdHBxYy5jb20lMkYlN0NHb3QlMjBQUUMlM0YlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc1OTU2OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDA0JTIwRGVjJTIwMjAyNiUyMDExJTNBNTAlM0EyMCUyMCUyQjAwMDA",
+      "title": "Got PQC?",
+      "pubDate": "Fri, 04 Dec 2026 11:50:20 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cudGltZGJnLmNvbSUyRnBvc3RzJTJGZGJnb3MtYWN0b3ItbW9kZWwlMkYlN0NodHRwcyUzQSUyRiUyRnd3dy50aW1kYmcuY29tJTJGcG9zdHMlMkZkYmdvcy1hY3Rvci1tb2RlbCUyRiU3Q0FuJTIwT1MlMjB3aXRoJTIwbm8lMjB0aHJlYWRzJTNBJTIwVGhlJTIwQWN0b3IlMjBNb2RlbCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzU4NTQyJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMDQlMjBEZWMlMjAyMDI2JTIwMDklM0EzNCUzQTEzJTIwJTJCMDAwMA",
+      "title": "An OS with no threads: The Actor Model",
+      "pubDate": "Fri, 04 Dec 2026 09:34:13 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmhib2Vjay5kZSUyRmFyY2hpdmVzJTJGOTEwLUhvdy1JLWFsbW9zdC1mb3VuZC10aGUtZU11ZGhyYS1kNC1Qcml2YXRlLUtleS5odG1sJTdDaHR0cHMlM0ElMkYlMkZibG9nLmhib2Vjay5kZSUyRmFyY2hpdmVzJTJGOTEwLUhvdy1JLWFsbW9zdC1mb3VuZC10aGUtZU11ZGhyYS1kNC1Qcml2YXRlLUtleS5odG1sJTdDSG93JTIwSSUyMGFsbW9zdCUyMGZvdW5kJTIwdGhlJTIwZU11ZGhyYSUyMGQlM0Q0JTIwUHJpdmF0ZSUyMEtleSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzU4Mzc2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMDQlMjBEZWMlMjAyMDI2JTIwMDklM0ExNSUzQTMxJTIwJTJCMDAwMA",
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "pubDate": "Fri, 04 Dec 2026 09:15:31 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0b3JuaWtlby5jb20lMkZhdm9pZGluZy1lbWJhcnJhc3NtZW50JTJGJTdDaHR0cHMlM0ElMkYlMkZ0b3JuaWtlby5jb20lMkZhdm9pZGluZy1lbWJhcnJhc3NtZW50JTJGJTdDQXZvaWRpbmclMjBlbWJhcnJhc3NtZW50JTIwaXMlMjBnZXR0aW5nJTIwZXhwZW5zaXZlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3NTc1NDglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAwNCUyMERlYyUyMDIwMjYlMjAwNyUzQTI5JTNBMTglMjAlMkIwMDAw",
+      "title": "Avoiding embarrassment is getting expensive",
+      "pubDate": "Fri, 04 Dec 2026 07:29:18 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
     }
   ]
