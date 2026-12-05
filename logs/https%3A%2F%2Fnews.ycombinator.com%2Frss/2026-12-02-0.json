@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-02",
     "newestItemDate": "2026-12-02",
-    "itemCount": 24,
-    "generatedAt": "2026-12-05T08:01:29.248Z"
+    "itemCount": 27,
+    "generatedAt": "2026-12-05T17:18:02.613Z"
   },
   "items": [
     {
@@ -150,6 +150,24 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZuYW5kMm1hcmlvLmdpdGh1Yi5pbyUyRnBvc3RzJTJGMjAyNiUyRno4NiUyRiU3Q2h0dHBzJTNBJTJGJTJGbmFuZDJtYXJpby5naXRodWIuaW8lMkZwb3N0cyUyRjIwMjYlMkZ6ODYlMkYlN0NCdWlsZGluZyUyMFo4NiUzQSUyMExlc3NvbnMlMjBmcm9tJTIwSW1wbGVtZW50aW5nJTIwYW4lMjBPdXQtb2YtT3JkZXIlMjB4ODYlMjBDUFUlMjBvbiUyMEZQR0ElN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDcyOTg3OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDAyJTIwRGVjJTIwMjAyNiUyMDE1JTNBMDElM0EyMiUyMCUyQjAwMDA",
       "title": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
       "pubDate": "Wed, 02 Dec 2026 15:01:22 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-02-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzY2VuZS5wMTBub2RlLm9yZyUyRmVuJTdDaHR0cHMlM0ElMkYlMkZzY2VuZS5wMTBub2RlLm9yZyUyRmVuJTdDU2hvdyUyMEhOJTNBJTIwU2NlbmUucDEwbm9kZSUyMCVFMiU4MCU5MyUyMEElMjBoYW5kYm9vayUyMG9mJTIwY2FtZXJhJTIwYW5nbGVzJTJDJTIwc2hvdHMlMjBhbmQlMjBmaWxtJTIwdGVjaG5pcXVlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3MzQ3NjElMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAwMiUyMERlYyUyMDIwMjYlMjAxOSUzQTQzJTNBMjYlMjAlMkIwMDAw",
+      "title": "Show HN: Scene.p10node – A handbook of camera angles, shots and film technique",
+      "pubDate": "Wed, 02 Dec 2026 19:43:26 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-02-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZiZXJuc3RlaW5iZWFyLmNvbSUyRmJsb2clMkZzc2EtYnl0ZWNvZGUlMkYlN0NodHRwcyUzQSUyRiUyRmJlcm5zdGVpbmJlYXIuY29tJTJGYmxvZyUyRnNzYS1ieXRlY29kZSUyRiU3Q1NTQSUyMGZyb20lMjBCeXRlY29kZSUzQSUyMEltcGVyYXRpdmUlMjBQZWFybCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzMwNTI2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMDIlMjBEZWMlMjAyMDI2JTIwMTUlM0E0MCUzQTA4JTIwJTJCMDAwMA",
+      "title": "SSA from Bytecode: Imperative Pearl",
+      "pubDate": "Wed, 02 Dec 2026 15:40:08 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-02-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhcnN0ZWNobmljYS5jb20lMkZzY2llbmNlJTJGMjAyNiUyRjEyJTJGbWFraW5nLWNlbWVudC1pbi1zZWNvbmRzLWp1c3QtbmVlZHMtYS1yZWFsbHktYmlnLW1pY3Jvd2F2ZSUyRiU3Q2h0dHBzJTNBJTJGJTJGYXJzdGVjaG5pY2EuY29tJTJGc2NpZW5jZSUyRjIwMjYlMkYxMiUyRm1ha2luZy1jZW1lbnQtaW4tc2Vjb25kcy1qdXN0LW5lZWRzLWEtcmVhbGx5LWJpZy1taWNyb3dhdmUlMkYlN0NNYWtpbmclMjBjZW1lbnQlMjBpbiUyMHNlY29uZHMlMjBqdXN0JTIwbmVlZHMlMjBhJTIwYmlnJTIwbWljcm93YXZlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3MjMxNDUlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAwMiUyMERlYyUyMDIwMjYlMjAwMCUzQTEzJTNBMjQlMjAlMkIwMDAw",
+      "title": "Making cement in seconds just needs a big microwave",
+      "pubDate": "Wed, 02 Dec 2026 00:13:24 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-02-0.json"
     }
   ]

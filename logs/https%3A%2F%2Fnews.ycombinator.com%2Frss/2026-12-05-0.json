@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-05",
     "newestItemDate": "2026-12-05",
-    "itemCount": 9,
-    "generatedAt": "2026-12-05T08:01:29.247Z"
+    "itemCount": 29,
+    "generatedAt": "2026-12-05T17:18:02.613Z"
   },
   "items": [
     {
@@ -60,6 +60,126 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZlY2hvLmxzJTJGZG90cy1jd2MlMkYlN0NodHRwcyUzQSUyRiUyRmVjaG8ubHMlMkZkb3RzLWN3YyUyRiU3Q015JTIwT3BlbkFJJTIwRG90JTIwbWFkZSUyMGElMjBkaXNjb3ZlcnklMjB3aXRob3V0JTIwbWUlMjBhc2tpbmclN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc2ODgzNCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1NhdCUyQyUyMDA1JTIwRGVjJTIwMjAyNiUyMDAwJTNBMzIlM0E0MiUyMCUyQjAwMDA",
       "title": "My OpenAI Dot made a discovery without me asking",
       "pubDate": "Sat, 05 Dec 2026 00:32:42 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-05-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtaXN0cmFsLmFpJTJGcHJvZHVjdHMlMkZ2aWJlJTJGJTdDaHR0cHMlM0ElMkYlMkZtaXN0cmFsLmFpJTJGcHJvZHVjdHMlMkZ2aWJlJTJGJTdDTWlzdHJhbCUyMFZpYmUlM0ElMjBUaGUlMjBjb2RpbmclMjBhZ2VudCUyMGZvciUyMGNob25reSUyMGNvZGViYXNlcyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzc0NTc4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU2F0JTJDJTIwMDUlMjBEZWMlMjAyMDI2JTIwMTUlM0EzOCUzQTM2JTIwJTJCMDAwMA",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "pubDate": "Sat, 05 Dec 2026 15:38:36 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-05-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuY3R2bmV3cy5jYSUyRnNjaS10ZWNoJTJGYXJ0aWNsZSUyRndoeS1zb21lLWRlZmVuY2UtY29tcGFuaWVzLWZlZWwtZXhwb3NlZC1hZnRlci10aGUtYWktY3liZXJhdHRhY2stb24tY2FuYWRhJTJGJTdDaHR0cHMlM0ElMkYlMkZ3d3cuY3R2bmV3cy5jYSUyRnNjaS10ZWNoJTJGYXJ0aWNsZSUyRndoeS1zb21lLWRlZmVuY2UtY29tcGFuaWVzLWZlZWwtZXhwb3NlZC1hZnRlci10aGUtYWktY3liZXJhdHRhY2stb24tY2FuYWRhJTJGJTdDQUklMjBDeWJlcmF0dGFjayUyMG9uJTIwdGhlJTIwR292ZXJubWVudCUyMG9mJTIwQ2FuYWRhJTIwaGFzJTIwbGVmdCUyMGRlZmVuY2UlMjB2dWxuZXJhYmxlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3NzQ1MzMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTYXQlMkMlMjAwNSUyMERlYyUyMDIwMjYlMjAxNSUzQTM0JTNBMDclMjAlMkIwMDAw",
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "pubDate": "Sat, 05 Dec 2026 15:34:07 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-05-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuY2VsbC5jb20lMkZpc2NpZW5jZSUyRmZ1bGx0ZXh0JTJGUzI1ODktMDA0MigyNikwMzgwNy0xJTdDaHR0cHMlM0ElMkYlMkZ3d3cuY2VsbC5jb20lMkZpc2NpZW5jZSUyRmZ1bGx0ZXh0JTJGUzI1ODktMDA0MigyNikwMzgwNy0xJTdDRXhlcmNpc2UlMjBtYXklMjBpbmNyZWFzZSUyMG11c2NsZSUyMHNpemUlMjBwcmltYXJpbHklMjBieSUyMHJlZHVjaW5nJTIwcHJvdGVpbiUyMGJyZWFrZG93biU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzczOTY0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU2F0JTJDJTIwMDUlMjBEZWMlMjAyMDI2JTIwMTQlM0EzNCUzQTA4JTIwJTJCMDAwMA",
+      "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+      "pubDate": "Sat, 05 Dec 2026 14:34:08 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-05-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZqb3VybmFscy5zYWdlcHViLmNvbSUyRmRvaSUyRjEwLjExNzclMkYxMDk0OTk2ODI2MTQ4NzQ0MiU3Q2h0dHBzJTNBJTJGJTJGam91cm5hbHMuc2FnZXB1Yi5jb20lMkZkb2klMkYxMC4xMTc3JTJGMTA5NDk5NjgyNjE0ODc0NDIlN0NBSS1Ecml2ZW4lMjBTY2FtJTIwRWNvbm9teSUzQSUyMFBlcnN1YXNpb24lMjBLbm93bGVkZ2UlMkMlMjBDb25zdW1lciUyMFZ1bG5lcmFiaWxpdHklMjBFbXBvd2VybWVudCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzczODY3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU2F0JTJDJTIwMDUlMjBEZWMlMjAyMDI2JTIwMTQlM0EyMyUzQTQ5JTIwJTJCMDAwMA",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "pubDate": "Sat, 05 Dec 2026 14:23:49 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-05-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZybHZyYm9vay5jb20lMkYlN0NodHRwcyUzQSUyRiUyRnJsdnJib29rLmNvbSUyRiU3Q1JlaW5mb3JjZW1lbnQlMjBMZWFybmluZyUyMGZyb20lMjBWZXJpZmlhYmxlJTIwUmV3YXJkcyUyMChlQm9vayklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc3MzgyNyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1NhdCUyQyUyMDA1JTIwRGVjJTIwMjAyNiUyMDE0JTNBMTglM0EwNCUyMCUyQjAwMDA",
+      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+      "pubDate": "Sat, 05 Dec 2026 14:18:04 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-05-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ2cGV0ZXJzc29uLmNvbSUyRjIwMjYlMkYxMiUyRjA1JTJGYXJlLXlvdXItaGFyZHdhcmUta2V5cy1zdGlsbC1zYWZlJTJGJTdDaHR0cHMlM0ElMkYlMkZ2cGV0ZXJzc29uLmNvbSUyRjIwMjYlMkYxMiUyRjA1JTJGYXJlLXlvdXItaGFyZHdhcmUta2V5cy1zdGlsbC1zYWZlJTJGJTdDQXJlJTIwWW91ciUyMEhhcmR3YXJlJTIwS2V5cyUyMFN0aWxsJTIwU2FmZSUzRiUyMFN0ZWVsbWFubmluZyUyMHRoZSUyME5TQSUyMFBhbmljJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3NzM2MzQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTYXQlMkMlMjAwNSUyMERlYyUyMDIwMjYlMjAxNCUzQTAwJTNBMDIlMjAlMkIwMDAw",
+      "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+      "pubDate": "Sat, 05 Dec 2026 14:00:02 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-05-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZlbWktaC5jb20lMkZhcnRpY2xlcyUyRmJpbmFyeS1saWZ0aW5nLmh0bWwlN0NodHRwcyUzQSUyRiUyRmVtaS1oLmNvbSUyRmFydGljbGVzJTJGYmluYXJ5LWxpZnRpbmcuaHRtbCU3Q0JpbmFyeSUyMExpZnRpbmclN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc3MzUyNyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1NhdCUyQyUyMDA1JTIwRGVjJTIwMjAyNiUyMDEzJTNBNTAlM0E1OSUyMCUyQjAwMDA",
+      "title": "Binary Lifting",
+      "pubDate": "Sat, 05 Dec 2026 13:50:59 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-05-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuY2F0cGFzc3dvcmQuY29tJTdDaHR0cHMlM0ElMkYlMkZ3d3cuY2F0cGFzc3dvcmQuY29tJTJGJTdDV2Vic2l0ZSUyMHdoZXJlJTIwYW4lMjBhbmltYXRlZCUyMGNhdCUyMGdlbmVyYXRlcyUyMHlvdXIlMjBwYXNzd29yZCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzczNTE2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU2F0JTJDJTIwMDUlMjBEZWMlMjAyMDI2JTIwMTMlM0E0OSUzQTQ5JTIwJTJCMDAwMA",
+      "title": "Website where an animated cat generates your password",
+      "pubDate": "Sat, 05 Dec 2026 13:49:49 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-05-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZraWRnZXIuc2l0ZSUyRnRob3VnaHRzJTJGanVzdC1rbm93LXN0dWZmJTJGJTdDaHR0cHMlM0ElMkYlMkZraWRnZXIuc2l0ZSUyRnRob3VnaHRzJTJGanVzdC1rbm93LXN0dWZmJTJGJTdDSnVzdCUyMGtub3clMjBzdHVmZi4lMjAoT3IlMkMlMjBob3clMjB0byUyMGFjaGlldmUlMjBzdWNjZXNzJTIwaW4lMjBhJTIwbWFjaGluZSUyMGxlYXJuaW5nJTIwUGhEKSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzczMzg2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU2F0JTJDJTIwMDUlMjBEZWMlMjAyMDI2JTIwMTMlM0EzNiUzQTU3JTIwJTJCMDAwMA",
+      "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+      "pubDate": "Sat, 05 Dec 2026 13:36:57 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-05-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGZXNsaW50JTJGZXNsaW50JTJGZGlzY3Vzc2lvbnMlMkYyMTYyNiU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRmVzbGludCUyRmVzbGludCUyRmRpc2N1c3Npb25zJTJGMjE2MjYlN0NXaHklMjBub3QlMjByZXdyaXRlJTIwRVNMaW50JTIwaW4lMjBSdXN0JTNGJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3NzMyMjQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTYXQlMkMlMjAwNSUyMERlYyUyMDIwMjYlMjAxMyUzQTE5JTNBNTUlMjAlMkIwMDAw",
+      "title": "Why not rewrite ESLint in Rust?",
+      "pubDate": "Sat, 05 Dec 2026 13:19:55 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-05-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuZW11c3R1ZGlvLm5ldCUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LmVtdXN0dWRpby5uZXQlMkYlN0NFbXVTdHVkaW8lMjAwLjUwJTIwJUUyJTgwJTkzJTIwd3JpdGUlMjBhbmQlMjBkZWJ1ZyUyMGNvZGUlMjBvbiUyMHZpbnRhZ2UlMjBjb21wdXRlcnMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc3MzExMyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1NhdCUyQyUyMDA1JTIwRGVjJTIwMjAyNiUyMDEzJTNBMDclM0EyMSUyMCUyQjAwMDA",
+      "title": "EmuStudio 0.50 – write and debug code on vintage computers",
+      "pubDate": "Sat, 05 Dec 2026 13:07:21 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-05-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGb3BlbmFpJTJGbWNwZnMlN0NodHRwcyUzQSUyRiUyRmdpdGh1Yi5jb20lMkZvcGVuYWklMkZtY3BmcyU3Q09wZW5BSSUyMG1jcGZzJTNBJTIwTUNQJTIwRmlsZXN5c3RlbSUyMFRvb2xzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3NzMxMDUlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTYXQlMkMlMjAwNSUyMERlYyUyMDIwMjYlMjAxMyUzQTA2JTNBMDglMjAlMkIwMDAw",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "pubDate": "Sat, 05 Dec 2026 13:06:08 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-05-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGb3BlbnNzaCUyRm9wZW5zc2gtcG9ydGFibGUlMkZjb21taXQlMkY1YjYzZGEyNGQzOTNlYzVmMDhlYzQzNzFlMDliNjkyZmM4NjU4N2E4JTdDaHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGb3BlbnNzaCUyRm9wZW5zc2gtcG9ydGFibGUlMkZjb21taXQlMkY1YjYzZGEyNGQzOTNlYzVmMDhlYzQzNzFlMDliNjkyZmM4NjU4N2E4JTdDT3BlblNTSCUzQSUyMCUyMnN3aXRjaCUyMGRlZmF1bHQlMjBrZXklMjB0eXBlJTIwZ2VuZXJhdGVkJTIwdG8lMjBFQ0RTQSUyME5JU1RQMzg0JTIyJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3NzI5NzclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTYXQlMkMlMjAwNSUyMERlYyUyMDIwMjYlMjAxMiUzQTUxJTNBMDclMjAlMkIwMDAw",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "pubDate": "Sat, 05 Dec 2026 12:51:07 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-05-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGbWljcm90dW4lMkZtaWNyb3R1bi1ib290JTdDaHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGbWljcm90dW4lMkZtaWNyb3R1bi1ib290JTdDU2hvdyUyMEhOJTNBJTIwUG9zdC1xdWFudHVtJTIwc2VjdXJlJTIwYm9vdCUyMGZvciUyMHRoZSUyMEVTUDMyJTIwYW5kJTIwUGljbyUyMDIlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc3Mjk3MiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1NhdCUyQyUyMDA1JTIwRGVjJTIwMjAyNiUyMDEyJTNBNTAlM0E0OSUyMCUyQjAwMDA",
+      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "pubDate": "Sat, 05 Dec 2026 12:50:49 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-05-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cudnVsbmNoZWNrLmNvbSUyRmJsb2clMkZvcGVuZW1yLXVuZGVyLXNpZWdlJTdDaHR0cHMlM0ElMkYlMkZ3d3cudnVsbmNoZWNrLmNvbSUyRmJsb2clMkZvcGVuZW1yLXVuZGVyLXNpZWdlJTdDT3BlbkVNUiUyMEVsZWN0cm9uaWMlMjBIZWFsdGglMjBSZWNvcmQlMjBQbGF0Zm9ybSUyMFVuZGVyJTIwU2llZ2UlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc3Mjg4MSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1NhdCUyQyUyMDA1JTIwRGVjJTIwMjAyNiUyMDEyJTNBMzclM0EyMSUyMCUyQjAwMDA",
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "pubDate": "Sat, 05 Dec 2026 12:37:21 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-05-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGamlhbWlucmVzJTJGZHJvcC10aGUtZmZuJTdDaHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGamlhbWlucmVzJTJGZHJvcC10aGUtZmZuJTdDRHJvcCUyMHRoZSUyMEZGTiUyMCVFMiU4MCU5MyUyMEElMjBDb2x1bW4lMjBBdHRlbnRpb24lMjBUcmFuc2Zvcm1lciUyMGZvciUyMFRpbnlTdG9yaWVzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3NzI4MTMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTYXQlMkMlMjAwNSUyMERlYyUyMDIwMjYlMjAxMiUzQTI1JTNBMjYlMjAlMkIwMDAw",
+      "title": "Drop the FFN – A Column Attention Transformer for TinyStories",
+      "pubDate": "Sat, 05 Dec 2026 12:25:26 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-05-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0b3JuaWtlby5jb20lMkZ5b3VyLWF0dGVudGlvbi1jb3N0cy0xMDBrJTJGJTdDaHR0cHMlM0ElMkYlMkZ0b3JuaWtlby5jb20lMkZ5b3VyLWF0dGVudGlvbi1jb3N0cy0xMDBrJTJGJTdDWW91ciUyMEF0dGVudGlvbiUyMENvc3RzJTIwJTI0MTAwayU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzcyMTY5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU2F0JTJDJTIwMDUlMjBEZWMlMjAyMDI2JTIwMTAlM0E0MSUzQTUzJTIwJTJCMDAwMA",
+      "title": "Your Attention Costs $100k",
+      "pubDate": "Sat, 05 Dec 2026 10:41:53 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-05-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjYWxtYXR0ZXJzLmRpZ2l0YWxkZW1vY3JhY3kub3JnJTJGYmlsbHMlMkZiLTI5Mjc4JTdDaHR0cHMlM0ElMkYlMkZjYWxtYXR0ZXJzLmRpZ2l0YWxkZW1vY3JhY3kub3JnJTJGYmlsbHMlMkZiLTI5Mjc4JTdDQ2FsaWZvcm5pYSUyMHRvJTIwcmVxdWlyZSUyMGJ1c2luZXNzZXMlMjB0byUyMHByb3ZpZGUlMjBjdXN0b21lcnMlMjB3aXRoJTIwaHVtYW4lMjBzdXBwb3J0JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3NzEzMTklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTYXQlMkMlMjAwNSUyMERlYyUyMDIwMjYlMjAwOCUzQTAwJTNBNTglMjAlMkIwMDAw",
+      "title": "California to require businesses to provide customers with human support",
+      "pubDate": "Sat, 05 Dec 2026 08:00:58 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-05-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmNyLnlwLnRvJTJGMjAyMjA4MDUtbnNhLmh0bWwlN0NodHRwcyUzQSUyRiUyRmJsb2cuY3IueXAudG8lMkYyMDIyMDgwNS1uc2EuaHRtbCU3Q05TQSUyQyUyME5JU1QlMkMlMjBhbmQlMjBwb3N0LXF1YW50dW0lMjBjcnlwdG9ncmFwaHklMjAoMjAyMiklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc3MDg5NiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1NhdCUyQyUyMDA1JTIwRGVjJTIwMjAyNiUyMDA2JTNBMjklM0EzNiUyMCUyQjAwMDA",
+      "title": "NSA, NIST, and post-quantum cryptography (2022)",
+      "pubDate": "Sat, 05 Dec 2026 06:29:36 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-05-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtaWNyb3NvZnQuZ2l0aHViLmlvJTJGRnJlZUhhbmQlMkYlN0NodHRwcyUzQSUyRiUyRm1pY3Jvc29mdC5naXRodWIuaW8lMkZGcmVlSGFuZCUyRiU3Q0ZyZWVIYW5kJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3NzA2MTIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTYXQlMkMlMjAwNSUyMERlYyUyMDIwMjYlMjAwNSUzQTI5JTNBNDAlMjAlMkIwMDAw",
+      "title": "FreeHand",
+      "pubDate": "Sat, 05 Dec 2026 05:29:40 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-05-0.json"
     }
   ]
