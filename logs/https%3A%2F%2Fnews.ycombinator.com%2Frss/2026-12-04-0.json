@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-04",
     "newestItemDate": "2026-12-04",
-    "itemCount": 38,
-    "generatedAt": "2026-12-04T23:20:45.858Z"
+    "itemCount": 40,
+    "generatedAt": "2026-12-05T08:01:29.247Z"
   },
   "items": [
     {
@@ -234,6 +234,18 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ0b3JuaWtlby5jb20lMkZhdm9pZGluZy1lbWJhcnJhc3NtZW50JTJGJTdDaHR0cHMlM0ElMkYlMkZ0b3JuaWtlby5jb20lMkZhdm9pZGluZy1lbWJhcnJhc3NtZW50JTJGJTdDQXZvaWRpbmclMjBlbWJhcnJhc3NtZW50JTIwaXMlMjBnZXR0aW5nJTIwZXhwZW5zaXZlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3NTc1NDglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAwNCUyMERlYyUyMDIwMjYlMjAwNyUzQTI5JTNBMTglMjAlMkIwMDAw",
       "title": "Avoiding embarrassment is getting expensive",
       "pubDate": "Fri, 04 Dec 2026 07:29:18 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubmV3c2NpZW50aXN0LmNvbSUyRmFydGljbGUlMkYyNjAyNDcyLW9wZW5haS1zb2x2ZWQtYS1odWdlLXByb2JsZW0taW4tY29tcHV0ZXItc2NpZW5jZS1hbmQtZGlkbnQtZXZlbi1ub3RpY2UlMkYlN0NodHRwcyUzQSUyRiUyRnd3dy5uZXdzY2llbnRpc3QuY29tJTJGYXJ0aWNsZSUyRjI2MDI0NzItb3BlbmFpLXNvbHZlZC1hLWh1Z2UtcHJvYmxlbS1pbi1jb21wdXRlci1zY2llbmNlLWFuZC1kaWRudC1ldmVuLW5vdGljZSUyRiU3Q09wZW5BSSdzJTIwbWF0cml4JTIwbXVsdGlwbGljYXRpb24lMjBwYXBlciUyMHNvbHZlZCUyMGElMjBoYXJkZXIlMjBwcm9ibGVtJTIwaW4lMjBjb21wdXRlciUyMHNjaWVuY2UlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc2NzUxOSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDA0JTIwRGVjJTIwMjAyNiUyMDIyJTNBMDElM0EyNCUyMCUyQjAwMDA",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "pubDate": "Fri, 04 Dec 2026 22:01:24 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZydXN0LmZhY2VwdW5jaC5jb20lMkZuZXdzJTJGc2tpbi1kZWVwJTIzUnVzdEVuZ2luZSU3Q2h0dHBzJTNBJTJGJTJGcnVzdC5mYWNlcHVuY2guY29tJTJGbmV3cyUyRnNraW4tZGVlcCUyM1J1c3RFbmdpbmUlN0NSdXN0JTIwKGdhbWUpJTIwaXMlMjBiZWluZyUyMHJld3JpdHRlbiUyMGluJTIwQyUyMyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzY1MjEzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMDQlMjBEZWMlMjAyMDI2JTIwMTglM0E1NyUzQTQ2JTIwJTJCMDAwMA",
+      "title": "Rust (game) is being rewritten in C#",
+      "pubDate": "Fri, 04 Dec 2026 18:57:46 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
     }
   ]

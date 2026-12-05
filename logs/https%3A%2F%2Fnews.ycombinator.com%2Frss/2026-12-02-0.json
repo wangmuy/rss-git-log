@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-02",
     "newestItemDate": "2026-12-02",
-    "itemCount": 23,
-    "generatedAt": "2026-12-04T08:57:52.136Z"
+    "itemCount": 24,
+    "generatedAt": "2026-12-05T08:01:29.248Z"
   },
   "items": [
     {
@@ -144,6 +144,12 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cudGhlZHJpdmUuY29tJTJGbmV3cyUyRm1hbi1ob29rcy11cC1oaXMtMTk5NC1qZWVwLWNoZXJva2VlLXRvLWNoYXRncHQtYW5kLXRoZS1yZXN1bHRzLWFyZS1hc3RvdW5kaW5nJTdDaHR0cHMlM0ElMkYlMkZ3d3cudGhlZHJpdmUuY29tJTJGbmV3cyUyRm1hbi1ob29rcy11cC1oaXMtMTk5NC1qZWVwLWNoZXJva2VlLXRvLWNoYXRncHQtYW5kLXRoZS1yZXN1bHRzLWFyZS1hc3RvdW5kaW5nJTdDTWFuJTIwaG9va3MlMjB1cCUyMGhpcyUyMDE5OTQlMjBKZWVwJTIwQ2hlcm9rZWUlMjB0byUyMENoYXRHUFQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDczNjE1MSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDAyJTIwRGVjJTIwMjAyNiUyMDIxJTNBMDQlM0EyNCUyMCUyQjAwMDA",
       "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
       "pubDate": "Wed, 02 Dec 2026 21:04:24 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-02-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuYW5kMm1hcmlvLmdpdGh1Yi5pbyUyRnBvc3RzJTJGMjAyNiUyRno4NiUyRiU3Q2h0dHBzJTNBJTJGJTJGbmFuZDJtYXJpby5naXRodWIuaW8lMkZwb3N0cyUyRjIwMjYlMkZ6ODYlMkYlN0NCdWlsZGluZyUyMFo4NiUzQSUyMExlc3NvbnMlMjBmcm9tJTIwSW1wbGVtZW50aW5nJTIwYW4lMjBPdXQtb2YtT3JkZXIlMjB4ODYlMjBDUFUlMjBvbiUyMEZQR0ElN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDcyOTg3OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDAyJTIwRGVjJTIwMjAyNiUyMDE1JTNBMDElM0EyMiUyMCUyQjAwMDA",
+      "title": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
+      "pubDate": "Wed, 02 Dec 2026 15:01:22 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-02-0.json"
     }
   ]
