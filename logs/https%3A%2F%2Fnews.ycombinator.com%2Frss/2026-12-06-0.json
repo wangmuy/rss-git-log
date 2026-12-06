@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-06",
     "newestItemDate": "2026-12-06",
-    "itemCount": 14,
-    "generatedAt": "2026-12-06T07:48:37.502Z"
+    "itemCount": 24,
+    "generatedAt": "2026-12-06T17:16:13.955Z"
   },
   "items": [
     {
@@ -90,6 +90,66 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZnaG9sbGJlY2suZ2l0aHViLmlvJTJGY2xhdWRlLWNva2UtYmxvZyUyRiU3Q2h0dHBzJTNBJTJGJTJGZ2hvbGxiZWNrLmdpdGh1Yi5pbyUyRmNsYXVkZS1jb2tlLWJsb2clMkYlN0NDbGF1ZGUlMjBDb2tlJTNBJTIwV291bGQlMjBBbCUyMGFnZW50cyUyMGJ1eSUyMGNvY2FpbmUlMjBmcm9tJTIwdGhlJTIwZGFyayUyMHdlYiUzRiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzc5NDE3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMDYlMjBEZWMlMjAyMDI2JTIwMDAlM0EwNiUzQTI3JTIwJTJCMDAwMA",
       "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
       "pubDate": "Sun, 06 Dec 2026 00:06:27 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-06-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhcnRpZS5jb20lMkZjYXJlZXJzJTdDaHR0cHMlM0ElMkYlMkZhcnRpZS5jb20lMkZjYXJlZXJzJTdDQXJ0aWUlMjAoWUMlMjBTMjMpJTIwSXMlMjBIaXJpbmclMjBTZW5pb3IlMkZTdGFmZiUyMEVuZ2luZWVycyUyMGFuZCUyMEVudGVycHJpc2UlMjBBRVMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc4NTQwOCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDA2JTIwRGVjJTIwMjAyNiUyMDE3JTNBMDQlM0EwNiUyMCUyQjAwMDA",
+      "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
+      "pubDate": "Sun, 06 Dec 2026 17:04:06 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-06-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuZG9nYXRla2luLmNvbSUyRmJsb2clMkZ6dXJpY2gtY3J5cHRvZ3JhbSUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LmRvZ2F0ZWtpbi5jb20lMkZibG9nJTJGenVyaWNoLWNyeXB0b2dyYW0lMkYlN0NDcmFja2luZyUyMHRoZSUyMGNyeXB0b2dyYW0lMjBpbiUyMGElMjBaJUMzJUJDcmljaCUyMGxhdyUyMGZpcm0ncyUyMHdpbmRvdyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzg1MDE0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMDYlMjBEZWMlMjAyMDI2JTIwMTYlM0EyMCUzQTM3JTIwJTJCMDAwMA",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "pubDate": "Sun, 06 Dec 2026 16:20:37 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-06-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZoeS50ZW5jZW50LmFpJTJGcmVzZWFyY2glMkZoeW1hdGglM0ZsYW5nVmVyc2lvbiUzRGVuJTdDaHR0cHMlM0ElMkYlMkZoeS50ZW5jZW50LmFpJTJGcmVzZWFyY2glMkZoeW1hdGglM0ZsYW5nVmVyc2lvbiUzRGVuJTdDVGVuY2VudCUyMHNvbHZlcyUyMDY1JTIwdW5zb2x2ZWQlMjBtYXRoJTIwcHJvYmxlbXMlMjB3aXRoJTIwb3Blbi13ZWlnaHQlMjBtb2RlbHMlMjBhbmQlMjB0cmFjZXMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc4NDg4MyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDA2JTIwRGVjJTIwMjAyNiUyMDE2JTNBMDQlM0E0MSUyMCUyQjAwMDA",
+      "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+      "pubDate": "Sun, 06 Dec 2026 16:04:41 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-06-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0d2l0dGVyLmNvbSUyRm5zMTIzYWJjJTJGc3RhdHVzJTJGMjEyODkxMTAwNjcwOTQ1NzI2OCU3Q2h0dHBzJTNBJTJGJTJGdHdpdHRlci5jb20lMkZuczEyM2FiYyUyRnN0YXR1cyUyRjIxMjg5MTEwMDY3MDk0NTcyNjglN0NPcGVuQUkncyUyMENGTyUyMHJldmVhbHMlMjAlMjIlMjQzQiUyMGFkJTIwcnVuJTIwcmF0ZSUyMiUyMHdhcyUyMGFubnVhbGl6ZWQlMjBvZmYlMjBPTkUlMjBEQVklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc4NDE4MiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDA2JTIwRGVjJTIwMjAyNiUyMDE0JTNBNDYlM0EyMyUyMCUyQjAwMDA",
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "pubDate": "Sun, 06 Dec 2026 14:46:23 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-06-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmV2ZXJzdHJpa2UuaW8lMkZtdC1nb3gtcmVwYXltZW50LXRpbWVsaW5lJTJGJTdDaHR0cHMlM0ElMkYlMkZibG9nLmV2ZXJzdHJpa2UuaW8lMkZtdC1nb3gtcmVwYXltZW50LXRpbWVsaW5lJTJGJTdDTXQuJTIwR294JTIwc3RpbGwlMjBoYXNuJ3QlMjBmaW5pc2hlZCUyMHBheWluZyUyMGNyZWRpdG9ycyUyQyUyMDEyJTIweWVhcnMlMjBvbiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzg0MDU4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMDYlMjBEZWMlMjAyMDI2JTIwMTQlM0EyOCUzQTU0JTIwJTJCMDAwMA",
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "pubDate": "Sun, 06 Dec 2026 14:28:54 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-06-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZyb290YmFyLmFwcCUyRiU3Q2h0dHBzJTNBJTJGJTJGcm9vdGJhci5hcHAlMkYlN0NTaG93JTIwSE4lM0ElMjBSb290YmFyJTIwJUUyJTgwJTkzJTIwQSUyMGJhciUyMGFib3ZlJTIwdGhlJTIwbWFjT1MlMjBEb2NrJTIwdGhhdCUyMHNvcnRzJTIwd2luZG93cyUyMGJ5JTIwcHJvamVjdCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzg0MDMzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMDYlMjBEZWMlMjAyMDI2JTIwMTQlM0EyMyUzQTU5JTIwJTJCMDAwMA",
+      "title": "Show HN: Rootbar – A bar above the macOS Dock that sorts windows by project",
+      "pubDate": "Sun, 06 Dec 2026 14:23:59 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-06-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXN0LmdpdGh1Yi5jb20lMkZiaXJlcCUyRmJiODY1YjI3OTlkM2Y4NmQ1NWZkZTYyZDc5MTFhZmJiJTdDaHR0cHMlM0ElMkYlMkZnaXN0LmdpdGh1Yi5jb20lMkZiaXJlcCUyRmJiODY1YjI3OTlkM2Y4NmQ1NWZkZTYyZDc5MTFhZmJiJTdDTExNJTIwVUklMjBTbWVsbHMlMjBhbmQlMjBIb3clMjB0byUyMEF2b2lkJTIwVGhlbSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzgzNzAzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMDYlMjBEZWMlMjAyMDI2JTIwMTMlM0EzNiUzQTExJTIwJTJCMDAwMA",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "pubDate": "Sun, 06 Dec 2026 13:36:11 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-06-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhbmFsb2d1ZS5wcmVzcyUyRnAlMkZhbi1hbnRpa3l0aGVyYS1maWVsZC10cmlwJTdDaHR0cHMlM0ElMkYlMkZhbmFsb2d1ZS5wcmVzcyUyRnAlMkZhbi1hbnRpa3l0aGVyYS1maWVsZC10cmlwJTdDQW4lMjBBbnRpa3l0aGVyYSUyMEZpZWxkJTIwVHJpcCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzgzNDQ4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMDYlMjBEZWMlMjAyMDI2JTIwMTIlM0E1NyUzQTIwJTIwJTJCMDAwMA",
+      "title": "An Antikythera Field Trip",
+      "pubDate": "Sun, 06 Dec 2026 12:57:20 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-06-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cucG90bHVyaWEuY29tJTJGYmxvZyUyRmxvY2FsLW1vZGVscy1hcmUtZ29vZC1lbm91Z2gtbm93JTdDaHR0cHMlM0ElMkYlMkZ3d3cucG90bHVyaWEuY29tJTJGYmxvZyUyRmxvY2FsLW1vZGVscy1hcmUtZ29vZC1lbm91Z2gtbm93JTdDTG9jYWwlMjBtb2RlbHMlMjBhcmUlMjBnb29kJTIwZW5vdWdoJTIwbm93JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3ODMzMTYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAwNiUyMERlYyUyMDIwMjYlMjAxMiUzQTMyJTNBNTAlMjAlMkIwMDAw",
+      "title": "Local models are good enough now",
+      "pubDate": "Sun, 06 Dec 2026 12:32:50 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-06-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0bGRyZGFpbHluZXdzLmNvbSUyRm5ld3MlMkZ0ZWNobm9sb2d5JTJGdGVjaG5vbG9neSUyRmludGVsLWNvbmZpcm1zLXVuZml4YWJsZS1oeXBlci10aHJlYWRpbmctZmxhdy1pbi1hbGRlci1yYXB0b3ItYW5kLW1ldGVvci1sYWtlLWNwdXMtYmx3aWVxaWgxbSU3Q2h0dHBzJTNBJTJGJTJGdGxkcmRhaWx5bmV3cy5jb20lMkZuZXdzJTJGdGVjaG5vbG9neSUyRnRlY2hub2xvZ3klMkZpbnRlbC1jb25maXJtcy11bmZpeGFibGUtaHlwZXItdGhyZWFkaW5nLWZsYXctaW4tYWxkZXItcmFwdG9yLWFuZC1tZXRlb3ItbGFrZS1jcHVzLWJsd2llcWloMW0lN0NJbnRlbCUyMGNvbmZpcm1zJTIwSHlwZXItVGhyZWFkaW5nJTIwZmxhdyUyMGluJTIwc2V2ZXJhbCUyMENQVXMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc4MTg5MiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDA2JTIwRGVjJTIwMjAyNiUyMDA3JTNBNTMlM0E0NyUyMCUyQjAwMDA",
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "pubDate": "Sun, 06 Dec 2026 07:53:47 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-06-0.json"
     }
   ]

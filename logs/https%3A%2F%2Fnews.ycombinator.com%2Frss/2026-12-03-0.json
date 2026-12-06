@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-03",
     "newestItemDate": "2026-12-03",
-    "itemCount": 27,
-    "generatedAt": "2026-12-06T07:48:37.502Z"
+    "itemCount": 28,
+    "generatedAt": "2026-12-06T17:16:13.956Z"
   },
   "items": [
     {
@@ -168,6 +168,12 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZuZXcubGlmZS5jb20lMkZzdG9yaWVzLWRldGFpbHMlMkZtaWNoYWVsLWxldmluLWNvbnNjaW91c25lc3MlN0NodHRwcyUzQSUyRiUyRm5ldy5saWZlLmNvbSUyRnN0b3JpZXMtZGV0YWlscyUyRm1pY2hhZWwtbGV2aW4tY29uc2Npb3VzbmVzcyU3Q0RvZXMlMjBhJTIwd29ybSUyMGhhdmUlMjB0aG91Z2h0cyUzRiUyMEElMjBjb252ZXJzYXRpb24lMjB3aXRoJTIwYmlvbG9naXN0JTIwTWljaGFlbCUyMExldmluJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3NDQ0MDQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAwMyUyMERlYyUyMDIwMjYlMjAxMiUzQTAyJTNBNTMlMjAlMkIwMDAw",
       "title": "Does a worm have thoughts? A conversation with biologist Michael Levin",
       "pubDate": "Thu, 03 Dec 2026 12:02:53 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-03-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubW9uLWNvZGUubmV0JTJGcG9zdCUyRjE4NiUyRmhhbmRsaW5nLWRhdGVzLWFuZC10aW1lcy1pbi1zcWwtcXVlcmllcy13aXRoLXBvc3RncmVzcWwlN0NodHRwcyUzQSUyRiUyRnd3dy5tb24tY29kZS5uZXQlMkZwb3N0JTJGMTg2JTJGaGFuZGxpbmctZGF0ZXMtYW5kLXRpbWVzLWluLXNxbC1xdWVyaWVzLXdpdGgtcG9zdGdyZXNxbCU3Q0hhbmRsaW5nJTIwZGF0ZXMlMjBhbmQlMjB0aW1lcyUyMGluJTIwU1FMJTIwcXVlcmllcyUyMHdpdGglMjBQb3N0Z3JlU1FMJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3NDM4NDAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAwMyUyMERlYyUyMDIwMjYlMjAxMCUzQTU5JTNBMjElMjAlMkIwMDAw",
+      "title": "Handling dates and times in SQL queries with PostgreSQL",
+      "pubDate": "Thu, 03 Dec 2026 10:59:21 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-03-0.json"
     }
   ]
