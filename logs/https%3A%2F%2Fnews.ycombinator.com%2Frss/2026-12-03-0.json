@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-03",
     "newestItemDate": "2026-12-03",
-    "itemCount": 28,
-    "generatedAt": "2026-12-06T17:16:13.956Z"
+    "itemCount": 30,
+    "generatedAt": "2026-12-07T08:33:35.535Z"
   },
   "items": [
     {
@@ -174,6 +174,18 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubW9uLWNvZGUubmV0JTJGcG9zdCUyRjE4NiUyRmhhbmRsaW5nLWRhdGVzLWFuZC10aW1lcy1pbi1zcWwtcXVlcmllcy13aXRoLXBvc3RncmVzcWwlN0NodHRwcyUzQSUyRiUyRnd3dy5tb24tY29kZS5uZXQlMkZwb3N0JTJGMTg2JTJGaGFuZGxpbmctZGF0ZXMtYW5kLXRpbWVzLWluLXNxbC1xdWVyaWVzLXdpdGgtcG9zdGdyZXNxbCU3Q0hhbmRsaW5nJTIwZGF0ZXMlMjBhbmQlMjB0aW1lcyUyMGluJTIwU1FMJTIwcXVlcmllcyUyMHdpdGglMjBQb3N0Z3JlU1FMJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3NDM4NDAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAwMyUyMERlYyUyMDIwMjYlMjAxMCUzQTU5JTNBMjElMjAlMkIwMDAw",
       "title": "Handling dates and times in SQL queries with PostgreSQL",
       "pubDate": "Thu, 03 Dec 2026 10:59:21 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-03-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZwcmVkaWN0YWJsZWRlc2lnbnMuY29tJTJGaGFyZHdhcmUtZGVzaWduLXJ1bGVzLW5ldmVyLWJyZWFrJTJGJTdDaHR0cHMlM0ElMkYlMkZwcmVkaWN0YWJsZWRlc2lnbnMuY29tJTJGaGFyZHdhcmUtZGVzaWduLXJ1bGVzLW5ldmVyLWJyZWFrJTJGJTdDSGFyZHdhcmUlMjBkZXNpZ24lMjBydWxlcyUyMHlvdSUyMHNob3VsZCUyMG5ldmVyJTIwYnJlYWslN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc1Mzk1NCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDAzJTIwRGVjJTIwMjAyNiUyMDIzJTNBMjMlM0E0OSUyMCUyQjAwMDA",
+      "title": "Hardware design rules you should never break",
+      "pubDate": "Thu, 03 Dec 2026 23:23:49 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-03-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLnRpZ3Jpcy5mciUyRjIwMjYlMkYxMiUyRjAyJTJGZnVubnktYnVncy1kbWEtbXl0aHMlMkYlN0NodHRwcyUzQSUyRiUyRmJsb2cudGlncmlzLmZyJTJGMjAyNiUyRjEyJTJGMDIlMkZmdW5ueS1idWdzLWRtYS1teXRocyUyRiU3Q0Z1bm55JTIwQnVncyUzQSUyMERNQSUyME15dGhzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3NDc0NTElMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAwMyUyMERlYyUyMDIwMjYlMjAxNSUzQTQxJTNBNTklMjAlMkIwMDAw",
+      "title": "Funny Bugs: DMA Myths",
+      "pubDate": "Thu, 03 Dec 2026 15:41:59 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-03-0.json"
     }
   ]
