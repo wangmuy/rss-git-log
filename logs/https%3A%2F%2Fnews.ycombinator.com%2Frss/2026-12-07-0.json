@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-07",
     "newestItemDate": "2026-12-07",
-    "itemCount": 7,
-    "generatedAt": "2026-12-07T08:33:35.534Z"
+    "itemCount": 24,
+    "generatedAt": "2026-12-08T05:10:01.424Z"
   },
   "items": [
     {
@@ -48,6 +48,108 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubWF0aC5pYXMuZWR1JTJGfmJoYXR0JTJGcmVzb2x1dGlvbnMlMkZpbmRleC5odG1sJTdDaHR0cHMlM0ElMkYlMkZ3d3cubWF0aC5pYXMuZWR1JTJGfmJoYXR0JTJGcmVzb2x1dGlvbnMlMkZpbmRleC5odG1sJTdDQW5vbnltb3VzJTIwTGVhbiUyMHByb29mJTIwb2YlMjByZXNvbHV0aW9uJTIwb2YlMjBzaW5ndWxhcml0aWVzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3OTAwODklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAwNyUyMERlYyUyMDIwMjYlMjAwMSUzQTU4JTNBNTglMjAlMkIwMDAw",
       "title": "Anonymous Lean proof of resolution of singularities",
       "pubDate": "Mon, 07 Dec 2026 01:58:58 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-07-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkYXZpZGJlc3Npcy5zdWJzdGFjay5jb20lMkZwJTJGYmV5b25kLXRoZS10aGVvcmVtLWVjb25vbXklN0NodHRwcyUzQSUyRiUyRmRhdmlkYmVzc2lzLnN1YnN0YWNrLmNvbSUyRnAlMkZiZXlvbmQtdGhlLXRoZW9yZW0tZWNvbm9teSU3Q0JleW9uZCUyMHRoZSUyMFRoZW9yZW0lMjBFY29ub215JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4MDI0MjQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAwNyUyMERlYyUyMDIwMjYlMjAyMyUzQTU2JTNBMTklMjAlMkIwMDAw",
+      "title": "Beyond the Theorem Economy",
+      "pubDate": "Mon, 07 Dec 2026 23:56:19 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-07-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0aGVyZWFkZXIubWl0cHJlc3MubWl0LmVkdSUyRnRoZS1saWZlLWFuZC10aW1lcy1vZi1jb2xvcmxlc3MtZ3JlZW4taWRlYXMtc2xlZXAtZnVyaW91c2x5JTJGJTdDaHR0cHMlM0ElMkYlMkZ0aGVyZWFkZXIubWl0cHJlc3MubWl0LmVkdSUyRnRoZS1saWZlLWFuZC10aW1lcy1vZi1jb2xvcmxlc3MtZ3JlZW4taWRlYXMtc2xlZXAtZnVyaW91c2x5JTJGJTdDVGhlJTIwbGlmZSUyMGFuZCUyMHRpbWVzJTIwb2YlMjAlMjJDb2xvcmxlc3MlMjBncmVlbiUyMGlkZWFzJTIwc2xlZXAlMjBmdXJpb3VzbHklMjIlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDgwMjM2MSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDA3JTIwRGVjJTIwMjAyNiUyMDIzJTNBNTAlM0E0NCUyMCUyQjAwMDA",
+      "title": "The life and times of \"Colorless green ideas sleep furiously\"",
+      "pubDate": "Mon, 07 Dec 2026 23:50:44 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-07-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmNvcmVkdW1wLmN4JTJGcCUyRmxldHMtbWFrZS1hLXRoZXJlbWluJTdDaHR0cHMlM0ElMkYlMkZibG9nLmNvcmVkdW1wLmN4JTJGcCUyRmxldHMtbWFrZS1hLXRoZXJlbWluJTdDTGV0J3MlMjBNYWtlJTIwYSUyMFRoZXJlbWluJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4MDIzMTIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAwNyUyMERlYyUyMDIwMjYlMjAyMyUzQTQ1JTNBMTMlMjAlMkIwMDAw",
+      "title": "Let's Make a Theremin",
+      "pubDate": "Mon, 07 Dec 2026 23:45:13 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-07-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnZXRmcm9zdGJ5dGUuZGV2JTJGJTNGdmlhJTNEaG4lN0NodHRwcyUzQSUyRiUyRmdldGZyb3N0Ynl0ZS5kZXYlMkYlM0Z2aWElM0RobiU3Q1Nob3clMjBITiUzQSUyMEZyb3N0Ynl0ZSUyMCVFMiU4MCU5MyUyMEElMjBsaWdodHdlaWdodCUyMExpbmVhciUyMGFsdGVybmF0aXZlJTIwZm9yJTIweW91JTIwYW5kJTIwQ2xhdWRlJTIwQ29kZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODAyMjQ2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMDclMjBEZWMlMjAyMDI2JTIwMjMlM0EzOCUzQTM2JTIwJTJCMDAwMA",
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "pubDate": "Mon, 07 Dec 2026 23:38:36 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-07-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZvcmNhLnNlY3VyaXR5JTJGcmVzb3VyY2VzJTJGYmxvZyUyRjIxLXllYXItb2xkLWxpbnV4LWtlcm5lbC1mbGF3LWVuYWJsZXMtZmlyZXdhbGwtYnlwYXNzLXZpYS1jcmFmdGVkLWlwdjYtcGFja2V0cyUyRiU3Q2h0dHBzJTNBJTJGJTJGb3JjYS5zZWN1cml0eSUyRnJlc291cmNlcyUyRmJsb2clMkYyMS15ZWFyLW9sZC1saW51eC1rZXJuZWwtZmxhdy1lbmFibGVzLWZpcmV3YWxsLWJ5cGFzcy12aWEtY3JhZnRlZC1pcHY2LXBhY2tldHMlMkYlN0MyMS15ZWFyLW9sZCUyMExpbnV4JTIwa2VybmVsJTIwZmxhdyUyMGVuYWJsZXMlMjBmaXJld2FsbCUyMGJ5cGFzcyUyMHZpYSUyMGNyYWZ0ZWQlMjBJUHY2JTIwcGFja2V0cyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODAwODMwJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMDclMjBEZWMlMjAyMDI2JTIwMjElM0EyMCUzQTQxJTIwJTJCMDAwMA",
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "pubDate": "Mon, 07 Dec 2026 21:20:41 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-07-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cub3BlbndhbGwuY29tJTJGbGlzdHMlMkZvc3Mtc2VjdXJpdHklMkYyMDI2JTJGMTIlMkYwNyUyRjMlN0NodHRwcyUzQSUyRiUyRnd3dy5vcGVud2FsbC5jb20lMkZsaXN0cyUyRm9zcy1zZWN1cml0eSUyRjIwMjYlMkYxMiUyRjA3JTJGMyU3Q1VucHJpdmlsZWdlZCUyMHVzZXJzJTIwY2FuJTIwaGlqYWNrJTIwVENQJTIwcG9ydHMlMjBvbiUyMExpbnV4JTIwa2VybmVscyUyMHNpbmNlJTIwNC4xMSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODAwNjc3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMDclMjBEZWMlMjAyMDI2JTIwMjElM0EwNiUzQTI2JTIwJTJCMDAwMA",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "pubDate": "Mon, 07 Dec 2026 21:06:26 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-07-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjb2hlcmUuY29tJTJGYmxvZyUyRnRyYW5zY3JpYmUtMiU3Q2h0dHBzJTNBJTJGJTJGY29oZXJlLmNvbSUyRmJsb2clMkZ0cmFuc2NyaWJlLTIlN0NDb2hlcmUlMjBUcmFuc2NyaWJlJTIwMiUzQSUyME9wZW4tV2VpZ2h0JTIwU3BlZWNoJTIwUmVjb2duaXRpb24lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc5OTY2MiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDA3JTIwRGVjJTIwMjAyNiUyMDE5JTNBNDklM0E1NCUyMCUyQjAwMDA",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "pubDate": "Mon, 07 Dec 2026 19:49:54 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-07-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkZWZ5YWxsY2hhbGxlbmdlcy5jb20lMkYlN0NodHRwcyUzQSUyRiUyRmRlZnlhbGxjaGFsbGVuZ2VzLmNvbSUyRiU3Q1Nob3clMjBITiUzQSUyMEklMjBmb3VuZCUyMGElMjBkZWFkJTIwTWljcm9zb2Z0JTIwVVJMJTIwb24lMjBhJTIwJTI0MyUyMHNoaXJ0JTIwYW5kJTIwcmVnaXN0ZXJlZCUyMGl0JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3OTkxNjAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAwNyUyMERlYyUyMDIwMjYlMjAxOSUzQTExJTNBMjQlMjAlMkIwMDAw",
+      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "pubDate": "Mon, 07 Dec 2026 19:11:24 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-07-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzk4ODI4JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzk4ODI4JTdDVGhhbmslMjBZb3UlMjBITiUzQSUyMFNpeCUyMFllYXJzJTIwb2YlMjBNYXRoZW1hdGljcyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzk4ODI4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMDclMjBEZWMlMjAyMDI2JTIwMTglM0E0NiUzQTA5JTIwJTJCMDAwMA",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "pubDate": "Mon, 07 Dec 2026 18:46:09 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-07-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzk3OTczJTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzk3OTczJTdDQXNrJTIwSE4lM0ElMjBJcyUyMGxlYXJuaW5nJTIwYSUyMHdhc3RlJTIwb2YlMjB0aW1lJTNGJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3OTc5NzMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAwNyUyMERlYyUyMDIwMjYlMjAxNyUzQTM3JTNBMzYlMjAlMkIwMDAw",
+      "title": "Ask HN: Is learning a waste of time?",
+      "pubDate": "Mon, 07 Dec 2026 17:37:36 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-07-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cucnVuY29udmVyZ2UuY29tJTJGY2FyZWVycyUyRnByb2R1Y3QtZW5naW5lZXIlN0NodHRwcyUzQSUyRiUyRnd3dy5ydW5jb252ZXJnZS5jb20lMkZjYXJlZXJzJTJGcHJvZHVjdC1lbmdpbmVlciU3Q0NvbnZlcmdlJTIwKFlDJTIwUzIzKSUyMGlzJTIwaGlyaW5nJTIwYSUyMHByb2R1Y3QlMjBlbmdpbmVlciUyMChOWUMpJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3OTc1MTglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAwNyUyMERlYyUyMDIwMjYlMjAxNyUzQTAxJTNBMjUlMjAlMkIwMDAw",
+      "title": "Converge (YC S23) is hiring a product engineer (NYC)",
+      "pubDate": "Mon, 07 Dec 2026 17:01:25 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-07-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZmaWcuYmx1ZSUyRnBvc3RzJTJGdGhleS1hcmUtdmliZWNvZGluZy1pbi10aGUtZmllbGQlMkYlN0NodHRwcyUzQSUyRiUyRmZpZy5ibHVlJTJGcG9zdHMlMkZ0aGV5LWFyZS12aWJlY29kaW5nLWluLXRoZS1maWVsZCUyRiU3Q1RoZXklMjBhcmUlMjB2aWJlY29kaW5nJTIwaW4lMjB0aGUlMjBmaWVsZCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzk3NTEwJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMDclMjBEZWMlMjAyMDI2JTIwMTclM0EwMCUzQTU0JTIwJTJCMDAwMA",
+      "title": "They are vibecoding in the field",
+      "pubDate": "Mon, 07 Dec 2026 17:00:54 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-07-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLnlvc3Nhcmlhbi5uZXQlMkYyMDI2JTJGMTIlMkYwNyUyRmdpdGh1Yi1uZWVkcy1jb2xsZWN0aXZlLW1vZGVyYXRpb24tcHJpbWl0aXZlcyU3Q2h0dHBzJTNBJTJGJTJGYmxvZy55b3NzYXJpYW4ubmV0JTJGMjAyNiUyRjEyJTJGMDclMkZnaXRodWItbmVlZHMtY29sbGVjdGl2ZS1tb2RlcmF0aW9uLXByaW1pdGl2ZXMlN0NHaXRIdWIlMjBuZWVkcyUyMGNvbGxlY3RpdmUlMjBtb2RlcmF0aW9uJTIwcHJpbWl0aXZlcyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzk3NDQwJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMDclMjBEZWMlMjAyMDI2JTIwMTYlM0E1NCUzQTI2JTIwJTJCMDAwMA",
+      "title": "GitHub needs collective moderation primitives",
+      "pubDate": "Mon, 07 Dec 2026 16:54:26 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-07-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cudm94LmNvbSUyRmV2ZW4tYmV0dGVyJTJGMjM2NzAwMDUlMkZzbWFsbC1hY3RzLWtpbmRuZXNzLW1hdHRlci1saWtpbmctZ2FwJTdDaHR0cHMlM0ElMkYlMkZ3d3cudm94LmNvbSUyRmV2ZW4tYmV0dGVyJTJGMjM2NzAwMDUlMkZzbWFsbC1hY3RzLWtpbmRuZXNzLW1hdHRlci1saWtpbmctZ2FwJTdDU21hbGwlMjBhY3RzJTIwb2YlMjBraW5kbmVzcyUyMG1hdHRlciUyMG1vcmUlMjB0aGFuJTIweW91JTIwdGhpbmslMjAoMjAyMyklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc5NzMyMSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDA3JTIwRGVjJTIwMjAyNiUyMDE2JTNBNDQlM0EzNCUyMCUyQjAwMDA",
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "pubDate": "Mon, 07 Dec 2026 16:44:34 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-07-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzk2NTA0JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzk2NTA0JTdDQXNrJTIwSE4lM0ElMjBJcyUyMEFJJTIwJTIyU2tpbGwlMjIlMjBJcnJlbGV2YW50JTNGJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3OTY1MDQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAwNyUyMERlYyUyMDIwMjYlMjAxNSUzQTM5JTNBMDYlMjAlMkIwMDAw",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "pubDate": "Mon, 07 Dec 2026 15:39:06 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-07-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cudGVhbXZpZXdlci5jb20lMkZlbiUyRnJlc291cmNlcyUyRnRydXN0LWNlbnRlciUyRnNlY3VyaXR5LWJ1bGxldGlucyUyRnR2LTIwMjYtMTAxNyUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LnRlYW12aWV3ZXIuY29tJTJGZW4lMkZyZXNvdXJjZXMlMkZ0cnVzdC1jZW50ZXIlMkZzZWN1cml0eS1idWxsZXRpbnMlMkZ0di0yMDI2LTEwMTclMkYlN0NDcml0aWNhbCUyMFZ1bG5lcmFiaWxpdHklMjBDaGFpbiUyMGluJTIwVGVhbVZpZXdlciUyMENsaWVudHMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc5Mzk4MyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDA3JTIwRGVjJTIwMjAyNiUyMDExJTNBMzUlM0ExNyUyMCUyQjAwMDA",
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "pubDate": "Mon, 07 Dec 2026 11:35:17 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-07-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuamFrb2JtYWllci5hdCUyRnBvc3RzJTJGb2ZmLWdyaWQtbG9yYS1pbi10aGUtYWxwcyUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3Lmpha29ibWFpZXIuYXQlMkZwb3N0cyUyRm9mZi1ncmlkLWxvcmEtaW4tdGhlLWFscHMlMkYlN0NObyUyMEludGVybmV0JTJDJTIwTm8lMjBQcm9ibGVtJTNBJTIwTG9SYSUyMGZvciUyMGFuJTIwT2ZmLUdyaWQlMjBBbHBpbmUlMjBIdXQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc5MzYyNyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDA3JTIwRGVjJTIwMjAyNiUyMDEwJTNBNDYlM0EyMCUyMCUyQjAwMDA",
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "pubDate": "Mon, 07 Dec 2026 10:46:20 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-07-0.json"
     }
   ]

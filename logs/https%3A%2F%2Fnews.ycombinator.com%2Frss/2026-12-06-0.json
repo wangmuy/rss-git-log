@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-06",
     "newestItemDate": "2026-12-06",
-    "itemCount": 39,
-    "generatedAt": "2026-12-07T08:33:35.534Z"
+    "itemCount": 41,
+    "generatedAt": "2026-12-08T05:10:01.424Z"
   },
   "items": [
     {
@@ -240,6 +240,18 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cudGVjaHBvd2VydXAuY29tJTJGMzU1NTEyJTJGaW50ZWwtY29uZmlybXMtaHlwZXItdGhyZWFkaW5nLWZsYXctYWNyb3NzLW11bHRpcGxlLWNwdS1nZW5lcmF0aW9ucy1uby1maXgtcGxhbm5lZCU3Q2h0dHBzJTNBJTJGJTJGd3d3LnRlY2hwb3dlcnVwLmNvbSUyRjM1NTUxMiUyRmludGVsLWNvbmZpcm1zLWh5cGVyLXRocmVhZGluZy1mbGF3LWFjcm9zcy1tdWx0aXBsZS1jcHUtZ2VuZXJhdGlvbnMtbm8tZml4LXBsYW5uZWQlN0NJbnRlbCUyMGNvbmZpcm1zJTIwaHlwZXItdGhyZWFkaW5nJTIwZmxhdyUyMGFjcm9zcyUyMG11bHRpcGxlJTIwQ1BVJTIwZ2VuZXJhdGlvbnMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc4MTg5MiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDA2JTIwRGVjJTIwMjAyNiUyMDA3JTNBNTMlM0E0NyUyMCUyQjAwMDA",
       "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
       "pubDate": "Sun, 06 Dec 2026 07:53:47 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-06-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuY2JjLmNhJTJGbGl0ZSUyRnN0b3J5JTJGOS43NDQ3MDU5JTdDaHR0cHMlM0ElMkYlMkZ3d3cuY2JjLmNhJTJGbGl0ZSUyRnN0b3J5JTJGOS43NDQ3MDU5JTdDRmlyc3QlMjBmb290YWdlJTIwb2YlMjBhbiUyMGFuZ2xlcmZpc2glMjBzdWNraW5nJTIwcHJleSUyMGludG8lMjBpdHMlMjB0b290aGVkJTIwbWF3JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3ODAwNzklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAwNiUyMERlYyUyMDIwMjYlMjAwMSUzQTUwJTNBMDUlMjAlMkIwMDAw",
+      "title": "First footage of an anglerfish sucking prey into its toothed maw",
+      "pubDate": "Sun, 06 Dec 2026 01:50:05 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-06-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZic2t5LmFwcCUyRnByb2ZpbGUlMkZlbW9sbGljay5ic2t5LnNvY2lhbCUyRnBvc3QlMkYzbjN3dG90cDNwczJkJTdDaHR0cHMlM0ElMkYlMkZic2t5LmFwcCUyRnByb2ZpbGUlMkZlbW9sbGljay5ic2t5LnNvY2lhbCUyRnBvc3QlMkYzbjN3dG90cDNwczJkJTdDT3BlblJvdXRlciUyMGhhcyUyMEdQVC00JTIwYW5kJTIwR1BULTMuNSUyMGVuZHBvaW50cyUyMGJ1dCUyMHRoZXklMjBnbyUyMHRvJTIwR1BULTQuMSUyMG1pbmklMkY0byU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzc5NzM4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMDYlMjBEZWMlMjAyMDI2JTIwMDAlM0E1NSUzQTUzJTIwJTJCMDAwMA",
+      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+      "pubDate": "Sun, 06 Dec 2026 00:55:53 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-06-0.json"
     }
   ]
