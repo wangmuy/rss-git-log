@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-04",
     "newestItemDate": "2026-12-04",
-    "itemCount": 48,
-    "generatedAt": "2026-12-08T05:10:01.425Z"
+    "itemCount": 49,
+    "generatedAt": "2026-12-08T20:35:16.201Z"
   },
   "items": [
     {
@@ -294,6 +294,12 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cucHN1LmVkdSUyRm5ld3MlMkZyZXNlYXJjaCUyRnN0b3J5JTJGZGVoeWRyYXRlZC13YXRlci1iZWFycy1tYXktYmUtYWJsZS1zdXJ2aXZlLW1pbGxlbm5pdW0tbWFycyU3Q2h0dHBzJTNBJTJGJTJGd3d3LnBzdS5lZHUlMkZuZXdzJTJGcmVzZWFyY2glMkZzdG9yeSUyRmRlaHlkcmF0ZWQtd2F0ZXItYmVhcnMtbWF5LWJlLWFibGUtc3Vydml2ZS1taWxsZW5uaXVtLW1hcnMlN0NEZWh5ZHJhdGVkJTIwdGFyZGlncmFkZXMlMjBtYXklMjBiZSUyMGFibGUlMjB0byUyMHN1cnZpdmUlMjBhJTIwbWlsbGVubml1bSUyMG9uJTIwTWFycyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzYyMjE0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMDQlMjBEZWMlMjAyMDI2JTIwMTUlM0EzMyUzQTI0JTIwJTJCMDAwMA",
       "title": "Dehydrated tardigrades may be able to survive a millennium on Mars",
       "pubDate": "Fri, 04 Dec 2026 15:33:24 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZreWxlLmNhc2NhZGUuZmFtaWx5JTJGcG9zdHMlMkZzb2x2aW5nLXRoZS0xLWJpbGxpb24tY29uY3VycmVudC1jb25uZWN0aW9ucy1jMWItcHJvYmxlbS1vbi1teS1sYXB0b3AlMkYlN0NodHRwcyUzQSUyRiUyRmt5bGUuY2FzY2FkZS5mYW1pbHklMkZwb3N0cyUyRnNvbHZpbmctdGhlLTEtYmlsbGlvbi1jb25jdXJyZW50LWNvbm5lY3Rpb25zLWMxYi1wcm9ibGVtLW9uLW15LWxhcHRvcCUyRiU3Q1NvbHZpbmclMjB0aGUlMjAxQiUyMENvbmN1cnJlbnQlMjBDb25uZWN0aW9ucyUyMChDMUIpJTIwUHJvYmxlbSUyMG9uJTIwTXklMjBMYXB0b3AlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc2NTM1NiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDA0JTIwRGVjJTIwMjAyNiUyMDE5JTNBMDglM0EwNyUyMCUyQjAwMDA",
+      "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
+      "pubDate": "Fri, 04 Dec 2026 19:08:07 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-04-0.json"
     }
   ]

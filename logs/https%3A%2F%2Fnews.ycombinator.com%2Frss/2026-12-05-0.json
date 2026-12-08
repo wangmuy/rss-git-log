@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-05",
     "newestItemDate": "2026-12-05",
-    "itemCount": 40,
-    "generatedAt": "2026-12-08T05:10:01.425Z"
+    "itemCount": 41,
+    "generatedAt": "2026-12-08T20:35:16.200Z"
   },
   "items": [
     {
@@ -246,6 +246,12 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZwbHVzLm1hdGhzLm9yZyUyRnRyb3VibGUtZml2ZSU3Q2h0dHBzJTNBJTJGJTJGcGx1cy5tYXRocy5vcmclMkZ0cm91YmxlLWZpdmUlN0NUaGUlMjB0cm91YmxlJTIwd2l0aCUyMGZpdmUlMjAoMjAwNyklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc3MjM0MSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1NhdCUyQyUyMDA1JTIwRGVjJTIwMjAyNiUyMDExJTNBMTclM0EyMyUyMCUyQjAwMDA",
       "title": "The trouble with five (2007)",
       "pubDate": "Sat, 05 Dec 2026 11:17:23 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-05-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cud2lyZWQuY29tJTJGc3RvcnklMkZhaS12YWd1ZXBvc3RpbmctaXMtZnVlbGluZy1lbmNyeXB0aW9uLXBhbmljJTJGJTdDaHR0cHMlM0ElMkYlMkZ3d3cud2lyZWQuY29tJTJGc3RvcnklMkZhaS12YWd1ZXBvc3RpbmctaXMtZnVlbGluZy1lbmNyeXB0aW9uLXBhbmljJTJGJTdDVmFndWVwb3N0aW5nJTIwSXMlMjBGdWVsaW5nJTIwRW5jcnlwdGlvbiUyMFBhbmljJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3NzYxNTQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTYXQlMkMlMjAwNSUyMERlYyUyMDIwMjYlMjAxOCUzQTExJTNBNTQlMjAlMkIwMDAw",
+      "title": "Vagueposting Is Fueling Encryption Panic",
+      "pubDate": "Sat, 05 Dec 2026 18:11:54 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-05-0.json"
     }
   ]

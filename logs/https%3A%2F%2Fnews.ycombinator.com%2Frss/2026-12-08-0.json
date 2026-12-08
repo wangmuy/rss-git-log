@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-08",
     "newestItemDate": "2026-12-08",
-    "itemCount": 6,
-    "generatedAt": "2026-12-08T05:10:01.424Z"
+    "itemCount": 31,
+    "generatedAt": "2026-12-08T20:35:16.200Z"
   },
   "items": [
     {
@@ -42,6 +42,156 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGRnJpY2tIYXphcmQlMkZ0eXBlc2NyaXB0LXJpZW1hbm4taHlwb3RoZXNpcyU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRkZyaWNrSGF6YXJkJTJGdHlwZXNjcmlwdC1yaWVtYW5uLWh5cG90aGVzaXMlN0NCdWlsZGluZyUyMGElMjB0aGVvcmVtJTIwcHJvdmVyJTIwaW4lMjBwdXJlJTIwVHlwZVNjcmlwdCUyMFR5cGVzJTIwYW5kJTIwcHJvdmluZyUyMFJpZW1hbm4lMjB3aXRoJTIwaXQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDgwMjY4NiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDA4JTIwRGVjJTIwMjAyNiUyMDAwJTNBMzAlM0ExOSUyMCUyQjAwMDA",
       "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
       "pubDate": "Tue, 08 Dec 2026 00:30:19 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubmlhbnRpY3NwYXRpYWwuY29tJTJGYmxvZyUyRnZlZ2ElN0NodHRwcyUzQSUyRiUyRnd3dy5uaWFudGljc3BhdGlhbC5jb20lMkZibG9nJTJGdmVnYSU3Q1ZlZ2ElN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDgxMzA5NSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDA4JTIwRGVjJTIwMjAyNiUyMDE5JTNBMTklM0ExMCUyMCUyQjAwMDA",
+      "title": "Vega",
+      "pubDate": "Tue, 08 Dec 2026 19:19:10 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubnl0aW1lcy5jb20lMkYyMDI2JTJGMTIlMkYwNyUyRnVzJTJGcG9saXRpY3MlMkZuc2EtZW5jcnlwdGlvbi1haS5odG1sJTNGdW5sb2NrZWRfYXJ0aWNsZV9jb2RlJTNEMS5XRkUuc2c4VS5UNnpRTlhzb0xId0olN0NodHRwcyUzQSUyRiUyRnd3dy5ueXRpbWVzLmNvbSUyRjIwMjYlMkYxMiUyRjA3JTJGdXMlMkZwb2xpdGljcyUyRm5zYS1lbmNyeXB0aW9uLWFpLmh0bWwlM0Z1bmxvY2tlZF9hcnRpY2xlX2NvZGUlM0QxLldGRS5zZzhVLlQ2elFOWHNvTEh3SiU3Q0EuSS4lMjBtYXklMjB0aHJlYXRlbiUyMHZpdGFsJTIwdG9vbCUyMGZvciUyMGRpZ2l0YWwlMjBzZWN1cml0eSUyQyUyME5TQSUyMGZlYXJzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4MTI3MzUlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAwOCUyMERlYyUyMDIwMjYlMjAxOCUzQTU1JTNBNTYlMjAlMkIwMDAw",
+      "title": "A.I. may threaten vital tool for digital security, NSA fears",
+      "pubDate": "Tue, 08 Dec 2026 18:55:56 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmdpdGh1Yi5jb20lMkZhaS1hbmQtbWwlMkZjb3BpbG90LWZ1c2lvbi0xLWFtb25nLWNvZGluZy1hZ2VudHMtYXQtb25lLXRoaXJkLXRoZS1jb3N0JTJGJTdDaHR0cHMlM0ElMkYlMkZibG9nLmdpdGh1Yi5jb20lMkZhaS1hbmQtbWwlMkZjb3BpbG90LWZ1c2lvbi0xLWFtb25nLWNvZGluZy1hZ2VudHMtYXQtb25lLXRoaXJkLXRoZS1jb3N0JTJGJTdDQ29waWxvdCUyMEZ1c2lvbiUzQSUyMCUyMzElMjBhbW9uZyUyMGNvZGluZyUyMGFnZW50cyUyQyUyMGF0JTIwb25lLXRoaXJkJTIwdGhlJTIwY29zdCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODExNjYzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMDglMjBEZWMlMjAyMDI2JTIwMTclM0E1MCUzQTU1JTIwJTJCMDAwMA",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "pubDate": "Tue, 08 Dec 2026 17:50:55 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjbGF1ZGUuY29tJTJGY2hhbmdlbG9nJTJGY3liZXItc2FmZWd1YXJkcy1jcnlwdGFuYWx5c2lzJTdDaHR0cHMlM0ElMkYlMkZjbGF1ZGUuY29tJTJGY2hhbmdlbG9nJTJGY3liZXItc2FmZWd1YXJkcy1jcnlwdGFuYWx5c2lzJTdDVXBkYXRlcyUyMHRvJTIwb3VyJTIwVXNhZ2UlMjBQb2xpY3klMjBhbmQlMjBjeWJlciUyMHNhZmVndWFyZHMlMjBmb3IlMjBjcnlwdGFuYWx5c2lzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4MTEyMDglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAwOCUyMERlYyUyMDIwMjYlMjAxNyUzQTE5JTNBMzklMjAlMkIwMDAw",
+      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "pubDate": "Tue, 08 Dec 2026 17:19:39 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuaG9sbHl3b29kcmVwb3J0ZXIuY29tJTJGbW92aWVzJTJGbW92aWUtbmV3cyUyRmZyYW5rLW1pbGxlci1kZWFkLWJhdG1hbi1kYXJrLWtuaWdodC1yZXR1cm5zLXNpbi1jaXR5LTEyMzY3NzE3MTYlMkYlN0NodHRwcyUzQSUyRiUyRnd3dy5ob2xseXdvb2RyZXBvcnRlci5jb20lMkZtb3ZpZXMlMkZtb3ZpZS1uZXdzJTJGZnJhbmstbWlsbGVyLWRlYWQtYmF0bWFuLWRhcmsta25pZ2h0LXJldHVybnMtc2luLWNpdHktMTIzNjc3MTcxNiUyRiU3Q0ZyYW5rJTIwTWlsbGVyJTJDJTIwQ29taWMlMjBCb29rJTIwVGl0YW4lMkMlMjBEaWVzJTIwYXQlMjA2OSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODExMTUyJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMDglMjBEZWMlMjAyMDI2JTIwMTclM0ExNSUzQTI4JTIwJTJCMDAwMA",
+      "title": "Frank Miller, Comic Book Titan, Dies at 69",
+      "pubDate": "Tue, 08 Dec 2026 17:15:28 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmdvb2dsZSUyRmlubm92YXRpb24tYW5kLWFpJTJGbW9kZWxzLWFuZC1yZXNlYXJjaCUyRmdlbWluaS1tb2RlbHMlMkZuYW5vLWJhbmFuYS0zJTJGJTdDaHR0cHMlM0ElMkYlMkZibG9nLmdvb2dsZSUyRmlubm92YXRpb24tYW5kLWFpJTJGbW9kZWxzLWFuZC1yZXNlYXJjaCUyRmdlbWluaS1tb2RlbHMlMkZuYW5vLWJhbmFuYS0zJTJGJTdDTmFubyUyMEJhbmFuYSUyMDMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDgxMDk2NiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDA4JTIwRGVjJTIwMjAyNiUyMDE3JTNBMDMlM0E1NSUyMCUyQjAwMDA",
+      "title": "Nano Banana 3",
+      "pubDate": "Tue, 08 Dec 2026 17:03:55 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZvcGVucm91dGVyLmFpJTJGc3RhdGUtb2YtYWklMkYyMDI2JTdDaHR0cHMlM0ElMkYlMkZvcGVucm91dGVyLmFpJTJGc3RhdGUtb2YtYWklMkYyMDI2JTdDU3RhdGUlMjBvZiUyMEFJJTIwMjAyNiUyMGJ5JTIwT3BlblJvdXRlciU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODEwODk5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMDglMjBEZWMlMjAyMDI2JTIwMTclM0EwMCUzQTE2JTIwJTJCMDAwMA",
+      "title": "State of AI 2026 by OpenRouter",
+      "pubDate": "Tue, 08 Dec 2026 17:00:16 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cudGhvbWFzZmF6aS5jb20lMkZwJTJGdGhlLWV1LWlzLXNuZWFraW5nLW1hc3Mtc3VydmVpbGxhbmNlJTdDaHR0cHMlM0ElMkYlMkZ3d3cudGhvbWFzZmF6aS5jb20lMkZwJTJGdGhlLWV1LWlzLXNuZWFraW5nLW1hc3Mtc3VydmVpbGxhbmNlJTdDVGhlJTIwRVUlMjBpcyUyMHNuZWFraW5nJTIwQ2hhdCUyMENvbnRyb2wlMjBtYXNzJTIwc3VydmVpbGxhbmNlJTIwdGhyb3VnaCUyMHRoZSUyMGJhY2tkb29yJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4MTA4ODIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAwOCUyMERlYyUyMDIwMjYlMjAxNiUzQTU5JTNBNDElMjAlMkIwMDAw",
+      "title": "The EU is sneaking Chat Control mass surveillance through the backdoor",
+      "pubDate": "Tue, 08 Dec 2026 16:59:41 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuZXhwZXJpbWVudGFsLWhpc3RvcnkuY29tJTJGcCUyRmxpZmUtaGFzLXNldmVuLXNlY3JldHMtYnV0LWktY2FuJTdDaHR0cHMlM0ElMkYlMkZ3d3cuZXhwZXJpbWVudGFsLWhpc3RvcnkuY29tJTJGcCUyRmxpZmUtaGFzLXNldmVuLXNlY3JldHMtYnV0LWktY2FuJTdDTGlmZSUyMGhhcyUyMHNldmVuJTIwc2VjcmV0cyUyMGJ1dCUyMEklMjBjYW4lMjBvbmx5JTIwcmVtZW1iZXIlMjBvbmUlMjBhdCUyMGElMjB0aW1lJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4MTA1NzMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAwOCUyMERlYyUyMDIwMjYlMjAxNiUzQTM2JTNBMTIlMjAlMkIwMDAw",
+      "title": "Life has seven secrets but I can only remember one at a time",
+      "pubDate": "Tue, 08 Dec 2026 16:36:12 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubWF0aC5jb2x1bWJpYS5lZHUlMkZ+d29pdCUyRndvcmRwcmVzcyUyRiUzRnAlM0QxNjAzNyU3Q2h0dHBzJTNBJTJGJTJGd3d3Lm1hdGguY29sdW1iaWEuZWR1JTJGfndvaXQlMkZ3b3JkcHJlc3MlMkYlM0ZwJTNEMTYwMzclN0NUaGUlMjBTaW5ndWxhcml0eSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODEwMjY1JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMDglMjBEZWMlMjAyMDI2JTIwMTYlM0ExNiUzQTQ5JTIwJTJCMDAwMA",
+      "title": "The Singularity",
+      "pubDate": "Tue, 08 Dec 2026 16:16:49 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuZnVzaW9uZW5lcmd5YmFzZS5jb20lMkZhcnRpY2xlcyUyRmZ1c2lvbi1waHlzaWNzLXBhcnQtMi1wbGFzbWEtcGh5c2ljcy1wcm9ncmVzcy10b3dhcmRzLWZ1c2lvbi1lbmVyZ3ktbGF3c29uLWNyaXRlcmlhJTdDaHR0cHMlM0ElMkYlMkZ3d3cuZnVzaW9uZW5lcmd5YmFzZS5jb20lMkZhcnRpY2xlcyUyRmZ1c2lvbi1waHlzaWNzLXBhcnQtMi1wbGFzbWEtcGh5c2ljcy1wcm9ncmVzcy10b3dhcmRzLWZ1c2lvbi1lbmVyZ3ktbGF3c29uLWNyaXRlcmlhJTdDUGxhc21hJTIwcGh5c2ljcyUyMHByb2dyZXNzJTIwdG93YXJkcyUyMGZ1c2lvbiUyMGVuZXJneSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODEwMTA5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMDglMjBEZWMlMjAyMDI2JTIwMTYlM0EwNCUzQTU3JTIwJTJCMDAwMA",
+      "title": "Plasma physics progress towards fusion energy",
+      "pubDate": "Tue, 08 Dec 2026 16:04:57 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubmluZS5jb20uYXUlMkZhdXN0cmFsaWEtbmV3cyUyRmF1c3RyYWxpYS1wb3N0LWhhY2stY3liZXItc2VjdXJpdHktaW5jaWRlbnQtNS1taWxsaW9uLWN1c3RvbWVycy0yMDI2MTIwOC1wNjFrdmUuaHRtbCU3Q2h0dHBzJTNBJTJGJTJGd3d3Lm5pbmUuY29tLmF1JTJGYXVzdHJhbGlhLW5ld3MlMkZhdXN0cmFsaWEtcG9zdC1oYWNrLWN5YmVyLXNlY3VyaXR5LWluY2lkZW50LTUtbWlsbGlvbi1jdXN0b21lcnMtMjAyNjEyMDgtcDYxa3ZlLmh0bWwlN0NBdXN0cmFsaWElMjBQb3N0JTIwaGFja2VkJTJDJTIwZGF0YSUyMG9mJTIwNU0lMjBjdXN0b21lcnMlMjBhY2Nlc3NlZCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODA5NDI5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMDglMjBEZWMlMjAyMDI2JTIwMTUlM0ExNSUzQTMxJTIwJTJCMDAwMA",
+      "title": "Australia Post hacked, data of 5M customers accessed",
+      "pubDate": "Tue, 08 Dec 2026 15:15:31 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkZXZlbG9wZXJzLmNsb3VkZmxhcmUuY29tJTJGY2hhbmdlbG9nJTJGcG9zdCUyRjIwMjYtMTItMDgtcjItcHJpY2luZy11cGRhdGUlMkYlN0NodHRwcyUzQSUyRiUyRmRldmVsb3BlcnMuY2xvdWRmbGFyZS5jb20lMkZjaGFuZ2Vsb2clMkZwb3N0JTJGMjAyNi0xMi0wOC1yMi1wcmljaW5nLXVwZGF0ZSUyRiU3Q1VwZGF0ZXMlMjB0byUyMFIyJTIwUHJpY2luZyUyMGluJTIwMjAyNyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODA5MzcyJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMDglMjBEZWMlMjAyMDI2JTIwMTUlM0ExMSUzQTU4JTIwJTJCMDAwMA",
+      "title": "Updates to R2 Pricing in 2027",
+      "pubDate": "Tue, 08 Dec 2026 15:11:58 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubGVzc3dyb25nLmNvbSUyRnBvc3RzJTJGZzRmUnBqNlM5am9BaFNrV2slMkZkb25hbGQta251dGgtbmVhci10aGUtZW5kJTdDaHR0cHMlM0ElMkYlMkZ3d3cubGVzc3dyb25nLmNvbSUyRnBvc3RzJTJGZzRmUnBqNlM5am9BaFNrV2slMkZkb25hbGQta251dGgtbmVhci10aGUtZW5kJTdDT24lMjBEb25hbGQlMjBLbnV0aCVFMiU4MCU5OXMlMjBsZWN0dXJlJTIwJUUyJTgwJTlDQ2xhdWRlJTIwYW5kJTIwVGhlJTIwQXJ0JTIwb2YlMjBDb21wdXRlciUyMFByb2dyYW1taW5nJUUyJTgwJTlEJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4MDkwNzElMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAwOCUyMERlYyUyMDIwMjYlMjAxNCUzQTQ4JTNBNTMlMjAlMkIwMDAw",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "pubDate": "Tue, 08 Dec 2026 14:48:53 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXRmbGl4dGVjaGJsb2cuY29tJTJGdG8tY2F0Y2gtYW4tdXBsaWZ0LW1lYXN1cmluZy10aGUtaW1wYWN0LW9mLWFkcy1vbi1uZXRmbGl4LWI1ZjNlODM4YjU2ZCU3Q2h0dHBzJTNBJTJGJTJGbmV0ZmxpeHRlY2hibG9nLmNvbSUyRnRvLWNhdGNoLWFuLXVwbGlmdC1tZWFzdXJpbmctdGhlLWltcGFjdC1vZi1hZHMtb24tbmV0ZmxpeC1iNWYzZTgzOGI1NmQlN0NNZWFzdXJpbmclMjB0aGUlMjBpbXBhY3QlMjBvZiUyMGFkcyUyMG9uJTIwTmV0ZmxpeCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODA5MDE2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMDglMjBEZWMlMjAyMDI2JTIwMTQlM0E0NSUzQTAyJTIwJTJCMDAwMA",
+      "title": "Measuring the impact of ads on Netflix",
+      "pubDate": "Tue, 08 Dec 2026 14:45:02 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODA4NzQ5JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODA4NzQ5JTdDQXNrJTIwSE4lM0ElMjBJJ20lMjBidXJuZWQlMjBvdXQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDgwODc0OSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDA4JTIwRGVjJTIwMjAyNiUyMDE0JTNBMjUlM0EwMiUyMCUyQjAwMDA",
+      "title": "Ask HN: I'm burned out",
+      "pubDate": "Tue, 08 Dec 2026 14:25:02 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ6eWRyYS5zaCUyRmFydGljbGVzJTJGZXZlcnktaW5mcmEtdG9vbC1ldmVudHVhbGx5LWhvc3RzLWEtbWluZWNyYWZ0LXNlcnZlciUyRiU3Q2h0dHBzJTNBJTJGJTJGenlkcmEuc2glMkZhcnRpY2xlcyUyRmV2ZXJ5LWluZnJhLXRvb2wtZXZlbnR1YWxseS1ob3N0cy1hLW1pbmVjcmFmdC1zZXJ2ZXIlMkYlN0NFdmVyeSUyMGluZnJhJTIwdG9vbCUyMGV2ZW50dWFsbHklMjBob3N0cyUyMGElMjBNaW5lY3JhZnQlMjBzZXJ2ZXIlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDgwODM5OSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDA4JTIwRGVjJTIwMjAyNiUyMDE0JTNBMDElM0EzMyUyMCUyQjAwMDA",
+      "title": "Every infra tool eventually hosts a Minecraft server",
+      "pubDate": "Tue, 08 Dec 2026 14:01:33 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkaXNjdXNzLmhhc2hpY29ycC5jb20lMkZ0JTJGaGNzZWMtMjAyNi02NC1zZWN1cml0eS11cGRhdGUtcmVnYXJkaW5nLWhhc2hpY29ycC1jaS1zeXN0ZW1zJTJGNzg4NDQlN0NodHRwcyUzQSUyRiUyRmRpc2N1c3MuaGFzaGljb3JwLmNvbSUyRnQlMkZoY3NlYy0yMDI2LTY0LXNlY3VyaXR5LXVwZGF0ZS1yZWdhcmRpbmctaGFzaGljb3JwLWNpLXN5c3RlbXMlMkY3ODg0NCU3Q1NlY3VyaXR5JTIwVXBkYXRlJTIwUmVnYXJkaW5nJTIwSGFzaGlDb3JwJTIwQ0klMjBTeXN0ZW1zJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4MDc1OTQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAwOCUyMERlYyUyMDIwMjYlMjAxMiUzQTU3JTNBMTUlMjAlMkIwMDAw",
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "pubDate": "Tue, 08 Dec 2026 12:57:15 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzdXBlcnNwbC5hdCUyRnNjZW5lJTJGNWEwZjk4MTglN0NodHRwcyUzQSUyRiUyRnN1cGVyc3BsLmF0JTJGc2NlbmUlMkY1YTBmOTgxOCU3Q1Nob3clMjBITiUzQSUyMEdhdXNzaWFuJTIwU3BsYXQlMjBvZiUyMGElMjBCbHVlJTIwTW9ycGhvJTIwRGlkaXVzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4MDc1MDYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAwOCUyMERlYyUyMDIwMjYlMjAxMiUzQTQ3JTNBNDklMjAlMkIwMDAw",
+      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "pubDate": "Tue, 08 Dec 2026 12:47:49 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGcmlzZWFuZGlnbml0ZSUyRm1pbmltYWlsJTdDaHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGcmlzZWFuZGlnbml0ZSUyRm1pbmltYWlsJTdDU2hvdyUyMEhOJTNBJTIwTWluaW1haWwlMjAlRTIlODAlOTMlMjBBJTIwR21haWwlMjBjbGllbnQlMjBmb3IlMjBtdWx0aXBsZSUyMGFjY291bnRzJTIwYW5kJTIwQUklMjBhZ2VudHMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDgwNzUwMiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDA4JTIwRGVjJTIwMjAyNiUyMDEyJTNBNDclM0EzNiUyMCUyQjAwMDA",
+      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+      "pubDate": "Tue, 08 Dec 2026 12:47:36 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3YXJ0aHVuZGVyLmNvbSUyRmVuJTJGbmV3cyUyRjEwMzY2LXRoZS13YXItdGh1bmRlci1mb3J1bS1jbG9zdXJlLWVuJTdDaHR0cHMlM0ElMkYlMkZ3YXJ0aHVuZGVyLmNvbSUyRmVuJTJGbmV3cyUyRjEwMzY2LXRoZS13YXItdGh1bmRlci1mb3J1bS1jbG9zdXJlLWVuJTdDJ1dhciUyMFRodW5kZXInJTIwRm9ydW0lMkMlMjBGYW1vdXMlMjBmb3IlMjBMZWFraW5nJTIwR292ZXJubWVudCUyMFNlY3JldHMlMkMlMjBJcyUyMFNodXR0aW5nJTIwRG93biU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODA3MzQ5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMDglMjBEZWMlMjAyMDI2JTIwMTIlM0EyOSUzQTI0JTIwJTJCMDAwMA",
+      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "pubDate": "Tue, 08 Dec 2026 12:29:24 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZxdWVzdGRiLmNvbSUyRmNhcmVlcnMlMkZjb3JlLWRhdGFiYXNlLWVuZ2luZWVyJTJGJTdDaHR0cHMlM0ElMkYlMkZxdWVzdGRiLmNvbSUyRmNhcmVlcnMlMkZjb3JlLWRhdGFiYXNlLWVuZ2luZWVyJTJGJTdDUXVlc3REQiUyMChZQyUyMFMyMCklMjBJcyUyMEhpcmluZyUyMGElMjBDb3JlJTIwRGF0YWJhc2UlMjBFbmdpbmVlciU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODA3MTI4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMDglMjBEZWMlMjAyMDI2JTIwMTIlM0EwMiUzQTE3JTIwJTJCMDAwMA",
+      "title": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
+      "pubDate": "Tue, 08 Dec 2026 12:02:17 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmtsYWJiZXQuY29tJTJGMjAyNiUyRjEyJTJGMDclMkZsb2NhbC1sbG0tZGV2ZWxvcG1lbnQtaXMtaGVyZSUyRiU3Q2h0dHBzJTNBJTJGJTJGYmxvZy5rbGFiYmV0LmNvbSUyRjIwMjYlMkYxMiUyRjA3JTJGbG9jYWwtbGxtLWRldmVsb3BtZW50LWlzLWhlcmUlMkYlN0NMb2NhbCUyMExMTSUyMERldmVsb3BtZW50JTIwaXMlMjBoZXJlJTNGJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4MDY5OTQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAwOCUyMERlYyUyMDIwMjYlMjAxMSUzQTQzJTNBMjklMjAlMkIwMDAw",
+      "title": "Local LLM Development is here?",
+      "pubDate": "Tue, 08 Dec 2026 11:43:29 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODA1NjE3JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODA1NjE3JTdDVGVuJTIweWVhcnMlMjBhZ28lMjBJJTIwYXNrZWQlMjBITiUyMGZvciUyMGhlbHAlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDgwNTYxNyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDA4JTIwRGVjJTIwMjAyNiUyMDA4JTNBMTclM0EzNCUyMCUyQjAwMDA",
+      "title": "Ten years ago I asked HN for help",
+      "pubDate": "Tue, 08 Dec 2026 08:17:34 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ5YWxlcmV2aWV3Lm9yZyUyRmFydGljbGUlMkZjaGFybGllLXR5c29uLW5ldy1hdXRvZGlkYWN0cyU3Q2h0dHBzJTNBJTJGJTJGeWFsZXJldmlldy5vcmclMkZhcnRpY2xlJTJGY2hhcmxpZS10eXNvbi1uZXctYXV0b2RpZGFjdHMlN0NUaGUlMjBOZXclMjBBdXRvZGlkYWN0cyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODA0NjI4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMDglMjBEZWMlMjAyMDI2JTIwMDUlM0EzMyUzQTEwJTIwJTJCMDAwMA",
+      "title": "The New Autodidacts",
+      "pubDate": "Tue, 08 Dec 2026 05:33:10 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
     }
   ]

@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-02",
     "newestItemDate": "2026-12-02",
-    "itemCount": 31,
-    "generatedAt": "2026-12-06T17:16:13.956Z"
+    "itemCount": 33,
+    "generatedAt": "2026-12-08T20:35:16.201Z"
   },
   "items": [
     {
@@ -192,6 +192,18 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYWNhZGVtaWEuZWR1JTJGMTgyMDY1Mjc0JTJGVGhlX1NlbWFfb2ZfQWxleGFuZHJpYV9BcmNoYWVvbG9naWNhbF9BcmNoaXRlY3R1cmFsX2FuZF9Ub3BvZ3JhcGhpY2FsX0V2aWRlbmNlX2Zvcl90aGVfTW9udW1lbnRhbF9NYXVzb2xldW1fYXRfdGhlX1NoYWxsYWxhdF9HYXJkZW5zJTdDaHR0cHMlM0ElMkYlMkZ3d3cuYWNhZGVtaWEuZWR1JTJGMTgyMDY1Mjc0JTJGVGhlX1NlbWFfb2ZfQWxleGFuZHJpYV9BcmNoYWVvbG9naWNhbF9BcmNoaXRlY3R1cmFsX2FuZF9Ub3BvZ3JhcGhpY2FsX0V2aWRlbmNlX2Zvcl90aGVfTW9udW1lbnRhbF9NYXVzb2xldW1fYXRfdGhlX1NoYWxsYWxhdF9HYXJkZW5zJTdDRXZpZGVuY2UlMjBmb3IlMjB0aGUlMjBUb21iJTIwb2YlMjBBbGV4YW5kZXIlMjB0aGUlMjBHcmVhdCUyMGF0JTIwQWxleGFuZHJpYSdzJTIwU2hhbGxhbGF0JTIwR2FyZGVucyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzI4NjgzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMDIlMjBEZWMlMjAyMDI2JTIwMTMlM0ExOCUzQTU4JTIwJTJCMDAwMA",
       "title": "Evidence for the Tomb of Alexander the Great at Alexandria's Shallalat Gardens",
       "pubDate": "Wed, 02 Dec 2026 13:18:58 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-02-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzaGFoaWRodXNzYWluLmNvbSUyRnByb2plY3RzJTJGcGxhdGVuLXJlYWRlciUyRiU3Q2h0dHBzJTNBJTJGJTJGc2hhaGlkaHVzc2Fpbi5jb20lMkZwcm9qZWN0cyUyRnBsYXRlbi1yZWFkZXIlMkYlN0NTaG93JTIwSE4lM0ElMjBQbGF0ZW4lMjBSZWFkZXIlMkMlMjBhJTIwZnJlZSUyMGFuZCUyME9TUyUyMEVQVUIlMjBSZWFkZXIlMjBmb3IlMjBpT1MlMjBhbmQlMjBNYWMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDcyOTI1NCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDAyJTIwRGVjJTIwMjAyNiUyMDE0JTNBMTElM0EzOCUyMCUyQjAwMDA",
+      "title": "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
+      "pubDate": "Wed, 02 Dec 2026 14:11:38 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-02-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ1bnN1bmcuYXJlc2x1bmEub3JnJTJGc3lzdGVtLXNldHRpbmdzLWFuZC1pdHMtbGFzdC1taWxlLXByb2JsZW0lMkYlN0NodHRwcyUzQSUyRiUyRnVuc3VuZy5hcmVzbHVuYS5vcmclMkZzeXN0ZW0tc2V0dGluZ3MtYW5kLWl0cy1sYXN0LW1pbGUtcHJvYmxlbSUyRiU3Q1N5c3RlbSUyMFNldHRpbmdzJTIwYW5kJTIwaXRzJTIwbGFzdCUyMG1pbGUlMjBwcm9ibGVtJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3MjkxMDclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAwMiUyMERlYyUyMDIwMjYlMjAxNCUzQTAwJTNBMTYlMjAlMkIwMDAw",
+      "title": "System Settings and its last mile problem",
+      "pubDate": "Wed, 02 Dec 2026 14:00:16 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-02-0.json"
     }
   ]
