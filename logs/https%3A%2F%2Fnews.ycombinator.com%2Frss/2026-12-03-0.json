@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-03",
     "newestItemDate": "2026-12-03",
-    "itemCount": 31,
-    "generatedAt": "2026-12-08T05:10:01.425Z"
+    "itemCount": 33,
+    "generatedAt": "2026-12-09T11:40:53.373Z"
   },
   "items": [
     {
@@ -192,6 +192,18 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGeGJveCUyRmNsaSUyRmJsb2IlMkZtYWluJTJGZG9jcyUyRlJFQURNRS5tZCU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRnhib3glMkZjbGklMkZibG9iJTJGbWFpbiUyRmRvY3MlMkZSRUFETUUubWQlN0NYYm94JTIwcGFydG5lcnMlMjBDTEklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc0NDQ4OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDAzJTIwRGVjJTIwMjAyNiUyMDEyJTNBMTMlM0EyOSUyMCUyQjAwMDA",
       "title": "Xbox partners CLI",
       "pubDate": "Thu, 03 Dec 2026 12:13:29 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-03-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZwZW5udG9kYXkudXBlbm4uZWR1JTJGbmV3cyUyRmhvdy1lZ2dzaGVsbHMtYXJlLXN0cm9uZy1idXQtYnJlYWthYmxlJTdDaHR0cHMlM0ElMkYlMkZwZW5udG9kYXkudXBlbm4uZWR1JTJGbmV3cyUyRmhvdy1lZ2dzaGVsbHMtYXJlLXN0cm9uZy1idXQtYnJlYWthYmxlJTdDQ3JhY2tpbmclMjB0aGUlMjBjb2RlJTNBJTIwSG93JTIwZWdnc2hlbGxzJTIwYmFsYW5jZSUyMGJlaW5nJTIwcHJvdGVjdGl2ZSUyMHlldCUyMGJyZWFrYWJsZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzUzNDczJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMDMlMjBEZWMlMjAyMDI2JTIwMjIlM0EzNSUzQTUyJTIwJTJCMDAwMA",
+      "title": "Cracking the code: How eggshells balance being protective yet breakable",
+      "pubDate": "Thu, 03 Dec 2026 22:35:52 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-03-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZreWxlLmNhc2NhZGUuZmFtaWx5JTJGcG9zdHMlMkZzb2x2aW5nLXRoZS0xLWJpbGxpb24tY29uY3VycmVudC1jb25uZWN0aW9ucy1jMWItcHJvYmxlbS1vbi1teS1sYXB0b3AlMkYlN0NodHRwcyUzQSUyRiUyRmt5bGUuY2FzY2FkZS5mYW1pbHklMkZwb3N0cyUyRnNvbHZpbmctdGhlLTEtYmlsbGlvbi1jb25jdXJyZW50LWNvbm5lY3Rpb25zLWMxYi1wcm9ibGVtLW9uLW15LWxhcHRvcCUyRiU3Q1NvbHZpbmclMjB0aGUlMjAxQiUyMENvbmN1cnJlbnQlMjBDb25uZWN0aW9ucyUyMChDMUIpJTIwUHJvYmxlbSUyMG9uJTIwTXklMjBMYXB0b3AlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDc0NTIyMSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDAzJTIwRGVjJTIwMjAyNiUyMDEzJTNBMjElM0EwOSUyMCUyQjAwMDA",
+      "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
+      "pubDate": "Thu, 03 Dec 2026 13:21:09 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-03-0.json"
     }
   ]

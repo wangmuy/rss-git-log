@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-05",
     "newestItemDate": "2026-12-05",
-    "itemCount": 41,
-    "generatedAt": "2026-12-08T20:35:16.200Z"
+    "itemCount": 43,
+    "generatedAt": "2026-12-09T11:40:53.373Z"
   },
   "items": [
     {
@@ -252,6 +252,18 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cud2lyZWQuY29tJTJGc3RvcnklMkZhaS12YWd1ZXBvc3RpbmctaXMtZnVlbGluZy1lbmNyeXB0aW9uLXBhbmljJTJGJTdDaHR0cHMlM0ElMkYlMkZ3d3cud2lyZWQuY29tJTJGc3RvcnklMkZhaS12YWd1ZXBvc3RpbmctaXMtZnVlbGluZy1lbmNyeXB0aW9uLXBhbmljJTJGJTdDVmFndWVwb3N0aW5nJTIwSXMlMjBGdWVsaW5nJTIwRW5jcnlwdGlvbiUyMFBhbmljJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3NzYxNTQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTYXQlMkMlMjAwNSUyMERlYyUyMDIwMjYlMjAxOCUzQTExJTNBNTQlMjAlMkIwMDAw",
       "title": "Vagueposting Is Fueling Encryption Panic",
       "pubDate": "Sat, 05 Dec 2026 18:11:54 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-05-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuY29uc3RydWN0aW9uLXBoeXNpY3MuY29tJTJGcCUyRndoeS1kaWQtYmlnLXBoYXJtYWNldXRpY2FsLWNvbXBhbmllcyU3Q2h0dHBzJTNBJTJGJTJGd3d3LmNvbnN0cnVjdGlvbi1waHlzaWNzLmNvbSUyRnAlMkZ3aHktZGlkLWJpZy1waGFybWFjZXV0aWNhbC1jb21wYW5pZXMlN0NXaHklMjBkaWQlMjBiaWclMjBwaGFybWFjZXV0aWNhbCUyMGNvbXBhbmllcyUyMGFiYW5kb24lMjBhbnRpYmlvdGljcyUzRiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzczMTUwJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU2F0JTJDJTIwMDUlMjBEZWMlMjAyMDI2JTIwMTMlM0ExMCUzQTU4JTIwJTJCMDAwMA",
+      "title": "Why did big pharmaceutical companies abandon antibiotics?",
+      "pubDate": "Sat, 05 Dec 2026 13:10:58 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-05-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0d2l0dGVyLmNvbSUyRnBhdWxtaWxsciUyRnN0YXR1cyUyRjIxMjkwNDkxNTY3MTk0Mjc4ODElN0NodHRwcyUzQSUyRiUyRnR3aXR0ZXIuY29tJTJGcGF1bG1pbGxyJTJGc3RhdHVzJTJGMjEyOTA0OTE1NjcxOTQyNzg4MSU3Q0Nocm9tZSUyMHN3aXRjaGVkJTIwY29uZmlnJTIwc2lnbmluZyUyMGZyb20lMjBQLTI1NiUyMHRvJTIwaHlicmlkJTIwcG9zdC1xdWFudHVtJTIwTUxEU0ElMjBhbmQlMjBQLTI1NiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzcxMTU0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU2F0JTJDJTIwMDUlMjBEZWMlMjAyMDI2JTIwMDclM0EyNiUzQTQyJTIwJTJCMDAwMA",
+      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "pubDate": "Sat, 05 Dec 2026 07:26:42 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-05-0.json"
     }
   ]

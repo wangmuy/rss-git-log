@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-08",
     "newestItemDate": "2026-12-08",
-    "itemCount": 31,
-    "generatedAt": "2026-12-08T20:35:16.200Z"
+    "itemCount": 37,
+    "generatedAt": "2026-12-09T11:40:53.372Z"
   },
   "items": [
     {
@@ -192,6 +192,42 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ5YWxlcmV2aWV3Lm9yZyUyRmFydGljbGUlMkZjaGFybGllLXR5c29uLW5ldy1hdXRvZGlkYWN0cyU3Q2h0dHBzJTNBJTJGJTJGeWFsZXJldmlldy5vcmclMkZhcnRpY2xlJTJGY2hhcmxpZS10eXNvbi1uZXctYXV0b2RpZGFjdHMlN0NUaGUlMjBOZXclMjBBdXRvZGlkYWN0cyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODA0NjI4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMDglMjBEZWMlMjAyMDI2JTIwMDUlM0EzMyUzQTEwJTIwJTJCMDAwMA",
       "title": "The New Autodidacts",
       "pubDate": "Tue, 08 Dec 2026 05:33:10 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkZXZlbG9wZXJzLmNsb3VkZmxhcmUuY29tJTJGY2hhbmdlbG9nJTJGcG9zdCUyRjIwMjYtMTItMDgtZ2VuZXJhbC1hdmFpbGFiaWxpdHklMkYlN0NodHRwcyUzQSUyRiUyRmRldmVsb3BlcnMuY2xvdWRmbGFyZS5jb20lMkZjaGFuZ2Vsb2clMkZwb3N0JTJGMjAyNi0xMi0wOC1nZW5lcmFsLWF2YWlsYWJpbGl0eSUyRiU3Q0Nsb3VkZmxhcmUlMjBDTEklMjAoY2YpJTIwMS4wJTIwaXMlMjBub3clMjBnZW5lcmFsbHklMjBhdmFpbGFibGUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDgxNDI1MCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDA4JTIwRGVjJTIwMjAyNiUyMDIwJTNBMzklM0EzNyUyMCUyQjAwMDA",
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "pubDate": "Tue, 08 Dec 2026 20:39:37 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3ZWIuZWVjcy51bWljaC5lZHUlMkZ+cGF1bGdydWIlMkZlc3NheS5odG1sJTdDaHR0cHMlM0ElMkYlMkZ3ZWIuZWVjcy51bWljaC5lZHUlMkZ+cGF1bGdydWIlMkZlc3NheS5odG1sJTdDVW4lMjBjcmklMjBkZSUyMEMlQzUlOTN1ciUyMGNoaWZmciVDMyVBOSUzQSUyMHJlc3RyaWN0aW5nJTIwTExNJTIwdXNhZ2UlMjBmb3IlMjBjcnlwdG9ncmFwaHklMjByZXNlYXJjaCUyMGlzJTIwYmFkJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4MTM2NzIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAwOCUyMERlYyUyMDIwMjYlMjAxOSUzQTU3JTNBMzAlMjAlMkIwMDAw",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "pubDate": "Tue, 08 Dec 2026 19:57:30 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0d2l0dGVyLmNvbSUyRklEX0FBX0Nhcm1hY2slMkZzdGF0dXMlMkYyMTMwMzY0MDY3MDA1MjUxOTA3JTdDaHR0cHMlM0ElMkYlMkZ0d2l0dGVyLmNvbSUyRklEX0FBX0Nhcm1hY2slMkZzdGF0dXMlMkYyMTMwMzY0MDY3MDA1MjUxOTA3JTdDSSUyMGFtJTIwY3VyaW91cyUyMGFib3V0JTIwdGhlJTIwYW50aS1BSSUyMG1vdGl2YXRpb25zJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4MTIyNjAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAwOCUyMERlYyUyMDIwMjYlMjAxOCUzQTI1JTNBMjclMjAlMkIwMDAw",
+      "title": "I am curious about the anti-AI motivations",
+      "pubDate": "Tue, 08 Dec 2026 18:25:27 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZvcGVucm91dGVyLmFpJTJGc3RhdGUtb2YtYWklMkYyMDI2JTdDaHR0cHMlM0ElMkYlMkZvcGVucm91dGVyLmFpJTJGc3RhdGUtb2YtYWklMkYyMDI2JTdDU3RhdGUlMjBvZiUyMEFJJTJDJTIwMjAyNiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODEwODk5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMDglMjBEZWMlMjAyMDI2JTIwMTclM0EwMCUzQTE2JTIwJTJCMDAwMA",
+      "title": "State of AI, 2026",
+      "pubDate": "Tue, 08 Dec 2026 17:00:16 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cudGhvbWFzZmF6aS5jb20lMkZwJTJGdGhlLWV1LWlzLXNuZWFraW5nLW1hc3Mtc3VydmVpbGxhbmNlJTdDaHR0cHMlM0ElMkYlMkZ3d3cudGhvbWFzZmF6aS5jb20lMkZwJTJGdGhlLWV1LWlzLXNuZWFraW5nLW1hc3Mtc3VydmVpbGxhbmNlJTdDVGhlJTIwRVUlMjBpcyUyMHNuZWFraW5nJTIwQ2hhdCUyMENvbnRyb2wlMjB0aHJvdWdoJTIwdGhlJTIwYmFja2Rvb3IlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDgxMDg4MiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDA4JTIwRGVjJTIwMjAyNiUyMDE2JTNBNTklM0E0MSUyMCUyQjAwMDA",
+      "title": "The EU is sneaking Chat Control through the backdoor",
+      "pubDate": "Tue, 08 Dec 2026 16:59:41 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmtsYWJiZXQuY29tJTJGMjAyNiUyRjEyJTJGMDclMkZsb2NhbC1sbG0tZGV2ZWxvcG1lbnQtaXMtaGVyZSUyRiU3Q2h0dHBzJTNBJTJGJTJGYmxvZy5rbGFiYmV0LmNvbSUyRjIwMjYlMkYxMiUyRjA3JTJGbG9jYWwtbGxtLWRldmVsb3BtZW50LWlzLWhlcmUlMkYlN0NMb2NhbCUyMExMTSUyMGRldmVsb3BtZW50JTIwaXMlMjBoZXJlJTNGJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4MDY5OTQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAwOCUyMERlYyUyMDIwMjYlMjAxMSUzQTQzJTNBMjklMjAlMkIwMDAw",
+      "title": "Local LLM development is here?",
+      "pubDate": "Tue, 08 Dec 2026 11:43:29 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
     }
   ]
