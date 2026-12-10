@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-08",
     "newestItemDate": "2026-12-08",
-    "itemCount": 37,
-    "generatedAt": "2026-12-09T11:40:53.372Z"
+    "itemCount": 41,
+    "generatedAt": "2026-12-10T06:18:43.538Z"
   },
   "items": [
     {
@@ -228,6 +228,30 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmtsYWJiZXQuY29tJTJGMjAyNiUyRjEyJTJGMDclMkZsb2NhbC1sbG0tZGV2ZWxvcG1lbnQtaXMtaGVyZSUyRiU3Q2h0dHBzJTNBJTJGJTJGYmxvZy5rbGFiYmV0LmNvbSUyRjIwMjYlMkYxMiUyRjA3JTJGbG9jYWwtbGxtLWRldmVsb3BtZW50LWlzLWhlcmUlMkYlN0NMb2NhbCUyMExMTSUyMGRldmVsb3BtZW50JTIwaXMlMjBoZXJlJTNGJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4MDY5OTQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAwOCUyMERlYyUyMDIwMjYlMjAxMSUzQTQzJTNBMjklMjAlMkIwMDAw",
       "title": "Local LLM development is here?",
       "pubDate": "Tue, 08 Dec 2026 11:43:29 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuc2NpLm5ld3MlMkZhcmNoYWVvbG9neSUyRnBhbGVvbGl0aGljLXNvdXZlbmlycy0xNTIyOS5odG1sJTdDaHR0cHMlM0ElMkYlMkZ3d3cuc2NpLm5ld3MlMkZhcmNoYWVvbG9neSUyRnBhbGVvbGl0aGljLXNvdXZlbmlycy0xNTIyOS5odG1sJTdDRWFybHklMjBIdW1hbnMlMjBNYXklMjBIYXZlJTIwS2VwdCUyMFNvdXZlbmlycyUyMHRvJTIwSGVscCUyMFJlbWVtYmVyJTIwVGhlaXIlMjBMaXZlcyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODA4NTQ3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMDglMjBEZWMlMjAyMDI2JTIwMTQlM0ExMCUzQTQ3JTIwJTJCMDAwMA",
+      "title": "Early Humans May Have Kept Souvenirs to Help Remember Their Lives",
+      "pubDate": "Tue, 08 Dec 2026 14:10:47 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmJvc3NjaGVyLmNoJTJGcG9zdHMlMkZsaW51eF9tZW1vcnlfaGllcmFyY2h5JTJGJTdDaHR0cHMlM0ElMkYlMkZibG9nLmJvc3NjaGVyLmNoJTJGcG9zdHMlMkZsaW51eF9tZW1vcnlfaGllcmFyY2h5JTJGJTdDU3Vydml2aW5nJTIwdGhlJTIwUkFNcG9jYWx5cHNlJTNBJTIwc3dhcCUyQyUyMHpyYW0lMjBhbmQlMjB6c3dhcCUyMG9uJTIwTGludXglN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDgwNzg1MSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDA4JTIwRGVjJTIwMjAyNiUyMDEzJTNBMTglM0E1NSUyMCUyQjAwMDA",
+      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "pubDate": "Tue, 08 Dec 2026 13:18:55 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0b2FzdGVyLmxvY3VzdC5sb2wlN0NodHRwcyUzQSUyRiUyRnRvYXN0ZXIubG9jdXN0LmxvbCUyRiU3Q1RvYXN0ZXIlMjAlRTIlODAlOTMlMjB0dXJucyUyMHdoYXRldmVyJ3MlMjBwbGF5aW5nJTIwaW50byUyMGxpdmUlMjBTdHJ1ZGVsJTIwY29kZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODA0MDA1JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMDglMjBEZWMlMjAyMDI2JTIwMDMlM0E0OCUzQTI5JTIwJTJCMDAwMA",
+      "title": "Toaster – turns whatever's playing into live Strudel code",
+      "pubDate": "Tue, 08 Dec 2026 03:48:29 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZwZXJ0aGlydHlzaXguY29tJTJGaG93LXRoZS1oZWNrLWRvLXRvdWNoc2NyZWVucy13b3JrJTdDaHR0cHMlM0ElMkYlMkZwZXJ0aGlydHlzaXguY29tJTJGaG93LXRoZS1oZWNrLWRvLXRvdWNoc2NyZWVucy13b3JrJTdDSG93JTIwdGhlJTIwSGVjayUyMERvJTIwVG91Y2hzY3JlZW5zJTIwV29yayUzRiUyMChBbiUyMEludGVyYWN0aXZlJTIwRXhwbG9yYXRpb24pJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4MDM5ODglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAwOCUyMERlYyUyMDIwMjYlMjAwMyUzQTQ2JTNBMTQlMjAlMkIwMDAw",
+      "title": "How the Heck Do Touchscreens Work? (An Interactive Exploration)",
+      "pubDate": "Tue, 08 Dec 2026 03:46:14 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-08-0.json"
     }
   ]

@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-09",
     "newestItemDate": "2026-12-09",
-    "itemCount": 7,
-    "generatedAt": "2026-12-09T11:40:53.372Z"
+    "itemCount": 24,
+    "generatedAt": "2026-12-10T06:18:43.537Z"
   },
   "items": [
     {
@@ -48,6 +48,108 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGZ29vZ2xlJTJGYW5uZWFsJTdDaHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGZ29vZ2xlJTJGYW5uZWFsJTdDQW5uZWFsJTIwJUUyJTgwJTkzJTIwRm9ybWFsJTIwdmVyaWZpY2F0aW9uJTIwZm9yJTIwUnVzdCUyMHByb2dyYW1zJTIwaW4lMjBMZWFuJTIwNCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODE4MDY0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMDklMjBEZWMlMjAyMDI2JTIwMDMlM0EzMCUzQTI0JTIwJTJCMDAwMA",
       "title": "Anneal – Formal verification for Rust programs in Lean 4",
       "pubDate": "Wed, 09 Dec 2026 03:30:24 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-09-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjbGF1ZGUuY29tJTJGcmVzb3VyY2VzJTJGYXJ0aWNsZXMlMkZleHBsb3JlLWFydGlmYWN0cyU3Q2h0dHBzJTNBJTJGJTJGY2xhdWRlLmNvbSUyRnJlc291cmNlcyUyRmFydGljbGVzJTJGZXhwbG9yZS1hcnRpZmFjdHMlN0NBbnRocm9waWMlMjBhbm5vdW5jZXMlMjBFeHBsb3JlJTJDJTIwYSUyMENsYXVkZSUyMGFydGlmYWN0cyUyMGFwcCUyMHN0b3JlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4Mjk0NDMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAwOSUyMERlYyUyMDIwMjYlMjAyMSUzQTUwJTNBMjUlMjAlMkIwMDAw",
+      "title": "Anthropic announces Explore, a Claude artifacts app store",
+      "pubDate": "Wed, 09 Dec 2026 21:50:25 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-09-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZvbG8tZGVza3RvcC5jb20lMkYlN0NodHRwcyUzQSUyRiUyRm9sby1kZXNrdG9wLmNvbSUyRiU3Q09sbyUyMCVFMiU4MCU5MyUyMEElMjB3aG9sZSUyMGRlc2t0b3AlMjBmb3IlMjBMaW51eCUyQyUyMGluJTIwdGhlJTIwc3Bpcml0JTIwb2YlMjBCZU9TJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4MjkxNjclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAwOSUyMERlYyUyMDIwMjYlMjAyMSUzQTI5JTNBNDQlMjAlMkIwMDAw",
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "pubDate": "Wed, 09 Dec 2026 21:29:44 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-09-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZvYWtsYW5kc2lkZS5vcmclMkYyMDI2JTJGMTIlMkYwNCUyRmFmdGVyLW9ha2xhbmQtaW5zdGFsbGVkLWNsYXNzcm9vbS1haXItcHVyaWZpZXJzLWtpZHMtbWlzc2VkLWxlc3Mtc2Nob29sJTJGJTdDaHR0cHMlM0ElMkYlMkZvYWtsYW5kc2lkZS5vcmclMkYyMDI2JTJGMTIlMkYwNCUyRmFmdGVyLW9ha2xhbmQtaW5zdGFsbGVkLWNsYXNzcm9vbS1haXItcHVyaWZpZXJzLWtpZHMtbWlzc2VkLWxlc3Mtc2Nob29sJTJGJTdDQWZ0ZXIlMjBPYWtsYW5kJTIwaW5zdGFsbGVkJTIwY2xhc3Nyb29tJTIwYWlyJTIwcHVyaWZpZXJzJTJDJTIwa2lkcyUyMG1pc3NlZCUyMGxlc3MlMjBzY2hvb2wlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDgyODk4MiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDA5JTIwRGVjJTIwMjAyNiUyMDIxJTNBMTYlM0E0NSUyMCUyQjAwMDA",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "pubDate": "Wed, 09 Dec 2026 21:16:45 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-09-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhcnN0ZWNobmljYS5jb20lMkZpbmZvcm1hdGlvbi10ZWNobm9sb2d5JTJGMjAyNiUyRjEyJTJGYmFja2JsYXplLWN1c3RvbWVyLWZvdW5kLWEtdHJhY2tpbmctcGl4ZWwtdGhhdC1zZW50LXVzZXItZmlsZS1uYW1lcy10by1saW5rZWRpbiUyRiU3Q2h0dHBzJTNBJTJGJTJGYXJzdGVjaG5pY2EuY29tJTJGaW5mb3JtYXRpb24tdGVjaG5vbG9neSUyRjIwMjYlMkYxMiUyRmJhY2tibGF6ZS1jdXN0b21lci1mb3VuZC1hLXRyYWNraW5nLXBpeGVsLXRoYXQtc2VudC11c2VyLWZpbGUtbmFtZXMtdG8tbGlua2VkaW4lMkYlN0NCYWNrYmxhemUlMjBjdXN0b21lciUyMGZvdW5kJTIwYSUyMHRyYWNraW5nJTIwcGl4ZWwlMjB0aGF0JTIwc2VudCUyMHVzZXIlMjBmaWxlJTIwbmFtZXMlMjB0byUyMExpbmtlZEluJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4Mjg5MjQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAwOSUyMERlYyUyMDIwMjYlMjAyMSUzQTEyJTNBMTUlMjAlMkIwMDAw",
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "pubDate": "Wed, 09 Dec 2026 21:12:15 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-09-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZyYWRhci5jbG91ZGZsYXJlLmNvbSUyRnplcm8td2lyZSUyRmRvdG5ldC1mcmFtZXdvcmstYXNwbmV0LWlpcy1yY2UlN0NodHRwcyUzQSUyRiUyRnJhZGFyLmNsb3VkZmxhcmUuY29tJTJGemVyby13aXJlJTJGZG90bmV0LWZyYW1ld29yay1hc3BuZXQtaWlzLXJjZSU3Qy5ORVQlMjBGcmFtZXdvcmslMjBmbGF3JTIwbGV0cyUyMHVuYXV0aGVudGljYXRlZCUyMGF0dGFja2VycyUyMHJ1biUyMGNvZGUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDgyODgwNCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDA5JTIwRGVjJTIwMjAyNiUyMDIxJTNBMDMlM0EwNCUyMCUyQjAwMDA",
+      "title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "pubDate": "Wed, 09 Dec 2026 21:03:04 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-09-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubXVzaHJvb20tYXBwcmVjaWF0aW9uLmNvbSUyRm15Y29oZXRlcm90cm9waGljLXBsYW50cy5odG1sJTdDaHR0cHMlM0ElMkYlMkZ3d3cubXVzaHJvb20tYXBwcmVjaWF0aW9uLmNvbSUyRm15Y29oZXRlcm90cm9waGljLXBsYW50cy5odG1sJTdDUGxhbnRzJTIwVGhhdCUyMExpdmUlMjBPZmYlMjBGdW5naSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODI4MzQ0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMDklMjBEZWMlMjAyMDI2JTIwMjAlM0EyOSUzQTM2JTIwJTJCMDAwMA",
+      "title": "Plants That Live Off Fungi",
+      "pubDate": "Wed, 09 Dec 2026 20:29:36 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-09-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cudGhlcmVnaXN0ZXIuY29tJTJGc29mdHdhcmUlMkYyMDI2JTJGMTIlMkYwOCUyRmxpYnJlb2ZmaWNlLWRvd25sb2Fkcy1hbmQtZG9uYXRpb25zLXN1cmdlLWFzLWV1cm9wZS1ncm93cy13YXJ5LW9mLXVzLXRlY2glMkY1MzE1Mzk0JTdDaHR0cHMlM0ElMkYlMkZ3d3cudGhlcmVnaXN0ZXIuY29tJTJGc29mdHdhcmUlMkYyMDI2JTJGMTIlMkYwOCUyRmxpYnJlb2ZmaWNlLWRvd25sb2Fkcy1hbmQtZG9uYXRpb25zLXN1cmdlLWFzLWV1cm9wZS1ncm93cy13YXJ5LW9mLXVzLXRlY2glMkY1MzE1Mzk0JTdDTGlicmVPZmZpY2UlMjBkb3dubG9hZHMlMjBhbmQlMjBkb25hdGlvbnMlMjBzdXJnZSUyMGFzJTIwRXVyb3BlJTIwZ3Jvd3MlMjB3YXJ5JTIwb2YlMjBVUyUyMHRlY2glN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDgyNzg4NCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDA5JTIwRGVjJTIwMjAyNiUyMDE5JTNBNTUlM0EwNyUyMCUyQjAwMDA",
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "pubDate": "Wed, 09 Dec 2026 19:55:07 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-09-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ6ZWQuZGV2JTJGYmxvZyUyRmdwdWktb3duLXJlcG9zaXRvcnklN0NodHRwcyUzQSUyRiUyRnplZC5kZXYlMkZibG9nJTJGZ3B1aS1vd24tcmVwb3NpdG9yeSU3Q0dQVUklMjBIYXMlMjBJdHMlMjBPd24lMjBSZXBvc2l0b3J5JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4MjcxNDclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAwOSUyMERlYyUyMDIwMjYlMjAxOSUzQTA1JTNBMzUlMjAlMkIwMDAw",
+      "title": "GPUI Has Its Own Repository",
+      "pubDate": "Wed, 09 Dec 2026 19:05:35 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-09-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0d2l0dGVyLmNvbSUyRmklMkZ0cmVuZGluZyUyRjIxMzA2ODEzMjkwODc5MDYxOTclN0NodHRwcyUzQSUyRiUyRnR3aXR0ZXIuY29tJTJGaSUyRnRyZW5kaW5nJTJGMjEzMDY4MTMyOTA4NzkwNjE5NyU3Q0RhcmlvJTIwQW1vZGVpJTIwYXBwcm92ZWQlMjB0b3JyZW50aW5nJTIwNU0lMjBib29rcyUyMGZyb20lMjBMaWJHZW4lMkMlMjBsYXdzdWl0JTIwZmlsaW5ncyUyMHNheSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODI2NzY2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMDklMjBEZWMlMjAyMDI2JTIwMTglM0E0MyUzQTUwJTIwJTJCMDAwMA",
+      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "pubDate": "Wed, 09 Dec 2026 18:43:50 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-09-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYWlzaS5nb3YudWslMkZibG9nJTJGa2ltaS1rMy0xLXByby1wZXJmb3Jtcy1jb21wYXJhYmx5LXRvLWNsYXVkZS1teXRob3MtNS1vbi1vdXItbmV3LWN5YmVyLXJhbmdlcyU3Q2h0dHBzJTNBJTJGJTJGd3d3LmFpc2kuZ292LnVrJTJGYmxvZyUyRmtpbWktazMtMS1wcm8tcGVyZm9ybXMtY29tcGFyYWJseS10by1jbGF1ZGUtbXl0aG9zLTUtb24tb3VyLW5ldy1jeWJlci1yYW5nZXMlN0NLaW1pJTIwSzMuMSUyMFBybyUyMHBlcmZvcm1zJTIwY29tcGFyYWJseSUyMHRvJTIwQ2xhdWRlJTIwTXl0aG9zJTIwNSUyMG9uJTIwb3VyJTIwbmV3JTIwY3liZXIlMjByYW5nZXMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDgyNjQzNSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDA5JTIwRGVjJTIwMjAyNiUyMDE4JTNBMjQlM0ExMiUyMCUyQjAwMDA",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "pubDate": "Wed, 09 Dec 2026 18:24:12 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-09-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZlbG0tbGFuZy5vcmclMkZuZXdzJTJGcHJvb2ZzLWZvci1mcmVlJTdDaHR0cHMlM0ElMkYlMkZlbG0tbGFuZy5vcmclMkZuZXdzJTJGcHJvb2ZzLWZvci1mcmVlJTdDUHJvb2ZzJTIwZm9yJTIwRnJlZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODI2NDA2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMDklMjBEZWMlMjAyMDI2JTIwMTglM0EyMiUzQTUxJTIwJTJCMDAwMA",
+      "title": "Proofs for Free",
+      "pubDate": "Wed, 09 Dec 2026 18:22:51 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-09-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzb2dob2lhbi5uZXQlMkZibG9nJTJGaW50ZXJuZXQtbmVlZHMtbmV3LWxvY2tzJTJGJTdDaHR0cHMlM0ElMkYlMkZzb2dob2lhbi5uZXQlMkZibG9nJTJGaW50ZXJuZXQtbmVlZHMtbmV3LWxvY2tzJTJGJTdDVGhlJTIwaW50ZXJuZXQlMjBuZWVkcyUyMG5ldyUyMGxvY2tzLiUyMERvbid0JTIwbGV0JTIwTlNBJTIwcGljayUyMHRoZW0lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDgyNjMwNiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDA5JTIwRGVjJTIwMjAyNiUyMDE4JTNBMTYlM0E0NyUyMCUyQjAwMDA",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "pubDate": "Wed, 09 Dec 2026 18:16:47 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-09-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkaXNjdXNzLmhhc2hpY29ycC5jb20lMkZ0JTJGaGNzZWMtMjAyNi02NC1zZWN1cml0eS11cGRhdGUtcmVnYXJkaW5nLWhhc2hpY29ycC1jaS1zeXN0ZW1zLXVwZGF0ZWQtZGVjZW1iZXItOS0yMDI2JTJGNzg4NDQlN0NodHRwcyUzQSUyRiUyRmRpc2N1c3MuaGFzaGljb3JwLmNvbSUyRnQlMkZoY3NlYy0yMDI2LTY0LXNlY3VyaXR5LXVwZGF0ZS1yZWdhcmRpbmctaGFzaGljb3JwLWNpLXN5c3RlbXMtdXBkYXRlZC1kZWNlbWJlci05LTIwMjYlMkY3ODg0NCU3Q0hhc2hpQ29ycCUyMGhhcyUyMGlkZW50aWZpZWQlMjB1bmF1dGhvcml6ZWQlMjBhY2Nlc3MlMjB0byUyMEhDUCUyMFRlcnJhZm9ybSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODI1MjU0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMDklMjBEZWMlMjAyMDI2JTIwMTclM0EwMSUzQTQ3JTIwJTJCMDAwMA",
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "pubDate": "Wed, 09 Dec 2026 17:01:47 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-09-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3ZWlnaHRzcGFjZWxhYnMuYWklMkZ0aGV0YSUyRiU3Q2h0dHBzJTNBJTJGJTJGd2VpZ2h0c3BhY2VsYWJzLmFpJTJGdGhldGElMkYlN0NUaGV0YSUyMCVFMiU4MCU5MyUyMEElMjBmb3VuZGF0aW9uJTIwbW9kZWwlMjB0cmFpbmVkJTIwb24lMjBuZXVyYWwlMjBuZXR3b3JrJTIwd2VpZ2h0cyUyMGRpcmVjdGx5JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4MjMzNzclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAwOSUyMERlYyUyMDIwMjYlMjAxNCUzQTU5JTNBNTglMjAlMkIwMDAw",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "pubDate": "Wed, 09 Dec 2026 14:59:58 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-09-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzd2lmdGNyb3NzdWkuZGV2JTdDaHR0cHMlM0ElMkYlMkZzd2lmdGNyb3NzdWkuZGV2JTJGJTdDU3dpZnRDcm9zc1VJJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4MjI2MzklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAwOSUyMERlYyUyMDIwMjYlMjAxMyUzQTU3JTNBNTclMjAlMkIwMDAw",
+      "title": "SwiftCrossUI",
+      "pubDate": "Wed, 09 Dec 2026 13:57:57 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-09-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubGVzc3dyb25nLmNvbSUyRnBvc3RzJTJGZjlQYWpNTG1CWXptV3p5RHYlMkZxMy01LXRpbWVsaW5lcy11cGRhdGUtbG9va3MtbGlrZS10aGUtaW50ZWxsaWdlbmNlLWV4cGxvc2lvbiU3Q2h0dHBzJTNBJTJGJTJGd3d3Lmxlc3N3cm9uZy5jb20lMkZwb3N0cyUyRmY5UGFqTUxtQll6bVd6eUR2JTJGcTMtNS10aW1lbGluZXMtdXBkYXRlLWxvb2tzLWxpa2UtdGhlLWludGVsbGlnZW5jZS1leHBsb3Npb24lN0NMb29rcyUyMGxpa2UlMjB0aGUlMjBpbnRlbGxpZ2VuY2UlMjBleHBsb3Npb24lMjB3aWxsJTIwaGFwcGVuJTIwaW4lMjAyMDI3JTIwYWZ0ZXIlMjBhbGwlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDgyMjEzOSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDA5JTIwRGVjJTIwMjAyNiUyMDEzJTNBMDglM0E1MyUyMCUyQjAwMDA",
+      "title": "Looks like the intelligence explosion will happen in 2027 after all",
+      "pubDate": "Wed, 09 Dec 2026 13:08:53 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-09-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODIwODY4JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODIwODY4JTdDQXNrJTIwSE4lM0ElMjBXaGF0JTIwYXJlJTIwdGhlJTIwYmVzdCUyMHJlc291cmNlcyUyRmV4YW1wbGVzJTIwZm9yJTIwd3JpdGluZyUyMHdlbGwlM0YlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDgyMDg2OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDA5JTIwRGVjJTIwMjAyNiUyMDEwJTNBMjklM0E1OCUyMCUyQjAwMDA",
+      "title": "Ask HN: What are the best resources/examples for writing well?",
+      "pubDate": "Wed, 09 Dec 2026 10:29:58 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-09-0.json"
     }
   ]
