@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-10",
     "newestItemDate": "2026-12-10",
-    "itemCount": 8,
-    "generatedAt": "2026-12-10T06:18:43.537Z"
+    "itemCount": 31,
+    "generatedAt": "2026-12-11T01:39:37.022Z"
   },
   "items": [
     {
@@ -54,6 +54,144 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZzZWMuY2xvdWRhcHBzLmNpc2NvLmNvbSUyRnNlY3VyaXR5JTJGY2VudGVyJTJGY29udGVudCUyRkNpc2NvU2VjdXJpdHlBZHZpc29yeSUyRmNpc2NvLXNhLWVzYS1jb2RlLWluai04elVUZXJmVyU3Q2h0dHBzJTNBJTJGJTJGc2VjLmNsb3VkYXBwcy5jaXNjby5jb20lMkZzZWN1cml0eSUyRmNlbnRlciUyRmNvbnRlbnQlMkZDaXNjb1NlY3VyaXR5QWR2aXNvcnklMkZjaXNjby1zYS1lc2EtY29kZS1pbmotOHpVVGVyZlclN0NDaXNjbyUyMFNlY3VyZSUyMEVtYWlsJTIwR2F0ZXdheSUzQSUyMHVuYXV0aGVudGljYXRlZCUyMHJvb3QlMjBSQ0UlMjB1bmRlciUyMGFjdGl2ZSUyMGV4cGxvaXRhdGlvbiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODMxMzM4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMTAlMjBEZWMlMjAyMDI2JTIwMDAlM0ExMCUzQTMzJTIwJTJCMDAwMA",
       "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
       "pubDate": "Thu, 10 Dec 2026 00:10:33 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-10-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZiaW5hcnkubmluamElMkYyMDI2JTJGMTIlMkYxMCUyRmJyZWFraW5nLWhkY3AtMngta2V5cy1pbi10aGUtZmlybXdhcmUuaHRtbCU3Q2h0dHBzJTNBJTJGJTJGYmluYXJ5Lm5pbmphJTJGMjAyNiUyRjEyJTJGMTAlMkZicmVha2luZy1oZGNwLTJ4LWtleXMtaW4tdGhlLWZpcm13YXJlLmh0bWwlN0NCcmVha2luZyUyMEhEQ1AlMjAyLnglMjAlRTIlODAlOTMlMjBQYXJ0JTIwMSUzQSUyMEtleXMlMjBpbiUyMHRoZSUyMEZpcm13YXJlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4NDYzMDYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAxMCUyMERlYyUyMDIwMjYlMjAyMyUzQTMyJTNBMzUlMjAlMkIwMDAw",
+      "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+      "pubDate": "Thu, 10 Dec 2026 23:32:35 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-10-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cueWNvbWJpbmF0b3IuY29tJTJGY29tcGFuaWVzJTJGbXVsdGlmYWN0b3IlMkZqb2JzJTJGSlI3WVBKRC1zZW5pb3Itc29mdHdhcmUtZW5naW5lZXItYWdlbnQtaW5mcmFzdHJ1Y3R1cmUlN0NodHRwcyUzQSUyRiUyRnd3dy55Y29tYmluYXRvci5jb20lMkZjb21wYW5pZXMlMkZtdWx0aWZhY3RvciUyRmpvYnMlMkZKUjdZUEpELXNlbmlvci1zb2Z0d2FyZS1lbmdpbmVlci1hZ2VudC1pbmZyYXN0cnVjdHVyZSU3Q011bHRpZmFjdG9yJTIwKFlDJTIwRjI1KSUyMGlzJTIwaGlyaW5nJTIwYW4lMjBhZ2VudCUyMGluZnJhc3RydWN0dXJlJTIwZW5naW5lZXIlMjBpbiUyMFNhbiUyMEZyYW5jaXNjbyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODQ0NjE3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMTAlMjBEZWMlMjAyMDI2JTIwMjElM0ExNiUzQTA1JTIwJTJCMDAwMA",
+      "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
+      "pubDate": "Thu, 10 Dec 2026 21:16:05 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-10-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZqZXRnaXJsLmFydCUyRmJyaW5nLWJhY2stbmV0Ym9va3MtcGxlYXNlJTJGJTdDaHR0cHMlM0ElMkYlMkZqZXRnaXJsLmFydCUyRmJyaW5nLWJhY2stbmV0Ym9va3MtcGxlYXNlJTJGJTdDQnJpbmclMjBiYWNrJTIwbmV0Ym9va3MlMjBwbGVhc2UlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDg0NDE5NyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDEwJTIwRGVjJTIwMjAyNiUyMDIwJTNBNDglM0E0MyUyMCUyQjAwMDA",
+      "title": "Bring back netbooks please",
+      "pubDate": "Thu, 10 Dec 2026 20:48:43 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-10-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYmJjLmNvbSUyRm5ld3MlMkZhcnRpY2xlcyUyRmN2ajZsZzFuazJwMm8lN0NodHRwcyUzQSUyRiUyRnd3dy5iYmMuY29tJTJGbmV3cyUyRmFydGljbGVzJTJGY3ZqNmxnMW5rMnAybyU3Q0JlbmphbWluJTIwTmV0YW55YWh1JTIwb3VzdGVkJTIwYXMlMjBHYWRpJTIwRWlzZW5rb3QlMjBiZWNvbWVzJTIwcHJpbWUlMjBtaW5pc3RlciUyMG9mJTIwSXNyYWVsJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4NDQwNjglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAxMCUyMERlYyUyMDIwMjYlMjAyMCUzQTM4JTNBMzQlMjAlMkIwMDAw",
+      "title": "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel",
+      "pubDate": "Thu, 10 Dec 2026 20:38:34 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-10-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cucm9iaW1vbGxlci5jb20lMkZibG9nJTJGYXJ0aWNsZSUyRjIwMjYlMkYxMiUyRnZpc3VhbGl6aW5nLWNvZGUtaGVscHMtYS1sb3QlN0NodHRwcyUzQSUyRiUyRnd3dy5yb2JpbW9sbGVyLmNvbSUyRmJsb2clMkZhcnRpY2xlJTJGMjAyNiUyRjEyJTJGdmlzdWFsaXppbmctY29kZS1oZWxwcy1hLWxvdCU3Q1Zpc3VhbGl6aW5nJTIwY29kZSUyMGhlbHBzJTIwYSUyMGxvdCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODQzODc2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMTAlMjBEZWMlMjAyMDI2JTIwMjAlM0EyNCUzQTU3JTIwJTJCMDAwMA",
+      "title": "Visualizing code helps a lot",
+      "pubDate": "Thu, 10 Dec 2026 20:24:57 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-10-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmRlcmEucGFnZSUyRnBvc3RzJTJGZ2l0bGFiLXB1c2hlcy1hLXByb21wdC1pbmplY3Rpb24tdG8tZXZlcnktaW5zdGFuY2UlMkYlN0NodHRwcyUzQSUyRiUyRmJsb2cuZGVyYS5wYWdlJTJGcG9zdHMlMkZnaXRsYWItcHVzaGVzLWEtcHJvbXB0LWluamVjdGlvbi10by1ldmVyeS1pbnN0YW5jZSUyRiU3Q0dpdExhYiUyMHB1c2hlcyUyMGElMjBwcm9tcHQlMjBpbmplY3Rpb24lMjB0byUyMGV2ZXJ5JTIwaW5zdGFuY2UlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDg0MzcxMiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDEwJTIwRGVjJTIwMjAyNiUyMDIwJTNBMTMlM0EwNiUyMCUyQjAwMDA",
+      "title": "GitLab pushes a prompt injection to every instance",
+      "pubDate": "Thu, 10 Dec 2026 20:13:06 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-10-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3aWtpLnRjbC1sYW5nLm9yZyUyRnBhZ2UlMkZNeVRjbCUyQjIlN0NodHRwcyUzQSUyRiUyRndpa2kudGNsLWxhbmcub3JnJTJGcGFnZSUyRk15VGNsJTJCMiU3Q015VGNsJTIwSXMlMjBhJTIwVGNsJTJGVGslMjBJREUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDg0MzYyMyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDEwJTIwRGVjJTIwMjAyNiUyMDIwJTNBMDYlM0EzNSUyMCUyQjAwMDA",
+      "title": "MyTcl Is a Tcl/Tk IDE",
+      "pubDate": "Thu, 10 Dec 2026 20:06:35 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-10-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhcG5ld3MuY29tJTJGYXJ0aWNsZSUyRmdlcm1hbnktcmVzdGF1cmFudC1ncmFuZG1hLWtpdGNoZW4tMTA1NGVmMTdhZDhkY2MwMzlmMTM2MDQ2ZTVlZDcyYzklN0NodHRwcyUzQSUyRiUyRmFwbmV3cy5jb20lMkZhcnRpY2xlJTJGZ2VybWFueS1yZXN0YXVyYW50LWdyYW5kbWEta2l0Y2hlbi0xMDU0ZWYxN2FkOGRjYzAzOWYxMzYwNDZlNWVkNzJjOSU3Q0dlcm1hbiUyMHJlc3RhdXJhbnQlMjBzZXJ2ZXMlMjB1cCUyMHRoZSUyMGZ1bGwlMjBncmFuZG1hJTIwZXhwZXJpZW5jZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODQzNjAwJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMTAlMjBEZWMlMjAyMDI2JTIwMjAlM0EwNSUzQTIxJTIwJTJCMDAwMA",
+      "title": "German restaurant serves up the full grandma experience",
+      "pubDate": "Thu, 10 Dec 2026 20:05:21 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-10-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuaWNrYWxleGFuZGVyLm9yZyUyRmF0dGVudGlvbi1yZWFsbHktaXMtYWxsLXlvdS1uZWVkLmh0bWwlN0NodHRwcyUzQSUyRiUyRm5pY2thbGV4YW5kZXIub3JnJTJGYXR0ZW50aW9uLXJlYWxseS1pcy1hbGwteW91LW5lZWQuaHRtbCU3Q0F0dGVudGlvbiUyMHJlYWxseSUyMGlzJTIwYWxsJTIweW91JTIwbmVlZCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODQzNTIxJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMTAlMjBEZWMlMjAyMDI2JTIwMjAlM0EwMSUzQTQ3JTIwJTJCMDAwMA",
+      "title": "Attention really is all you need",
+      "pubDate": "Thu, 10 Dec 2026 20:01:47 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-10-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cueW91dHViZS5jb20lMkZ3YXRjaCUzRnYlM0QtaWVKd1lxNGotbyU3Q2h0dHBzJTNBJTJGJTJGd3d3LnlvdXR1YmUuY29tJTJGd2F0Y2glM0Z2JTNELWllSndZcTRqLW8lN0NIb3clMjBCb29tJTIwU3VwZXJzb25pYyUyMGlzJTIwYnVpbGRpbmclMjBhJTIwamV0JTIwZW5naW5lJTIwZnJvbSUyMHNjcmF0Y2glMjAlNUJ2aWRlbyU1RCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODQzMjYyJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMTAlMjBEZWMlMjAyMDI2JTIwMTklM0E0NiUzQTAxJTIwJTJCMDAwMA",
+      "title": "How Boom Supersonic is building a jet engine from scratch [video]",
+      "pubDate": "Thu, 10 Dec 2026 19:46:01 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-10-0.json"
+    },
+    {
+      "itemId": "aHR0cCUzQSUyRiUyRmJsb2cucm9uZ2FycmV0LmluZm8lMkYyMDI2JTJGMTIlMkZ3b3JzdC1jYXItcmVudGFsLWV2ZXIuaHRtbCU3Q2h0dHAlM0ElMkYlMkZibG9nLnJvbmdhcnJldC5pbmZvJTJGMjAyNiUyRjEyJTJGd29yc3QtY2FyLXJlbnRhbC1ldmVyLmh0bWwlN0NXb3JzdCUyMENhciUyMFJlbnRhbCUyMEV2ZXIlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDg0MzI0MiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDEwJTIwRGVjJTIwMjAyNiUyMDE5JTNBNDQlM0EzNiUyMCUyQjAwMDA",
+      "title": "Worst Car Rental Ever",
+      "pubDate": "Thu, 10 Dec 2026 19:44:36 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-10-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0b3VycmVpbGxlcy5jb20lMkZlbiUyRm5vdGVib29rJTJGcG91cnF1b2ktdW4tc2l0ZS13ZWItZC1hcnRpc3RlJTJGJTdDaHR0cHMlM0ElMkYlMkZ0b3VycmVpbGxlcy5jb20lMkZlbiUyRm5vdGVib29rJTJGcG91cnF1b2ktdW4tc2l0ZS13ZWItZC1hcnRpc3RlJTJGJTdDQXJ0JTIwaXMlMjBiZXN0JTIwc2VlbiUyMGluJTIwcGVyc29uJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4NDMxNjklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAxMCUyMERlYyUyMDIwMjYlMjAxOSUzQTQwJTNBMDklMjAlMkIwMDAw",
+      "title": "Art is best seen in person",
+      "pubDate": "Thu, 10 Dec 2026 19:40:09 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-10-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuenlwaHJhLmNvbSUyRm91ci13b3JrJTJGemF5YTEuNS04Yi1kaWZmdXNpb24lN0NodHRwcyUzQSUyRiUyRnd3dy56eXBocmEuY29tJTJGb3VyLXdvcmslMkZ6YXlhMS41LThiLWRpZmZ1c2lvbiU3Q1pBWUExLjUtOEItRGlmZnVzaW9uJTNBJTIwNjEuMSUyNSUyMG9uJTIwU1dFLWJlbmNoJTIwVmVyaWZpZWQlMkMlMjAyLjF4JTIwZmFzdGVyJTIwZGVjb2RpbmclN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDg0MzE1OSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDEwJTIwRGVjJTIwMjAyNiUyMDE5JTNBMzklM0EzMCUyMCUyQjAwMDA",
+      "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+      "pubDate": "Thu, 10 Dec 2026 19:39:30 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-10-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZncmFmYW5hLmNvbSUyRnByZXNzJTJGMjAyNiUyRjEyJTJGMTAlMkZncmFmYW5hLWxhYnMtaW50cm9kdWNlcy1zcGVjaWFsaXplZC1vcGVuLXdlaWdodC1hbmQtZGVjaXNpb24tbW9kZWxzJTJGJTdDaHR0cHMlM0ElMkYlMkZncmFmYW5hLmNvbSUyRnByZXNzJTJGMjAyNiUyRjEyJTJGMTAlMkZncmFmYW5hLWxhYnMtaW50cm9kdWNlcy1zcGVjaWFsaXplZC1vcGVuLXdlaWdodC1hbmQtZGVjaXNpb24tbW9kZWxzJTJGJTdDR3JhZmFuYSUyMGludHJvZHVjZXMlMjBvcGVuLXdlaWdodCUyMG1vZGVscyUyMGZvciUyME9ic2VydmFiaWxpdHklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDg0MzEyMCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDEwJTIwRGVjJTIwMjAyNiUyMDE5JTNBMzclM0EzNyUyMCUyQjAwMDA",
+      "title": "Grafana introduces open-weight models for Observability",
+      "pubDate": "Thu, 10 Dec 2026 19:37:37 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-10-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzcGFmLmNlcmlhcy5wdXJkdWUuZWR1JTJGcGVycyUyRlNwYWZmb3JkLURvbnRCbGFtZVRoZUF1ZGl0b3ItcHJlcHJpbnQucGRmJTdDaHR0cHMlM0ElMkYlMkZzcGFmLmNlcmlhcy5wdXJkdWUuZWR1JTJGcGVycyUyRlNwYWZmb3JkLURvbnRCbGFtZVRoZUF1ZGl0b3ItcHJlcHJpbnQucGRmJTdDVGhlJTIwdnVsbmVyYWJpbGl0eSUyMGZsb29kJTIwaXMlMjA0MCUyMHllYXJzJTIwb2YlMjB0ZWNobmljYWwlMjBkZWJ0JTIwJTVCcGRmJTVEJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4NDI4MDElMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAxMCUyMERlYyUyMDIwMjYlMjAxOSUzQTE3JTNBMDclMjAlMkIwMDAw",
+      "title": "The vulnerability flood is 40 years of technical debt [pdf]",
+      "pubDate": "Thu, 10 Dec 2026 19:17:07 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-10-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuZmYuYmlvJTJGdWklMkZldmFuZ2VsaW9uJTdDaHR0cHMlM0ElMkYlMkZ3d3cuZmYuYmlvJTJGdWklMkZldmFuZ2VsaW9uJTdDRXZhbmdlbGlvbiUyMFVJJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4NDIwODElMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAxMCUyMERlYyUyMDIwMjYlMjAxOCUzQTI4JTNBNTMlMjAlMkIwMDAw",
+      "title": "Evangelion UI",
+      "pubDate": "Thu, 10 Dec 2026 18:28:53 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-10-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYmVya2VsZXlzaWRlLm9yZyUyRjIwMjYlMkYxMiUyRjA3JTJGcHJpdmF0ZS1lcXVpdHktdmV0ZXJpbmFyaWFuLXBldC1jYXJlJTdDaHR0cHMlM0ElMkYlMkZ3d3cuYmVya2VsZXlzaWRlLm9yZyUyRjIwMjYlMkYxMiUyRjA3JTJGcHJpdmF0ZS1lcXVpdHktdmV0ZXJpbmFyaWFuLXBldC1jYXJlJTdDUHJpdmF0ZSUyMGVxdWl0eSUyMGlzJTIwbWFraW5nJTIwcGV0JTIwY2FyZSUyMHdvcnNlJTJDJTIwdmV0cyUyMGFuZCUyMG93bmVycyUyMHNheSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODQyMDIyJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMTAlMjBEZWMlMjAyMDI2JTIwMTglM0EyNSUzQTI1JTIwJTJCMDAwMA",
+      "title": "Private equity is making pet care worse, vets and owners say",
+      "pubDate": "Thu, 10 Dec 2026 18:25:25 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-10-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmdvb2dsZSUyRmlubm92YXRpb24tYW5kLWFpJTJGbW9kZWxzLWFuZC1yZXNlYXJjaCUyRmdlbWluaS1tb2RlbHMlMkZnZW1pbmktdHJhbnNjcmliZS0xJTJGJTdDaHR0cHMlM0ElMkYlMkZibG9nLmdvb2dsZSUyRmlubm92YXRpb24tYW5kLWFpJTJGbW9kZWxzLWFuZC1yZXNlYXJjaCUyRmdlbWluaS1tb2RlbHMlMkZnZW1pbmktdHJhbnNjcmliZS0xJTJGJTdDR2VtaW5pJTIwVHJhbnNjcmliZSUyMDElN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDg0MTAyNiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDEwJTIwRGVjJTIwMjAyNiUyMDE3JTNBMTclM0EzNCUyMCUyQjAwMDA",
+      "title": "Gemini Transcribe 1",
+      "pubDate": "Thu, 10 Dec 2026 17:17:34 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-10-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODQwNjI4JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODQwNjI4JTdDU2hvdyUyMEhOJTNBJTIwQ2VrdXJhJTIwJUUyJTgwJTkzJTIwQmVuY2htYXJraW5nJTIwZW1vdGlvbmFsJTIwaW50ZWxsaWdlbmNlJTIwaW4lMjB2b2ljZSUyMEFJJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4NDA2MjglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAxMCUyMERlYyUyMDIwMjYlMjAxNiUzQTQ3JTNBNTYlMjAlMkIwMDAw",
+      "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+      "pubDate": "Thu, 10 Dec 2026 16:47:56 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-10-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkZWVwbWluZC5nb29nbGUlMkZibG9nJTJGYWxwaGFmb2xkLWtpbm9tZS1tYXBwaW5nLXRoZS1pbnRlcm5hbC13aXJpbmctb2YtdGhlLWNlbGwlMkYlN0NodHRwcyUzQSUyRiUyRmRlZXBtaW5kLmdvb2dsZSUyRmJsb2clMkZhbHBoYWZvbGQta2lub21lLW1hcHBpbmctdGhlLWludGVybmFsLXdpcmluZy1vZi10aGUtY2VsbCUyRiU3Q0FscGhhRm9sZCUyMEtpbm9tZSUzQSUyME1hcHBpbmclMjB0aGUlMjBpbnRlcm5hbCUyMHdpcmluZyUyMG9mJTIwdGhlJTIwY2VsbCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODM4MzYxJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMTAlMjBEZWMlMjAyMDI2JTIwMTQlM0EwNCUzQTE2JTIwJTJCMDAwMA",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "pubDate": "Thu, 10 Dec 2026 14:04:16 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-10-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGUXdlbkxNJTJGUXdlbi1TVkclN0NodHRwcyUzQSUyRiUyRmdpdGh1Yi5jb20lMkZRd2VuTE0lMkZRd2VuLVNWRyU3Q1F3ZW4tU1ZHJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4Mzc1MTYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAxMCUyMERlYyUyMDIwMjYlMjAxMiUzQTUwJTNBMjElMjAlMkIwMDAw",
+      "title": "Qwen-SVG",
+      "pubDate": "Thu, 10 Dec 2026 12:50:21 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-10-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZoeXBlcmtub3QuY29tJTJGYmxvZyUyRmdpdGh1Yi1zcG9uc29ycy1mZWUtYnVnJTJGJTdDaHR0cHMlM0ElMkYlMkZoeXBlcmtub3QuY29tJTJGYmxvZyUyRmdpdGh1Yi1zcG9uc29ycy1mZWUtYnVnJTJGJTdDR2l0SHViJTIwU3BvbnNvcnMlMjB0b29rJTIwYSUyMCUyNDFrJTIwZmVlJTIwb24lMjBhJTIwJTI0MWslMjBkb25hdGlvbiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODM3MTE4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMTAlMjBEZWMlMjAyMDI2JTIwMTIlM0ExMSUzQTM1JTIwJTJCMDAwMA",
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "pubDate": "Thu, 10 Dec 2026 12:11:35 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-10-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmNsb3VkZmxhcmUuY29tJTJGMTExMS13aXRoZHJhd2FsLWZyb20tYmVsZ2l1bSUyRiU3Q2h0dHBzJTNBJTJGJTJGYmxvZy5jbG91ZGZsYXJlLmNvbSUyRjExMTEtd2l0aGRyYXdhbC1mcm9tLWJlbGdpdW0lMkYlN0NDbG91ZGZsYXJlJ3MlMjBmb3JjZWQlMjB3aXRoZHJhd2FsJTIwb2YlMjAxLjEuMS4xJTIwZnJvbSUyMEJlbGdpdW0lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDgzNjAyMSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDEwJTIwRGVjJTIwMjAyNiUyMDEwJTNBMTAlM0EzMyUyMCUyQjAwMDA",
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "pubDate": "Thu, 10 Dec 2026 10:10:33 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-10-0.json"
     }
   ]

@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-09",
     "newestItemDate": "2026-12-09",
-    "itemCount": 24,
-    "generatedAt": "2026-12-10T06:18:43.537Z"
+    "itemCount": 27,
+    "generatedAt": "2026-12-11T01:39:37.022Z"
   },
   "items": [
     {
@@ -150,6 +150,24 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODIwODY4JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODIwODY4JTdDQXNrJTIwSE4lM0ElMjBXaGF0JTIwYXJlJTIwdGhlJTIwYmVzdCUyMHJlc291cmNlcyUyRmV4YW1wbGVzJTIwZm9yJTIwd3JpdGluZyUyMHdlbGwlM0YlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDgyMDg2OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDA5JTIwRGVjJTIwMjAyNiUyMDEwJTNBMjklM0E1OCUyMCUyQjAwMDA",
       "title": "Ask HN: What are the best resources/examples for writing well?",
       "pubDate": "Wed, 09 Dec 2026 10:29:58 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-09-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0aGFub3NhcG9sbG8ub3JnJTJGcG9zdHMlMkZyb21hY3MtaW50cm8lMkYlN0NodHRwcyUzQSUyRiUyRnRoYW5vc2Fwb2xsby5vcmclMkZwb3N0cyUyRnJvbWFjcy1pbnRybyUyRiU3Q1JvbWFjcyUzQSUyMEVtYWNzJTIwaW4lMjBSdXN0JTJDJTIwMTgweCUyMEZhc3RlciUyMGFuZCUyMEZpbmFsbHklMjBNdWx0aS10aHJlYWRlZCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODIzMjM0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMDklMjBEZWMlMjAyMDI2JTIwMTQlM0E0OCUzQTU0JTIwJTJCMDAwMA",
+      "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
+      "pubDate": "Wed, 09 Dec 2026 14:48:54 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-09-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuZ3Jvd21lc2guaW8lMkZwb3N0cyUyRmJhbGxvb24tY2FtZXJhLWZvY3VzJTdDaHR0cHMlM0ElMkYlMkZ3d3cuZ3Jvd21lc2guaW8lMkZwb3N0cyUyRmJhbGxvb24tY2FtZXJhLWZvY3VzJTdDQnVpbGRpbmclMjBhbiUyMG9wdGljYWwlMjBkZXZpY2UlMjB0byUyMHNldCUyMGhpZ2glMjBhbHRpdHVkZSUyMGJhbGxvb24ncyUyMGNhbWVyYSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODIyMTUwJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMDklMjBEZWMlMjAyMDI2JTIwMTMlM0ExMCUzQTAwJTIwJTJCMDAwMA",
+      "title": "Building an optical device to set high altitude balloon's camera",
+      "pubDate": "Wed, 09 Dec 2026 13:10:00 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-09-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubGF0aW1lcy5jb20lMkZidXNpbmVzcyUyRmxhemFydXMlMkZsYS1maS1sYXphcnVzLWRydWctbmFtZXMtMjAxOTA3MTktc3RvcnkuaHRtbCU3Q2h0dHBzJTNBJTJGJTJGd3d3LmxhdGltZXMuY29tJTJGYnVzaW5lc3MlMkZsYXphcnVzJTJGbGEtZmktbGF6YXJ1cy1kcnVnLW5hbWVzLTIwMTkwNzE5LXN0b3J5Lmh0bWwlN0NXb25kZXIlMjB3aGVyZSUyMGdlbmVyaWMlMjBkcnVnJTIwbmFtZXMlMjBjb21lJTIwZnJvbSUzRiUyMFR3byUyMHdvbWVuJTIwaW4lMjBDaGljYWdvJTJDJTIwdGhhdCdzJTIwd2hlcmUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDgyMTYxOSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDA5JTIwRGVjJTIwMjAyNiUyMDEyJTNBMDklM0EwNCUyMCUyQjAwMDA",
+      "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
+      "pubDate": "Wed, 09 Dec 2026 12:09:04 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-09-0.json"
     }
   ]
