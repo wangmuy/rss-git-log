@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-10",
     "newestItemDate": "2026-12-10",
-    "itemCount": 31,
-    "generatedAt": "2026-12-11T01:39:37.022Z"
+    "itemCount": 33,
+    "generatedAt": "2026-12-12T01:37:56.806Z"
   },
   "items": [
     {
@@ -192,6 +192,18 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmNsb3VkZmxhcmUuY29tJTJGMTExMS13aXRoZHJhd2FsLWZyb20tYmVsZ2l1bSUyRiU3Q2h0dHBzJTNBJTJGJTJGYmxvZy5jbG91ZGZsYXJlLmNvbSUyRjExMTEtd2l0aGRyYXdhbC1mcm9tLWJlbGdpdW0lMkYlN0NDbG91ZGZsYXJlJ3MlMjBmb3JjZWQlMjB3aXRoZHJhd2FsJTIwb2YlMjAxLjEuMS4xJTIwZnJvbSUyMEJlbGdpdW0lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDgzNjAyMSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDEwJTIwRGVjJTIwMjAyNiUyMDEwJTNBMTAlM0EzMyUyMCUyQjAwMDA",
       "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
       "pubDate": "Thu, 10 Dec 2026 10:10:33 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-10-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuaXNvY2hyb25lLmRrJTJGJTdDaHR0cHMlM0ElMkYlMkZ3d3cuaXNvY2hyb25lLmRrJTJGJTdDU2hvdyUyMEhOJTNBJTIwRGFuaXNoJTIwcHVibGljJTIwdHJhbnNwb3J0JTIwaXNvY2hyb25lcyUyMGNvbXB1dGVkJTIwaW4lMjB0aGUlMjBicm93c2VyJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4MzkyMzUlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAxMCUyMERlYyUyMDIwMjYlMjAxNSUzQTEwJTNBMjklMjAlMkIwMDAw",
+      "title": "Show HN: Danish public transport isochrones computed in the browser",
+      "pubDate": "Thu, 10 Dec 2026 15:10:29 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-10-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzaW1lZHcuY29tJTJGMjAyNiUyRjEyJTJGMTAlMkZza2l2YS1yZXRyby1jb25zb2xlJTJGJTdDaHR0cHMlM0ElMkYlMkZzaW1lZHcuY29tJTJGMjAyNiUyRjEyJTJGMTAlMkZza2l2YS1yZXRyby1jb25zb2xlJTJGJTdDU2hvdyUyMEhOJTNBJTIwSSUyMGJ1aWx0JTIwYSUyMHJldHJvJTIwZ2FtZSUyMGNvbnNvbGUlMjBmb3IlMjBteSUyMGtpZHMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDgzODM2MyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDEwJTIwRGVjJTIwMjAyNiUyMDE0JTNBMDQlM0EzMyUyMCUyQjAwMDA",
+      "title": "Show HN: I built a retro game console for my kids",
+      "pubDate": "Thu, 10 Dec 2026 14:04:33 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-10-0.json"
     }
   ]
