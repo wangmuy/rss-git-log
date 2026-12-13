@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-09",
     "newestItemDate": "2026-12-09",
-    "itemCount": 27,
-    "generatedAt": "2026-12-11T01:39:37.022Z"
+    "itemCount": 28,
+    "generatedAt": "2026-12-13T13:35:50.264Z"
   },
   "items": [
     {
@@ -168,6 +168,12 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubGF0aW1lcy5jb20lMkZidXNpbmVzcyUyRmxhemFydXMlMkZsYS1maS1sYXphcnVzLWRydWctbmFtZXMtMjAxOTA3MTktc3RvcnkuaHRtbCU3Q2h0dHBzJTNBJTJGJTJGd3d3LmxhdGltZXMuY29tJTJGYnVzaW5lc3MlMkZsYXphcnVzJTJGbGEtZmktbGF6YXJ1cy1kcnVnLW5hbWVzLTIwMTkwNzE5LXN0b3J5Lmh0bWwlN0NXb25kZXIlMjB3aGVyZSUyMGdlbmVyaWMlMjBkcnVnJTIwbmFtZXMlMjBjb21lJTIwZnJvbSUzRiUyMFR3byUyMHdvbWVuJTIwaW4lMjBDaGljYWdvJTJDJTIwdGhhdCdzJTIwd2hlcmUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDgyMTYxOSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDA5JTIwRGVjJTIwMjAyNiUyMDEyJTNBMDklM0EwNCUyMCUyQjAwMDA",
       "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
       "pubDate": "Wed, 09 Dec 2026 12:09:04 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-09-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZwaGlsaXBvdG9vbGUuY29tJTJGdGVhY2hpbmctZGlzdHJpYnV0ZWQtc3FsaXRlLXRvLWFncmVlLW9uLXdoYXQtdGltZS1pdC1pcyUyRiU3Q2h0dHBzJTNBJTJGJTJGcGhpbGlwb3Rvb2xlLmNvbSUyRnRlYWNoaW5nLWRpc3RyaWJ1dGVkLXNxbGl0ZS10by1hZ3JlZS1vbi13aGF0LXRpbWUtaXQtaXMlMkYlN0NUZWFjaGluZyUyMGRpc3RyaWJ1dGVkJTIwU1FMaXRlJTIwdG8lMjBhZ3JlZSUyMG9uJTIwd2hhdCUyMHRpbWUlMjBpdCUyMGlzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4MjU2NjIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAwOSUyMERlYyUyMDIwMjYlMjAxNyUzQTMyJTNBNDYlMjAlMkIwMDAw",
+      "title": "Teaching distributed SQLite to agree on what time it is",
+      "pubDate": "Wed, 09 Dec 2026 17:32:46 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-09-0.json"
     }
   ]
