@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-13",
     "newestItemDate": "2026-12-13",
-    "itemCount": 13,
-    "generatedAt": "2026-12-13T13:35:50.264Z"
+    "itemCount": 27,
+    "generatedAt": "2026-12-14T06:31:24.651Z"
   },
   "items": [
     {
@@ -84,6 +84,90 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZibG9ncy53aW5kb3dzLmNvbSUyRm1zZWRnZWRldiUyRjIwMjYlMkYxMiUyRjEwJTJGbWFraW5nLXRoZS13ZWItYS1iZXR0ZXItcGxhY2UtdG8tZGlzY292ZXItYW5kLWluc3RhbGwtYXBwcyUyRiU3Q2h0dHBzJTNBJTJGJTJGYmxvZ3Mud2luZG93cy5jb20lMkZtc2VkZ2VkZXYlMkYyMDI2JTJGMTIlMkYxMCUyRm1ha2luZy10aGUtd2ViLWEtYmV0dGVyLXBsYWNlLXRvLWRpc2NvdmVyLWFuZC1pbnN0YWxsLWFwcHMlMkYlN0NJbnN0YWxsaW5nJTIwUFdBJTIwanVzdCUyMGJlY2FtZSUyMHdheSUyMGVhc2llciU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODcxNDA3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMTMlMjBEZWMlMjAyMDI2JTIwMDAlM0EyMSUzQTQwJTIwJTJCMDAwMA",
       "title": "Installing PWA just became way easier",
       "pubDate": "Sun, 13 Dec 2026 00:21:40 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-13-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ2dXJ0Lm9yZyUyRmFydGljbGVzJTJGbGVhdmluZy1jYW5vbmljYWwlMkYlN0NodHRwcyUzQSUyRiUyRnZ1cnQub3JnJTJGYXJ0aWNsZXMlMkZsZWF2aW5nLWNhbm9uaWNhbCUyRiU3Q0klRTIlODAlOTltJTIwbGVhdmluZyUyMENhbm9uaWNhbCUyMGFuZCUyMHBsYW5uaW5nJTIwdG8lMjBzdXBwb3J0JTIwb3BlbiUyMHNvdXJjZSUyMHNvZnR3YXJlJTIwaW4lMjBOYW1pYmlhJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4ODI4NzYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAxMyUyMERlYyUyMDIwMjYlMjAyMyUzQTMxJTNBMTklMjAlMkIwMDAw",
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "pubDate": "Sun, 13 Dec 2026 23:31:19 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-13-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGeXpkZG1yNiUyRm9uZXBsdXNwYWQtMnByby1tYWNvcyUyRmJsb2IlMkZtYWluJTJGUkVBRE1FLmVuLm1kJTdDaHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGeXpkZG1yNiUyRm9uZXBsdXNwYWQtMnByby1tYWNvcyUyRmJsb2IlMkZtYWluJTJGUkVBRE1FLmVuLm1kJTdDTmF0aXZlJTIwbWFjT1MlMjBvbiUyME9uZVBsdXMlMjBQYWQlMjAyJTIwUHJvJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4ODExODAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAxMyUyMERlYyUyMDIwMjYlMjAyMSUzQTAwJTNBNDElMjAlMkIwMDAw",
+      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "pubDate": "Sun, 13 Dec 2026 21:00:41 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-13-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZqb2JzLmFzaGJ5aHEuY29tJTJGYmlsZC1haSUyRmYxNDdhYmY4LTc1NDgtNDZlNC1iZjBmLTU4NzNmZGYxNjAzNiU3Q2h0dHBzJTNBJTJGJTJGam9icy5hc2hieWhxLmNvbSUyRmJpbGQtYWklMkZmMTQ3YWJmOC03NTQ4LTQ2ZTQtYmYwZi01ODczZmRmMTYwMzYlN0NCaWxkJTIwQUklMjAoWUMlMjBXMjUpJTIwSXMlMjBhJTIwRm91bmRpbmclMjBQcm9kdWN0JTIwRW5naW5lZXIlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDg4MTE3OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDEzJTIwRGVjJTIwMjAyNiUyMDIxJTNBMDAlM0EzMSUyMCUyQjAwMDA",
+      "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+      "pubDate": "Sun, 13 Dec 2026 21:00:31 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-13-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODgwNDI2JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODgwNDI2JTdDQXNrJTIwSE4lM0ElMjBXaGF0JTIwYXJlJTIweW91JTIwd29ya2luZyUyMG9uJTNGJTIwKERlY2VtYmVyJTIwMjAyNiklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDg4MDQyNiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDEzJTIwRGVjJTIwMjAyNiUyMDE5JTNBNTglM0EzNyUyMCUyQjAwMDA",
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "pubDate": "Sun, 13 Dec 2026 19:58:37 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-13-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZncmF2aXR5bGludXgub3JnJTJGYmxvZyUyRm00LXJlbGVhc2UlMkYlN0NodHRwcyUzQSUyRiUyRmdyYXZpdHlsaW51eC5vcmclMkZibG9nJTJGbTQtcmVsZWFzZSUyRiU3Q0xpbnV4JTIwZm9yJTIwTTQlMjBNYWNzJTIwd2l0aCUyMFZ1bGthbiUyMDEuNCUzQiUyME01JTIwTGF1bmNoJTIwSW1taW5lbnQlM0IlMjBHcmF2aXR5JTIwTGludXglMjBSZWxlYXNlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4ODAyMjklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAxMyUyMERlYyUyMDIwMjYlMjAxOSUzQTM5JTNBNTglMjAlMkIwMDAw",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "pubDate": "Sun, 13 Dec 2026 19:39:58 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-13-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmdvb2dsZSUyRnByb2R1Y3RzLWFuZC1wbGF0Zm9ybXMlMkZwcm9kdWN0cyUyRmdvb2dsZS1maS13aXJlbGVzcyUyRnN1cGVyLW5ldHdvcmslMkYlN0NodHRwcyUzQSUyRiUyRmJsb2cuZ29vZ2xlJTJGcHJvZHVjdHMtYW5kLXBsYXRmb3JtcyUyRnByb2R1Y3RzJTJGZ29vZ2xlLWZpLXdpcmVsZXNzJTJGc3VwZXItbmV0d29yayUyRiU3Q0dvb2dsZSUyMEZpJTIwYWRkcyUyMFZlcml6b24lMjBhcyUyMGElMjBzZWNvbmQlMjA1RyUyMG5ldHdvcmslN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDg3OTc2MiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDEzJTIwRGVjJTIwMjAyNiUyMDE4JTNBNTYlM0EyMyUyMCUyQjAwMDA",
+      "title": "Google Fi adds Verizon as a second 5G network",
+      "pubDate": "Sun, 13 Dec 2026 18:56:23 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-13-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuY29sdW1iaWEuZWR1JTJGfmNvbDglMkZsb2JzdGVyYXJ0aWNsZS5wZGYlN0NodHRwcyUzQSUyRiUyRnd3dy5jb2x1bWJpYS5lZHUlMkZ+Y29sOCUyRmxvYnN0ZXJhcnRpY2xlLnBkZiU3Q0NvbnNpZGVyJTIwdGhlJTIwTG9ic3RlciUyMCgyMDA0KSUyMCU1QnBkZiU1RCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODc5Njk5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMTMlMjBEZWMlMjAyMDI2JTIwMTglM0E1MCUzQTE0JTIwJTJCMDAwMA",
+      "title": "Consider the Lobster (2004) [pdf]",
+      "pubDate": "Sun, 13 Dec 2026 18:50:14 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-13-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZqeW4uZGV2JTJGcnVzdC1uZWVkcy10by1kZWNlbnRyYWxpemUlMkYlN0NodHRwcyUzQSUyRiUyRmp5bi5kZXYlMkZydXN0LW5lZWRzLXRvLWRlY2VudHJhbGl6ZSUyRiU3Q1J1c3QlMjBOZWVkcyUyMHRvJTIwRGVjZW50cmFsaXplJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4Nzc3NDglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAxMyUyMERlYyUyMDIwMjYlMjAxNSUzQTQ2JTNBMzUlMjAlMkIwMDAw",
+      "title": "Rust Needs to Decentralize",
+      "pubDate": "Sun, 13 Dec 2026 15:46:35 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-13-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkYXZpZC5hbHZhcmV6cm9zYS5jb20lMkZwb3N0cyUyRmZpcnN0LXN0ZXBzLW9uLWEtbmV3LXNlcnZlciUyRiU3Q2h0dHBzJTNBJTJGJTJGZGF2aWQuYWx2YXJlenJvc2EuY29tJTJGcG9zdHMlMkZmaXJzdC1zdGVwcy1vbi1hLW5ldy1zZXJ2ZXIlMkYlN0NGaXJzdCUyMHN0ZXBzJTIwb24lMjBhJTIwbmV3JTIwc2VydmVyJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4NzY4MDIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAxMyUyMERlYyUyMDIwMjYlMjAxNCUzQTI4JTNBMTQlMjAlMkIwMDAw",
+      "title": "First steps on a new server",
+      "pubDate": "Sun, 13 Dec 2026 14:28:14 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-13-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGcGlyYXRlZmFjZSUyRnBpcmF0ZWZhY2VfY2xpJTJGYmxvYiUyRm1haW4lMkZkb2NzJTJGUEFDS0lOR19TUEVDLm1kJTdDaHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGcGlyYXRlZmFjZSUyRnBpcmF0ZWZhY2VfY2xpJTJGYmxvYiUyRm1haW4lMkZkb2NzJTJGUEFDS0lOR19TUEVDLm1kJTdDRGV0ZXJtaW5pc3RpYyUyMEJpdFRvcnJlbnQlMjBJbmZvaGFzaGVzJTIwZm9yJTIwT3Blbi1XZWlnaHQlMjBNb2RlbHMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDg3Njc4MiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDEzJTIwRGVjJTIwMjAyNiUyMDE0JTNBMjYlM0EyMCUyMCUyQjAwMDA",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "pubDate": "Sun, 13 Dec 2026 14:26:20 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-13-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZxdWVzbWEuY29tJTJGYmxvZyUyRmktdGFsa2VkLW15LWhvbWV0b3duLWludG8tYS0zZC1nYW1lLXdpdGgtYW4tb2xkLWVjaG8tZG90JTJGJTdDaHR0cHMlM0ElMkYlMkZxdWVzbWEuY29tJTJGYmxvZyUyRmktdGFsa2VkLW15LWhvbWV0b3duLWludG8tYS0zZC1nYW1lLXdpdGgtYW4tb2xkLWVjaG8tZG90JTJGJTdDSSUyMHR1cm5lZCUyMG15JTIwaG9tZXRvd24lMjBpbnRvJTIwYSUyMDE0NCUyMGttJUMyJUIyJTIwb3BlbiUyMHdvcmxkJTIwYnklMjB0YWxraW5nJTIwdG8lMjBhbiUyMG9sZCUyMEVjaG8lMjBEb3QlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDg3NjY0NCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDEzJTIwRGVjJTIwMjAyNiUyMDE0JTNBMTQlM0EzOCUyMCUyQjAwMDA",
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "pubDate": "Sun, 13 Dec 2026 14:14:38 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-13-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODc2MTI0JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODc2MTI0JTdDQXNrJTIwSE4lM0ElMjBCZXN0JTIwcG9kY2FzdHMlMjBvZiUyMDIwMjYlM0YlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDg3NjEyNCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDEzJTIwRGVjJTIwMjAyNiUyMDEzJTNBMjIlM0EyMiUyMCUyQjAwMDA",
+      "title": "Ask HN: Best podcasts of 2026?",
+      "pubDate": "Sun, 13 Dec 2026 13:22:22 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-13-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZmcmVlLmxhdyUyRmp1c3RpY2UtaW5pdGlhdGl2ZXMlMkZsaXRpZ2FudC1wb3J0YWwlMkYlN0NodHRwcyUzQSUyRiUyRmZyZWUubGF3JTJGanVzdGljZS1pbml0aWF0aXZlcyUyRmxpdGlnYW50LXBvcnRhbCUyRiU3Q0ElMjBndWlkZSUyMHRocm91Z2glMjBjaXZpbCUyMGNvdXJ0JTIwZm9yJTIwcGVvcGxlJTIwd2hvJTIwc2hvdyUyMHVwJTIwYWxvbmUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDg3Mjc0OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDEzJTIwRGVjJTIwMjAyNiUyMDA0JTNBMDglM0EzNSUyMCUyQjAwMDA",
+      "title": "A guide through civil court for people who show up alone",
+      "pubDate": "Sun, 13 Dec 2026 04:08:35 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-13-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhamF5Y2hhdmRhLmNvbSUyRmJsb2clMkZ0dXJuLW9mZi1zdXBlcnBvd2Vycy1mcm9udGllci1tb2RlbHMlN0NodHRwcyUzQSUyRiUyRmFqYXljaGF2ZGEuY29tJTJGYmxvZyUyRnR1cm4tb2ZmLXN1cGVycG93ZXJzLWZyb250aWVyLW1vZGVscyU3Q09wdXMlMjBhbmQlMjBTb25uZXQlMjBrZWVwJTIwYnJlYWtpbmclMjB3cml0dGVuJTIwcnVsZXMlMjBpbiUyMHNraWxscyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODcyNjc3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMTMlMjBEZWMlMjAyMDI2JTIwMDMlM0E1MyUzQTI2JTIwJTJCMDAwMA",
+      "title": "Opus and Sonnet keep breaking written rules in skills",
+      "pubDate": "Sun, 13 Dec 2026 03:53:26 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-13-0.json"
     }
   ]

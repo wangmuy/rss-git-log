@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-06",
     "newestItemDate": "2026-12-06",
-    "itemCount": 48,
-    "generatedAt": "2026-12-12T01:37:56.806Z"
+    "itemCount": 49,
+    "generatedAt": "2026-12-14T06:31:24.651Z"
   },
   "items": [
     {
@@ -294,6 +294,12 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZkdWdnYW4uaWUlMkZwb3N0cyUyRm15LWJpa2Utd2FzLXN0b2xlbi1pLXRyYWNrZWQtaXQtZG93bi1hbmQtZ290LWl0LWJhY2slN0NodHRwcyUzQSUyRiUyRmR1Z2dhbi5pZSUyRnBvc3RzJTJGbXktYmlrZS13YXMtc3RvbGVuLWktdHJhY2tlZC1pdC1kb3duLWFuZC1nb3QtaXQtYmFjayU3Q015JTIwYmlrZSUyMHdhcyUyMHN0b2xlbi4lMjBJJTIwdHJhY2tlZCUyMGl0JTIwZG93biUyMGFuZCUyMGdvdCUyMGl0JTIwYmFjayU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwNzg4ODAxJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMDYlMjBEZWMlMjAyMDI2JTIwMjIlM0E1NiUzQTM4JTIwJTJCMDAwMA",
       "title": "My bike was stolen. I tracked it down and got it back",
       "pubDate": "Sun, 06 Dec 2026 22:56:38 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-06-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGc2xhdGVkYiUyRnNsYXRlZGIlN0NodHRwcyUzQSUyRiUyRmdpdGh1Yi5jb20lMkZzbGF0ZWRiJTJGc2xhdGVkYiU3Q1NsYXRlZGIlMkMlMjBFdGNkJTIwaW4lMjBSdXN0JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA3ODgxNTYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAwNiUyMERlYyUyMDIwMjYlMjAyMSUzQTQ3JTNBMTUlMjAlMkIwMDAw",
+      "title": "Slatedb, Etcd in Rust",
+      "pubDate": "Sun, 06 Dec 2026 21:47:15 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-06-0.json"
     }
   ]
