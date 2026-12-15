@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-13",
     "newestItemDate": "2026-12-13",
-    "itemCount": 27,
-    "generatedAt": "2026-12-14T06:31:24.651Z"
+    "itemCount": 28,
+    "generatedAt": "2026-12-15T05:20:16.545Z"
   },
   "items": [
     {
@@ -168,6 +168,12 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZhamF5Y2hhdmRhLmNvbSUyRmJsb2clMkZ0dXJuLW9mZi1zdXBlcnBvd2Vycy1mcm9udGllci1tb2RlbHMlN0NodHRwcyUzQSUyRiUyRmFqYXljaGF2ZGEuY29tJTJGYmxvZyUyRnR1cm4tb2ZmLXN1cGVycG93ZXJzLWZyb250aWVyLW1vZGVscyU3Q09wdXMlMjBhbmQlMjBTb25uZXQlMjBrZWVwJTIwYnJlYWtpbmclMjB3cml0dGVuJTIwcnVsZXMlMjBpbiUyMHNraWxscyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODcyNjc3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMTMlMjBEZWMlMjAyMDI2JTIwMDMlM0E1MyUzQTI2JTIwJTJCMDAwMA",
       "title": "Opus and Sonnet keep breaking written rules in skills",
       "pubDate": "Sun, 13 Dec 2026 03:53:26 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-13-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZmcHZzaW0uY29tJTJGaG93LXRvcyUyRmJldGFmbGlnaHQtaGlsJTdDaHR0cHMlM0ElMkYlMkZmcHZzaW0uY29tJTJGaG93LXRvcyUyRmJldGFmbGlnaHQtaGlsJTdDSElMJTIwdGhyb3VnaCUyMEhJRCUyMHdpdGglMjBzdWIlMjAxbXMlMjBsYXRlbmN5JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4NzMwNzMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAxMyUyMERlYyUyMDIwMjYlMjAwNSUzQTIwJTNBMjElMjAlMkIwMDAw",
+      "title": "HIL through HID with sub 1ms latency",
+      "pubDate": "Sun, 13 Dec 2026 05:20:21 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-13-0.json"
     }
   ]

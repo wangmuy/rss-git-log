@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-14",
     "newestItemDate": "2026-12-14",
-    "itemCount": 8,
-    "generatedAt": "2026-12-14T06:31:24.650Z"
+    "itemCount": 29,
+    "generatedAt": "2026-12-15T05:20:16.545Z"
   },
   "items": [
     {
@@ -54,6 +54,132 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZzdGFzcy5naXRodWIuaW8lMkZ3ZWJjYWRyJTJGJTdDaHR0cHMlM0ElMkYlMkZzdGFzcy5naXRodWIuaW8lMkZ3ZWJjYWRyJTJGJTdDTUlUJTIwQ0FEUiUyMExpc3AlMjBNYWNoaW5lJTIwRW11bGF0b3IlMjBpbiUyMHRoZSUyMEJyb3dzZXIlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDg4MzMyNSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDE0JTIwRGVjJTIwMjAyNiUyMDAwJTNBMjUlM0ExMiUyMCUyQjAwMDA",
       "title": "MIT CADR Lisp Machine Emulator in the Browser",
       "pubDate": "Mon, 14 Dec 2026 00:25:12 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkZWVwY3liby1waHlzYWkuZ2l0aHViLmlvJTJGMzYwLUpFUEElMkYlN0NodHRwcyUzQSUyRiUyRmRlZXBjeWJvLXBoeXNhaS5naXRodWIuaW8lMkYzNjAtSkVQQSUyRiU3QzM2MC1KRVBBJTNBJTIwTGF0ZW50JTIwUHJlZGljdGlvbiUyMElzJTIwQWxsJTIwWW91JTIwTmVlZCUyMCgyMDI2KSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODk3ODY4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMTQlMjBEZWMlMjAyMDI2JTIwMjIlM0EwMiUzQTQzJTIwJTJCMDAwMA",
+      "title": "360-JEPA: Latent Prediction Is All You Need (2026)",
+      "pubDate": "Mon, 14 Dec 2026 22:02:43 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZwcmVzc2UuZWNvbm9taWUuZ291di5mciUyRmFjY2VzLWlsbGVnaXRpbWUtYXUtc3lzdGVtZS1kaW5mb3JtYXRpb24tZGUtbGEtZGlyZWN0aW9uLWdlbmVyYWxlLWR1LXRyZXNvciUyRiU3Q2h0dHBzJTNBJTJGJTJGcHJlc3NlLmVjb25vbWllLmdvdXYuZnIlMkZhY2Nlcy1pbGxlZ2l0aW1lLWF1LXN5c3RlbWUtZGluZm9ybWF0aW9uLWRlLWxhLWRpcmVjdGlvbi1nZW5lcmFsZS1kdS10cmVzb3IlMkYlN0NVbmF1dGhvcml6ZWQlMjBhY2Nlc3MlMjB0byUyMHRoZSUyMGluZm9ybWF0aW9uJTIwc3lzdGVtJTIwb2YlMjBGcmFuY2UncyUyME1pbmlzdHJ5JTIwb2YlMjBGaW5hbmNlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4OTcxOTclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAxNCUyMERlYyUyMDIwMjYlMjAyMSUzQTEyJTNBMzMlMjAlMkIwMDAw",
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "pubDate": "Mon, 14 Dec 2026 21:12:33 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGZHMta2ltaSUyRmtleXRyZW1vciU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRmRzLWtpbWklMkZrZXl0cmVtb3IlN0NNYWNCb29rcyUyMGNhbiUyMGZlZWwlMjB3aGF0JTIweW91JTIwdHlwZSUzQSUyMHJlYWQlMjBrZXlzdHJva2VzJTIwZnJvbSUyMHRoZSUyMGJ1aWx0LWluJTIwbW90aW9uJTIwc2Vuc29yJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4OTY4MDQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAxNCUyMERlYyUyMDIwMjYlMjAyMCUzQTQzJTNBMjElMjAlMkIwMDAw",
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "pubDate": "Mon, 14 Dec 2026 20:43:21 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZyZmQuc2hhcmVkLm94aWRlLmNvbXB1dGVyJTJGcmZkJTJGMDgwMSU3Q2h0dHBzJTNBJTJGJTJGcmZkLnNoYXJlZC5veGlkZS5jb21wdXRlciUyRnJmZCUyRjA4MDElN0NUZWNobmljYWwlMjBSZXZpZXclMjBhdCUyME94aWRlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4OTU0MTklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAxNCUyMERlYyUyMDIwMjYlMjAxOSUzQTI1JTNBMzMlMjAlMkIwMDAw",
+      "title": "Technical Review at Oxide",
+      "pubDate": "Mon, 14 Dec 2026 19:25:33 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtcmxva2Fucy53b3JrJTJGcG9zdHMlMkZ0b3dhcmRzLWEtbW9yZS1zZWN1cmUtbG9jYWwtZW52aXJvbm1lbnQlMkYlN0NodHRwcyUzQSUyRiUyRm1ybG9rYW5zLndvcmslMkZwb3N0cyUyRnRvd2FyZHMtYS1tb3JlLXNlY3VyZS1sb2NhbC1lbnZpcm9ubWVudCUyRiU3Q0klMjBnb3QlMjBoYWNrZWQlMjBhbmQlMjBub3clMjB0cmVhdCUyMGxvY2FsJTIwc2VjdXJpdHklMjB3aXRoJTIwbW9yZSUyMGNhcmUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDg5NTIxMCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDE0JTIwRGVjJTIwMjAyNiUyMDE5JTNBMTQlM0E1MCUyMCUyQjAwMDA",
+      "title": "I got hacked and now treat local security with more care",
+      "pubDate": "Mon, 14 Dec 2026 19:14:50 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZvcGVuYWkuY29tJTJGaW5kZXglMkZtZWV0LXNreWRpdmUlMkYlN0NodHRwcyUzQSUyRiUyRm9wZW5haS5jb20lMkZpbmRleCUyRm1lZXQtc2t5ZGl2ZSUyRiU3Q1NreWRpdmUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDg5NTAxNyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDE0JTIwRGVjJTIwMjAyNiUyMDE5JTNBMDIlM0E0NCUyMCUyQjAwMDA",
+      "title": "Skydive",
+      "pubDate": "Mon, 14 Dec 2026 19:02:44 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZwZWFjaHNpbS5jb20lMkZ3aHklN0NodHRwcyUzQSUyRiUyRnBlYWNoc2ltLmNvbSUyRndoeSU3Q1NpbXVsYXRpbmclMjBpT1MlMjBhbmQlMjBBbmRyb2lkJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4OTQ3NDAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAxNCUyMERlYyUyMDIwMjYlMjAxOCUzQTQ1JTNBNTYlMjAlMkIwMDAw",
+      "title": "Simulating iOS and Android",
+      "pubDate": "Mon, 14 Dec 2026 18:45:56 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhcm0uam9ucGFsbWlzYy5jb20lMkYlM0ZkYXRlJTNEMjAyNjEyMTQlN0NodHRwcyUzQSUyRiUyRmFybS5qb25wYWxtaXNjLmNvbSUyRiUzRmRhdGUlM0QyMDI2MTIxNCU3Q1Blcm1pc3Npb24lMjByZWNlaXZlZCUyMGZyb20lMjBBcm0lMjB0byUyMGtlZXAlMjBydW5uaW5nJTIwdGhpcyUyMHNpdGUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDg5NDQ1OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDE0JTIwRGVjJTIwMjAyNiUyMDE4JTNBMjglM0E0OSUyMCUyQjAwMDA",
+      "title": "Permission received from Arm to keep running this site",
+      "pubDate": "Mon, 14 Dec 2026 18:28:49 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0d2l0dGVyLmNvbSUyRnBhdWxnJTJGc3RhdHVzJTJGMjEzMjUxNTcyMjgxNTMxNjE2MCU3Q2h0dHBzJTNBJTJGJTJGdHdpdHRlci5jb20lMkZwYXVsZyUyRnN0YXR1cyUyRjIxMzI1MTU3MjI4MTUzMTYxNjAlN0NXYWl0JTIwdGlsbCUyMEFJJTIwdHVybnMlMjBpdHMlMjBhdHRlbnRpb24lMjB0byUyMHBhcGVycyUyMGluJTIwdGhlJTIwaHVtYW5pdGllcyUyMGFuZCUyMHNvY2lhbCUyMHNjaWVuY2VzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4OTQ0MjAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAxNCUyMERlYyUyMDIwMjYlMjAxOCUzQTI1JTNBMzMlMjAlMkIwMDAw",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "pubDate": "Mon, 14 Dec 2026 18:25:33 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZldGhhbm1hcmNvdHRlLmNvbSUyRndyb3RlJTJGbm8taG9tZSUyRiU3Q2h0dHBzJTNBJTJGJTJGZXRoYW5tYXJjb3R0ZS5jb20lMkZ3cm90ZSUyRm5vLWhvbWUlMkYlN0NObyUyMGhvbWUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDg5NDI0OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDE0JTIwRGVjJTIwMjAyNiUyMDE4JTNBMTUlM0ExMyUyMCUyQjAwMDA",
+      "title": "No home",
+      "pubDate": "Mon, 14 Dec 2026 18:15:13 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZWUubHYlMkYyMDIxJTJGMDIlMkYyOCUyRkhvdy1JLWN1dC1HVEEtT25saW5lLWxvYWRpbmctdGltZXMtYnktNzAlMkYlN0NodHRwcyUzQSUyRiUyRm5lZS5sdiUyRjIwMjElMkYwMiUyRjI4JTJGSG93LUktY3V0LUdUQS1PbmxpbmUtbG9hZGluZy10aW1lcy1ieS03MCUyRiU3Q0klMjBjdXQlMjBHVEElMjBPbmxpbmUlMjBsb2FkaW5nJTIwdGltZXMlMjBieSUyMDcwJTI1JTIwKDIwMjEpJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4OTM5NjIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAxNCUyMERlYyUyMDIwMjYlMjAxOCUzQTAwJTNBMzMlMjAlMkIwMDAw",
+      "title": "I cut GTA Online loading times by 70% (2021)",
+      "pubDate": "Mon, 14 Dec 2026 18:00:33 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubGlnaHRob3VzZXJlcG9ydHMuY29tJTJGaW52ZXN0aWdhdGlvbiUyRmhpZGRlbi1leHBsb2l0cyUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LmxpZ2h0aG91c2VyZXBvcnRzLmNvbSUyRmludmVzdGlnYXRpb24lMkZoaWRkZW4tZXhwbG9pdHMlMkYlN0NVUyUyMGN5YmVyc2VjdXJpdHklMjBmaXJtJTIwS3J5cHRvcyUyMExvZ2ljJTIwcHJvdmlkZWQlMjBjb2RlJTIwd2hpY2glMjBwb3dlcmVkJTIwUHJlZGF0b3IlMjBzcHl3YXJlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4OTM0OTElMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAxNCUyMERlYyUyMDIwMjYlMjAxNyUzQTMwJTNBMzElMjAlMkIwMDAw",
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "pubDate": "Mon, 14 Dec 2026 17:30:31 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGZ3JhZGlhdGVkJTJGZ3JhZCU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRmdyYWRpYXRlZCUyRmdyYWQlN0NTaG93JTIwSE4lM0ElMjBHcmFkJTIwJUUyJTgwJTkzJTIwb3Blbi1zb3VyY2UlMjBwb3N0LXRyYWluaW5nJTIwc3RhY2slMjBmb3IlMjBkZXZlbG9wZXJzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4OTMzOTclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAxNCUyMERlYyUyMDIwMjYlMjAxNyUzQTI1JTNBMDYlMjAlMkIwMDAw",
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "pubDate": "Mon, 14 Dec 2026 17:25:06 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnZW1pbmkuZ29vZ2xlJTJGb3ZlcnZpZXclMkZhZ2VudCUyRiU3Q2h0dHBzJTNBJTJGJTJGZ2VtaW5pLmdvb2dsZSUyRm92ZXJ2aWV3JTJGYWdlbnQlMkYlN0NHZW1pbmklMjBBZ2VudCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODkzMTY5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMTQlMjBEZWMlMjAyMDI2JTIwMTclM0ExMiUzQTMxJTIwJTJCMDAwMA",
+      "title": "Gemini Agent",
+      "pubDate": "Mon, 14 Dec 2026 17:12:31 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhcnN0ZWNobmljYS5jb20lMkZoZWFsdGglMkYyMDI2JTJGMTIlMkZuaWgtZGlyZWN0b3Itc2F5cy1oYXZhbmEtc3luZHJvbWUtcmVzZWFyY2gtd2FzLW1hbmlwdWxhdGVkLXVuZXRoaWNhbCUyRiU3Q2h0dHBzJTNBJTJGJTJGYXJzdGVjaG5pY2EuY29tJTJGaGVhbHRoJTJGMjAyNiUyRjEyJTJGbmloLWRpcmVjdG9yLXNheXMtaGF2YW5hLXN5bmRyb21lLXJlc2VhcmNoLXdhcy1tYW5pcHVsYXRlZC11bmV0aGljYWwlMkYlN0NOSUglMjBkaXJlY3RvciUyMHNheXMlMjAlMjJIYXZhbmElMjBzeW5kcm9tZSUyMiUyMHJlc2VhcmNoJTIwd2FzJTIwbWFuaXB1bGF0ZWQlMkMlMjB1bmV0aGljYWwlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDg5MjU1NyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDE0JTIwRGVjJTIwMjAyNiUyMDE2JTNBNDElM0EyNSUyMCUyQjAwMDA",
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "pubDate": "Mon, 14 Dec 2026 16:41:25 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzZWJhc3RpYW5yYXNjaGthLmNvbSUyRmxsbS1hcmNoaXRlY3R1cmUtZ2FsbGVyeSUyRm1lbW9yeS1jYWxjdWxhdG9yJTJGJTdDaHR0cHMlM0ElMkYlMkZzZWJhc3RpYW5yYXNjaGthLmNvbSUyRmxsbS1hcmNoaXRlY3R1cmUtZ2FsbGVyeSUyRm1lbW9yeS1jYWxjdWxhdG9yJTJGJTdDTExNJTIwTWVtb3J5JTIwQ2FsY3VsYXRvciU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODkxOTA0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMTQlMjBEZWMlMjAyMDI2JTIwMTYlM0EwMSUzQTE4JTIwJTJCMDAwMA",
+      "title": "LLM Memory Calculator",
+      "pubDate": "Mon, 14 Dec 2026 16:01:18 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhZ2VudGphbS5jb20lN0NodHRwcyUzQSUyRiUyRmFnZW50amFtLmNvbSUyRiU3Q0xhdW5jaCUyMEhOJTNBJTIwQWdlbnRKYW0lMjAoWUMlMjBXMjUpJTIwJUUyJTgwJTkzJTIwQWxsb3clMjB5b3VyJTIwYWdlbnQlMjB0byUyMHNwZWFrJTIwdG8lMjBhbnklMjBhZ2VudCUyMG9uJTIwdGhlJTIwd2ViJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4OTE3MzklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAxNCUyMERlYyUyMDIwMjYlMjAxNSUzQTUwJTNBNDclMjAlMkIwMDAw",
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "pubDate": "Mon, 14 Dec 2026 15:50:47 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzdGF0dXMuY2xvdWQubWljcm9zb2Z0JTJGJTIzMjAyNi0xMi0xNCU3Q2h0dHBzJTNBJTJGJTJGc3RhdHVzLmNsb3VkLm1pY3Jvc29mdCUyRiUyMzIwMjYtMTItMTQlN0NTZXJ2aWNlJTIwRGVncmFkYXRpb24lMjBvbiUyME1pY3Jvc29mdCUyMDM2NSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODkxMjIyJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMTQlMjBEZWMlMjAyMDI2JTIwMTUlM0EyMSUzQTI5JTIwJTJCMDAwMA",
+      "title": "Service Degradation on Microsoft 365",
+      "pubDate": "Mon, 14 Dec 2026 15:21:29 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGbG9uZ2JyaWRnZSUyRmdwdWkta2l0JTJGcmVsZWFzZXMlMkZ0YWclMkZ2MS4wLjAlN0NodHRwcyUzQSUyRiUyRmdpdGh1Yi5jb20lMkZsb25nYnJpZGdlJTJGZ3B1aS1raXQlMkZyZWxlYXNlcyUyRnRhZyUyRnYxLjAuMCU3Q0dQVUklMjBLaXQlMjAxLjAlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDg5MDE0MCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDE0JTIwRGVjJTIwMjAyNiUyMDE0JTNBMDQlM0EzNiUyMCUyQjAwMDA",
+      "title": "GPUI Kit 1.0",
+      "pubDate": "Mon, 14 Dec 2026 14:04:36 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzdGF0dXMuaGFzaGljb3JwLmNvbSU3Q2h0dHBzJTNBJTJGJTJGc3RhdHVzLmhhc2hpY29ycC5jb20lMkYlN0NIYXNoaUNvcnAlMjBIQ1AlMjBUZXJyYWZvcm0lMjBpcyUyMHN0aWxsJTIwZG93biUyMGFmdGVyJTIwdGhlJTIwd2Vla2VuZCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODg5MjMzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMTQlMjBEZWMlMjAyMDI2JTIwMTIlM0E1OCUzQTU5JTIwJTJCMDAwMA",
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "pubDate": "Mon, 14 Dec 2026 12:58:59 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhcGktZG9jcy5kZWVwc2Vlay5jb20lMkZ6aC1jbiUyRnVwZGF0ZXMlMkYlN0NodHRwcyUzQSUyRiUyRmFwaS1kb2NzLmRlZXBzZWVrLmNvbSUyRnpoLWNuJTJGdXBkYXRlcyUyRiU3Q0RlZXBTZWVrLXY0LjEtRmxhc2gtMTIxNCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODg5MDEzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMTQlMjBEZWMlMjAyMDI2JTIwMTIlM0E0MCUzQTE3JTIwJTJCMDAwMA",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "pubDate": "Mon, 14 Dec 2026 12:40:17 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
     }
   ]
