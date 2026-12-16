@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-14",
     "newestItemDate": "2026-12-14",
-    "itemCount": 30,
-    "generatedAt": "2026-12-16T03:48:06.807Z"
+    "itemCount": 34,
+    "generatedAt": "2026-12-16T19:00:12.493Z"
   },
   "items": [
     {
@@ -186,6 +186,30 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZkaHJ1dmFodWphLm1lJTJGcG9zdHMlMkZweXRob24tZnVuY3Rpb24taW5zcGVjdGlvbiUyRiU3Q2h0dHBzJTNBJTJGJTJGZGhydXZhaHVqYS5tZSUyRnBvc3RzJTJGcHl0aG9uLWZ1bmN0aW9uLWluc3BlY3Rpb24lMkYlN0NVbmRlcnN0YW5kaW5nJTIwdGhlJTIwbGltaXRzJTIwb2YlMjBQeXRob24lMjBmdW5jdGlvbiUyMGluc3BlY3Rpb24lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDg4OTY3MyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDE0JTIwRGVjJTIwMjAyNiUyMDEzJTNBMzIlM0EwMiUyMCUyQjAwMDA",
       "title": "Understanding the limits of Python function inspection",
       "pubDate": "Mon, 14 Dec 2026 13:32:02 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubm1zLmFjLnVrJTJGZGlzY292ZXItY2F0YWxvZ3VlJTJGbmFwaWVycy1ib25lcy10aGUtbG9nYXJpdGhtaWMtZ2VuaXVzLXdoby1yZXZvbHV0aW9uaXNlZC1jYWxjdWxhdGlvbnMlN0NodHRwcyUzQSUyRiUyRnd3dy5ubXMuYWMudWslMkZkaXNjb3Zlci1jYXRhbG9ndWUlMkZuYXBpZXJzLWJvbmVzLXRoZS1sb2dhcml0aG1pYy1nZW5pdXMtd2hvLXJldm9sdXRpb25pc2VkLWNhbGN1bGF0aW9ucyU3Q05hcGllcidzJTIwYm9uZXMlM0ElMjBUaGUlMjBsb2dhcml0aG1pYyUyMGdlbml1cyUyMHdobyUyMHJldm9sdXRpb25pc2VkJTIwY2FsY3VsYXRpb25zJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4OTIyNDglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAxNCUyMERlYyUyMDIwMjYlMjAxNiUzQTIyJTNBMjklMjAlMkIwMDAw",
+      "title": "Napier's bones: The logarithmic genius who revolutionised calculations",
+      "pubDate": "Mon, 14 Dec 2026 16:22:29 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuZXVyb3BlYW5hLmV1JTJGZW4lMkZzdG9yaWVzJTJGdGhlLXZpc3VhbC1jdWx0dXJlLW9mLWVhdGluZy1zcGFnaGV0dGklN0NodHRwcyUzQSUyRiUyRnd3dy5ldXJvcGVhbmEuZXUlMkZlbiUyRnN0b3JpZXMlMkZ0aGUtdmlzdWFsLWN1bHR1cmUtb2YtZWF0aW5nLXNwYWdoZXR0aSU3Q1RoZSUyMHZpc3VhbCUyMGN1bHR1cmUlMjBvZiUyMGVhdGluZyUyMHNwYWdoZXR0aSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODkwODU0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMTQlMjBEZWMlMjAyMDI2JTIwMTQlM0E1OCUzQTA0JTIwJTJCMDAwMA",
+      "title": "The visual culture of eating spaghetti",
+      "pubDate": "Mon, 14 Dec 2026 14:58:04 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3aWtpLW51bWJlcnMuZ3JhaG4uZGV2JTJGJTIzbnVtYmVycyUzRHdob2xlJTI2d2hlcmUlM0Rwcm9zZSUyQ2xpc3QlMkN0YWJsZSUyQ2luZm9ib3glMkNjYXB0aW9uJTJDb3RoZXIlMjZ3aGF0JTNEeWVhciUyQ290aGVyJTI2aG93JTNEYmFyZSUyQ2Rhc2hwYWlyJTJDaXNvZGF0ZSUyQ3NsYXNoJTJDY29sb24lMkNnbHVlZCUyQ2h5cGhlbmNoYWluJTJDb3JkaW5hbCUyQ2RlY2FkZSUyQ3BlcmNlbnQlMkNkZWdyZWUlMkNwcmltZSUyQ2N1cnJlbmN5JTJDbmVnYXRpdmUlN0NodHRwcyUzQSUyRiUyRndpa2ktbnVtYmVycy5ncmFobi5kZXYlMkYlMjNudW1iZXJzJTNEd2hvbGUlMjZ3aGVyZSUzRHByb3NlJTJDbGlzdCUyQ3RhYmxlJTJDaW5mb2JveCUyQ2NhcHRpb24lMkNvdGhlciUyNndoYXQlM0R5ZWFyJTJDb3RoZXIlMjZob3clM0RiYXJlJTJDZGFzaHBhaXIlMkNpc29kYXRlJTJDc2xhc2glMkNjb2xvbiUyQ2dsdWVkJTJDaHlwaGVuY2hhaW4lMkNvcmRpbmFsJTJDZGVjYWRlJTJDcGVyY2VudCUyQ2RlZ3JlZSUyQ3ByaW1lJTJDY3VycmVuY3klMkNuZWdhdGl2ZSU3Q1dpa2ktbnVtYmVycyUzQSUyMEV2ZXJ5JTIwbnVtYmVyJTIwaW4lMjBFbmdsaXNoJTIwV2lraXBlZGlhJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4OTA3MzQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAxNCUyMERlYyUyMDIwMjYlMjAxNCUzQTQ5JTNBMDglMjAlMkIwMDAw",
+      "title": "Wiki-numbers: Every number in English Wikipedia",
+      "pubDate": "Mon, 14 Dec 2026 14:49:08 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYmxvY2tzYW5kZmlsZXMuY29tJTJGZGlzayUyRjIwMjYlMkYxMiUyRjA4JTJGd2QtdHJhY2tmbGV4LXN3aXRjaGVzLWJldHdlZW4tY29udmVudGlvbmFsLWFuZC1zaGluZ2xlZC1jYXBhY2l0eS1sZXZlbHMlMkY1MzE1MjU2JTdDaHR0cHMlM0ElMkYlMkZ3d3cuYmxvY2tzYW5kZmlsZXMuY29tJTJGZGlzayUyRjIwMjYlMkYxMiUyRjA4JTJGd2QtdHJhY2tmbGV4LXN3aXRjaGVzLWJldHdlZW4tY29udmVudGlvbmFsLWFuZC1zaGluZ2xlZC1jYXBhY2l0eS1sZXZlbHMlMkY1MzE1MjU2JTdDV0QlMjBUcmFja0ZsZXglMjBzd2l0Y2hlcyUyMGJldHdlZW4lMjBjb252ZW50aW9uYWwlMjBhbmQlMjBzaGluZ2xlZCUyMGNhcGFjaXR5JTIwbGV2ZWxzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4ODc5NTAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAxNCUyMERlYyUyMDIwMjYlMjAxMCUzQTIyJTNBNTIlMjAlMkIwMDAw",
+      "title": "WD TrackFlex switches between conventional and shingled capacity levels",
+      "pubDate": "Mon, 14 Dec 2026 10:22:52 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
     }
   ]

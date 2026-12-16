@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-16",
     "newestItemDate": "2026-12-16",
-    "itemCount": 6,
-    "generatedAt": "2026-12-16T03:48:06.807Z"
+    "itemCount": 28,
+    "generatedAt": "2026-12-16T19:00:12.492Z"
   },
   "items": [
     {
@@ -42,6 +42,138 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYWVhd2ViLm9yZyUyRmFydGljbGVzJTNGaWQlM0QxMC4xMjU3JTJGYWVyLjIwMjMxMzY2JTdDaHR0cHMlM0ElMkYlMkZ3d3cuYWVhd2ViLm9yZyUyRmFydGljbGVzJTNGaWQlM0QxMC4xMjU3JTI1MkZhZXIuMjAyMzEzNjYlN0NIb3NwaXRhbCUyMGNsb3N1cmVzJTIwY3V0JTIwcGF0aWVudCUyMG1vcnRhbGl0eSUyMGJ5JTIwc2hpZnRpbmclMjBwYXRpZW50cyUyMHRvJTIwYmV0dGVyJTIwaG9zcGl0YWxzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MTI3MzMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAxNiUyMERlYyUyMDIwMjYlMjAwMCUzQTAzJTNBNDMlMjAlMkIwMDAw",
       "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
       "pubDate": "Wed, 16 Dec 2026 00:03:43 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuc2hva3VuaW4uc3R1ZGlvJTJGYmxvZyUyRjIwMjYlMkYxMiUyRjE2JTJGeW91LXdvbnQtZmluZC1tZS1vbi1saW5rZWRpbi1hbnltb3JlJTdDaHR0cHMlM0ElMkYlMkZ3d3cuc2hva3VuaW4uc3R1ZGlvJTJGYmxvZyUyRjIwMjYlMkYxMiUyRjE2JTJGeW91LXdvbnQtZmluZC1tZS1vbi1saW5rZWRpbi1hbnltb3JlJTdDWW91JTIwd29uJ3QlMjBmaW5kJTIwbWUlMjBvbiUyMExpbmtlZEluJTIwYW55bW9yZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTIzNzg1JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMTYlMjBEZWMlMjAyMDI2JTIwMTglM0EzMiUzQTQ0JTIwJTJCMDAwMA",
+      "title": "You won't find me on LinkedIn anymore",
+      "pubDate": "Wed, 16 Dec 2026 18:32:44 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cudGFuZGZvbmxpbmUuY29tJTJGZG9pJTJGZnVsbCUyRjEwLjEwODAlMkYxNDYyMzUyOC4yMDI2LjI3NzQ4NjklN0NodHRwcyUzQSUyRiUyRnd3dy50YW5kZm9ubGluZS5jb20lMkZkb2klMkZmdWxsJTJGMTAuMTA4MCUyRjE0NjIzNTI4LjIwMjYuMjc3NDg2OSU3Q0hlYnJldyUyMFdpa2lwZWRpYSdzJTIwRXJhc3VyZSUyMG9mJTIwUGFsZXN0aW5pYW5zJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MjMyMjAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAxNiUyMERlYyUyMDIwMjYlMjAxNyUzQTU3JTNBMjAlMjAlMkIwMDAw",
+      "title": "Hebrew Wikipedia's Erasure of Palestinians",
+      "pubDate": "Wed, 16 Dec 2026 17:57:20 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZoYWNrYWRheS5pbyUyRnByb2plY3QlMkYyMDczMjQtc2RyMzItYS1tb2Rlcm4tcnRsLXNkci1hbHRlcm5hdGl2ZSU3Q2h0dHBzJTNBJTJGJTJGaGFja2FkYXkuaW8lMkZwcm9qZWN0JTJGMjA3MzI0LXNkcjMyLWEtbW9kZXJuLXJ0bC1zZHItYWx0ZXJuYXRpdmUlN0NTRFIzMiUyMCVFMiU4MCU5MyUyMEElMjBNb2Rlcm4lMjBSVEwtU0RSJTIwQWx0ZXJuYXRpdmUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkyMzE1NSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDE2JTIwRGVjJTIwMjAyNiUyMDE3JTNBNTQlM0ExMiUyMCUyQjAwMDA",
+      "title": "SDR32 – A Modern RTL-SDR Alternative",
+      "pubDate": "Wed, 16 Dec 2026 17:54:12 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkY25ubWFnYXppbmUuY29tJTJGbmV3cyUyRnRvcm9udG8tYXBwcm92ZXMtb25lLXllYXItZGF0YS1jZW50cmUtbW9yYXRvcml1bSUyRiU3Q2h0dHBzJTNBJTJGJTJGZGNubm1hZ2F6aW5lLmNvbSUyRm5ld3MlMkZ0b3JvbnRvLWFwcHJvdmVzLW9uZS15ZWFyLWRhdGEtY2VudHJlLW1vcmF0b3JpdW0lMkYlN0NUb3JvbnRvJTIwYXBwcm92ZXMlMjBvbmUteWVhciUyMGRhdGElMjBjZW50cmUlMjBtb3JhdG9yaXVtJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MjMxNDElMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAxNiUyMERlYyUyMDIwMjYlMjAxNyUzQTUzJTNBMjMlMjAlMkIwMDAw",
+      "title": "Toronto approves one-year data centre moratorium",
+      "pubDate": "Wed, 16 Dec 2026 17:53:23 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGa2FpY2lhbmZsb25lJTJGTG9vbU5hbm8lN0NodHRwcyUzQSUyRiUyRmdpdGh1Yi5jb20lMkZrYWljaWFuZmxvbmUlMkZMb29tTmFubyU3Q0xvb21OYW5vJTNBJTIwVGhyZWUlMjB0aW55JTIwdHJhbnNmb3JtZXJzJTIweW91JTIwY2FuJTIwdHJhaW4lMjBmcm9tJTIwc2NyYXRjaCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTIyOTIyJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMTYlMjBEZWMlMjAyMDI2JTIwMTclM0E0MCUzQTA3JTIwJTJCMDAwMA",
+      "title": "LoomNano: Three tiny transformers you can train from scratch",
+      "pubDate": "Wed, 16 Dec 2026 17:40:07 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTIyNDg4JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTIyNDg4JTdDV2h5JTIwaXMlMjB0aGVyZSUyMHN1Y2glMjBnbGVlJTIwZm9yJTIwQUklMjBzdWJzdW1pbmclMjBodW1hbml0eSUzRiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTIyNDg4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMTYlMjBEZWMlMjAyMDI2JTIwMTclM0ExMCUzQTM1JTIwJTJCMDAwMA",
+      "title": "Why is there such glee for AI subsuming humanity?",
+      "pubDate": "Wed, 16 Dec 2026 17:10:35 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cud29ya2F0YXN0YXJ0dXAuY29tJTJGam9icyUyRjEzMDY5OCU3Q2h0dHBzJTNBJTJGJTJGd3d3LndvcmthdGFzdGFydHVwLmNvbSUyRmpvYnMlMkYxMzA2OTglN0NTdGF0dWxhciUyMChZQyUyMFMyMyklMjBJcyUyMEhpcmluZyUyMGElMjBGb3VuZGluZyUyMEVuZ2luZWVyJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MjIzNTElMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAxNiUyMERlYyUyMDIwMjYlMjAxNyUzQTAwJTNBMjclMjAlMkIwMDAw",
+      "title": "Statular (YC S23) Is Hiring a Founding Engineer",
+      "pubDate": "Wed, 16 Dec 2026 17:00:27 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cucmVxdWVzdHkuYWklMkZibG9nJTJGZGVlcHNlZWstdjQtMS1mbGFzaC0xMjE0LWNvZGluZy1iZW5jaG1hcmslN0NodHRwcyUzQSUyRiUyRnd3dy5yZXF1ZXN0eS5haSUyRmJsb2clMkZkZWVwc2Vlay12NC0xLWZsYXNoLTEyMTQtY29kaW5nLWJlbmNobWFyayU3Q05ldyUyMERlZXBTZWVrJTIwRmxhc2glMjBiZWF0cyUyMFNvbm5ldCUyMDUuNSUyMGFuZCUyMEdQVC02JTIwQXN0cmElMjBvbiUyMG91ciUyMGNvZGluZyUyMGJlbmNobWFyayU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTIyMjU0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMTYlMjBEZWMlMjAyMDI2JTIwMTYlM0E1MyUzQTU1JTIwJTJCMDAwMA",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "pubDate": "Wed, 16 Dec 2026 16:53:55 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cudGVjaHNwb3QuY29tJTJGbmV3cyUyRjExNDk4OC03OTktbW9udGgtd2F0ZXItaGVhdGVyLXVzZXMtdHdvLXJ0eC00MDkwcy5odG1sJTdDaHR0cHMlM0ElMkYlMkZ3d3cudGVjaHNwb3QuY29tJTJGbmV3cyUyRjExNDk4OC03OTktbW9udGgtd2F0ZXItaGVhdGVyLXVzZXMtdHdvLXJ0eC00MDkwcy5odG1sJTdDJTI0Nzk5LWEtbW9udGglMjB3YXRlciUyMGhlYXRlciUyMHVzZXMlMjB0d28lMjBSVFglMjA0MDkwcyUyMHRvJTIwaGVhdCUyMHlvdXIlMjBzaG93ZXIlMjBhbmQlMjBydW4lMjBBSSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTIxODM4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMTYlMjBEZWMlMjAyMDI2JTIwMTYlM0EyNCUzQTUwJTIwJTJCMDAwMA",
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "pubDate": "Wed, 16 Dec 2026 16:24:50 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuZmFzdC5haSUyRnBvc3RzJTJGMjAyNi0xMi0wOS1wcm9ibGVtLWZpbmRpbmclMkYlN0NodHRwcyUzQSUyRiUyRnd3dy5mYXN0LmFpJTJGcG9zdHMlMkYyMDI2LTEyLTA5LXByb2JsZW0tZmluZGluZyUyRiU3Q0FJJTIwdW5kZXJtaW5lcyUyMGRlY2FkZXMlMjBvZiUyMHJlc2VhcmNoJTIwb24lMjBlZmZlY3RpdmUlMjBwcm9ibGVtJTIwc29sdmluZyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTIxODA0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMTYlMjBEZWMlMjAyMDI2JTIwMTYlM0EyMyUzQTE3JTIwJTJCMDAwMA",
+      "title": "AI undermines decades of research on effective problem solving",
+      "pubDate": "Wed, 16 Dec 2026 16:23:17 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYWxsc3RhdGUuY29tJTJGc2VydmljZXVwZGF0ZSU3Q2h0dHBzJTNBJTJGJTJGd3d3LmFsbHN0YXRlLmNvbSUyRnNlcnZpY2V1cGRhdGUlN0NBbGxzdGF0ZSUyMGhhcyUyMGJlZW4lMjBhdHRhY2tlZCUyMGFsbW9zdCUyMGNvbnRpbnVvdXNseSUyMGJ5JTIwQUklMjB0b29scyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTIxNzg4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMTYlMjBEZWMlMjAyMDI2JTIwMTYlM0EyMiUzQTAzJTIwJTJCMDAwMA",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "pubDate": "Wed, 16 Dec 2026 16:22:03 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkZWNvbXBvc2l0aW9uLmFsJTJGYmxvZyUyRjIwMjYlMkYxMiUyRjE1JTJGc29tZS1maW5hbC10aG91Z2h0cy1mb3ItdGhlLXN0dWRlbnRzLWluLW15LWdyYWQtcGwtY2xhc3MlMkYlN0NodHRwcyUzQSUyRiUyRmRlY29tcG9zaXRpb24uYWwlMkZibG9nJTJGMjAyNiUyRjEyJTJGMTUlMkZzb21lLWZpbmFsLXRob3VnaHRzLWZvci10aGUtc3R1ZGVudHMtaW4tbXktZ3JhZC1wbC1jbGFzcyUyRiU3Q1NvbWUlMjBmaW5hbCUyMHRob3VnaHRzJTIwZm9yJTIwdGhlJTIwc3R1ZGVudHMlMjBpbiUyMG15JTIwZ3JhZCUyMHByb2dyYW1taW5nJTIwbGFuZ3VhZ2VzJTIwY2xhc3MlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkyMTU3NiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDE2JTIwRGVjJTIwMjAyNiUyMDE2JTNBMDUlM0EzNiUyMCUyQjAwMDA",
+      "title": "Some final thoughts for the students in my grad programming languages class",
+      "pubDate": "Wed, 16 Dec 2026 16:05:36 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmdvb2dsZSUyRmlubm92YXRpb24tYW5kLWFpJTJGbW9kZWxzLWFuZC1yZXNlYXJjaCUyRmdlbWluaS1tb2RlbHMlMkZnZW1pbmktdGl0YW5pdW0tZnJvbnRpZXItY3liZXItZGVmZW5zZSUyRiU3Q2h0dHBzJTNBJTJGJTJGYmxvZy5nb29nbGUlMkZpbm5vdmF0aW9uLWFuZC1haSUyRm1vZGVscy1hbmQtcmVzZWFyY2glMkZnZW1pbmktbW9kZWxzJTJGZ2VtaW5pLXRpdGFuaXVtLWZyb250aWVyLWN5YmVyLWRlZmVuc2UlMkYlN0NHZW1pbmklMjBUaXRhbml1bSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTIxNTQ3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMTYlMjBEZWMlMjAyMDI2JTIwMTYlM0EwMyUzQTI4JTIwJTJCMDAwMA",
+      "title": "Gemini Titanium",
+      "pubDate": "Wed, 16 Dec 2026 16:03:28 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cucmV1dGVycy5jb20lMkZidXNpbmVzcyUyRmdvb2dsZS1wYXktMS1iaWxsaW9uLWxldC1zY2hvb2xzLW9wdC1vdXQtYWktbW9kZS1mdGMtc2V0dGxlbWVudC0yMDI2LTEyLTE2JTJGJTdDaHR0cHMlM0ElMkYlMkZ3d3cucmV1dGVycy5jb20lMkZidXNpbmVzcyUyRmdvb2dsZS1wYXktMS1iaWxsaW9uLWxldC1zY2hvb2xzLW9wdC1vdXQtYWktbW9kZS1mdGMtc2V0dGxlbWVudC0yMDI2LTEyLTE2JTJGJTdDR29vZ2xlJTIwdG8lMjBwYXklMjAlMjQxQiUyQyUyMGxldCUyMHNjaG9vbHMlMjBvcHQlMjBvdXQlMjBvZiUyMEFJJTIwbW9kZSUyMGluJTIwRlRDJTIwc2V0dGxlbWVudCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTIxNDI2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMTYlMjBEZWMlMjAyMDI2JTIwMTUlM0E1NCUzQTU5JTIwJTJCMDAwMA",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "pubDate": "Wed, 16 Dec 2026 15:54:59 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGc2FhZGthbWFsJTJGb3BlbnNreSU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRnNhYWRrYW1hbCUyRm9wZW5za3klN0NPcGVuc2t5JTIwJUUyJTgwJTkzJTIwT3Blbi1zb3VyY2UlMjBhbHRlcm5hdGl2ZSUyMHRvJTIwT3BlbkFJJTIwU2t5ZGl2ZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTIwOTA5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMTYlMjBEZWMlMjAyMDI2JTIwMTUlM0ExOSUzQTA2JTIwJTJCMDAwMA",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "pubDate": "Wed, 16 Dec 2026 15:19:06 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYXBwbGUuY29tJTJGbmV3c3Jvb20lMkYyMDI2JTJGMTIlMkZtaWNyb24tYW5kLWFwcGxlLWV4cGFuZC1wYXJ0bmVyc2hpcC13aXRoLWFtZXJpY2FuLW1hZGUtbWVtb3J5JTJGJTdDaHR0cHMlM0ElMkYlMkZ3d3cuYXBwbGUuY29tJTJGbmV3c3Jvb20lMkYyMDI2JTJGMTIlMkZtaWNyb24tYW5kLWFwcGxlLWV4cGFuZC1wYXJ0bmVyc2hpcC13aXRoLWFtZXJpY2FuLW1hZGUtbWVtb3J5JTJGJTdDTWljcm9uJTIwYW5kJTIwQXBwbGUlMjBleHBhbmQlMjBwYXJ0bmVyc2hpcCUyMHdpdGglMjBBbWVyaWNhbi1tYWRlJTIwbWVtb3J5JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MjAxNjclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAxNiUyMERlYyUyMDIwMjYlMjAxNCUzQTI5JTNBMTQlMjAlMkIwMDAw",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "pubDate": "Wed, 16 Dec 2026 14:29:14 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhcnhpdi5vcmclMkZhYnMlMkYyNjEyLjIzODE1JTdDaHR0cHMlM0ElMkYlMkZhcnhpdi5vcmclMkZhYnMlMkYyNjEyLjIzODE1JTdDRGVjb3VwbGluZyUyMHRoZSUyMFVuaXglMjBEeW5hbWljJTIwTGlua2VyJTIwZnJvbSUyMHRoZSUyMEMlMjBMaWJyYXJ5JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MTk3ODklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAxNiUyMERlYyUyMDIwMjYlMjAxNCUzQTAxJTNBNDclMjAlMkIwMDAw",
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "pubDate": "Wed, 16 Dec 2026 14:01:47 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZvcGVuYWkuY29tJTJGaW5kZXglMkZkeW5hbWljLXdlaXJkLW1hY2hpbmUtcHJvZ3JhbW1pbmclMkYlN0NodHRwcyUzQSUyRiUyRm9wZW5haS5jb20lMkZpbmRleCUyRmR5bmFtaWMtd2VpcmQtbWFjaGluZS1wcm9ncmFtbWluZyUyRiU3Q09wZW5BSSUzQSUyMER5bmFtaWMlMjBXZWlyZCUyME1hY2hpbmUlMjBQcm9ncmFtbWluZyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTE5MDQ2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMTYlMjBEZWMlMjAyMDI2JTIwMTMlM0EwNSUzQTA3JTIwJTJCMDAwMA",
+      "title": "OpenAI: Dynamic Weird Machine Programming",
+      "pubDate": "Wed, 16 Dec 2026 13:05:07 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLnVpLmNvbSUyRmFydGljbGUlMkZpbnRyb2R1Y2luZy11bmlmaS1yZW1vdGUlN0NodHRwcyUzQSUyRiUyRmJsb2cudWkuY29tJTJGYXJ0aWNsZSUyRmludHJvZHVjaW5nLXVuaWZpLXJlbW90ZSU3Q1ViaXF1aXRpJTIwSW50cm9kdWNlcyUyMFVuaUZpJTIwUmVtb3RlJTIwYW5kJTIwSGFyZHdhcmUlMjBLVk0lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkxODM1NiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDE2JTIwRGVjJTIwMjAyNiUyMDEyJTNBMDIlM0EzMCUyMCUyQjAwMDA",
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "pubDate": "Wed, 16 Dec 2026 12:02:30 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cudHJveWh1bnQuY29tJTJGaW50cm9kdWNpbmctcHduZWQtcmV3aW5kLXlvdXItZGF0YS1icmVhY2gtaGlzdG9yeS1pbi1yZXZpZXclMkYlN0NodHRwcyUzQSUyRiUyRnd3dy50cm95aHVudC5jb20lMkZpbnRyb2R1Y2luZy1wd25lZC1yZXdpbmQteW91ci1kYXRhLWJyZWFjaC1oaXN0b3J5LWluLXJldmlldyUyRiU3Q1B3bmVkJTIwUmV3aW5kJTNBJTIwWW91ciUyMERhdGElMjBCcmVhY2glMjBIaXN0b3J5JTIwaW4lMjBSZXZpZXclN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkxNzQyMCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDE2JTIwRGVjJTIwMjAyNiUyMDEwJTNBMTklM0E1MSUyMCUyQjAwMDA",
+      "title": "Pwned Rewind: Your Data Breach History in Review",
+      "pubDate": "Wed, 16 Dec 2026 10:19:51 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjbG91ZC1sYWItbG92aXMudmVyY2VsLmFwcCU3Q2h0dHBzJTNBJTJGJTJGY2xvdWQtbGFiLWxvdmlzLnZlcmNlbC5hcHAlMkYlN0NWb2x1bWV0cmljJTIwY2xvdWRzJTIwaW4lMjBXZWJHTCUyMDIlMkMlMjByZW5kZXJlZCUyMGluJTIwcmVhbCUyMHRpbWUlMjBpbiUyMHRoZSUyMGJyb3dzZXIlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkxNzM2MCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDE2JTIwRGVjJTIwMjAyNiUyMDEwJTNBMTQlM0EyMSUyMCUyQjAwMDA",
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "pubDate": "Wed, 16 Dec 2026 10:14:21 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGa3pvYWNuJTJGbWF0aCUyRnRyZWUlMkZtYWluJTJGcHJlcHJpbnRzJTJGRWxsaXB0aWMtQ3VydmUtRGlzY3JldGUtTG9nYXJpdGhtcy1pbi1MLWhhbGYtVGltZS1EZWNlbWJlci0xNi0yMDI2JTdDaHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGa3pvYWNuJTJGbWF0aCUyRnRyZWUlMkZtYWluJTJGcHJlcHJpbnRzJTJGRWxsaXB0aWMtQ3VydmUtRGlzY3JldGUtTG9nYXJpdGhtcy1pbi1MLWhhbGYtVGltZS1EZWNlbWJlci0xNi0yMDI2JTdDRWxsaXB0aWMlMjBDdXJ2ZSUyMERpc2NyZXRlJTIwTG9nYXJpdGhtcyUyMGluJTIwTCU1QjElMkYyJTVEJTIwVGltZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTE0NTk0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMTYlMjBEZWMlMjAyMDI2JTIwMDMlM0E0OCUzQTI0JTIwJTJCMDAwMA",
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "pubDate": "Wed, 16 Dec 2026 03:48:24 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
     }
   ]
