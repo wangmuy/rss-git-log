@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-15",
     "newestItemDate": "2026-12-15",
-    "itemCount": 5,
-    "generatedAt": "2026-12-15T05:20:16.545Z"
+    "itemCount": 24,
+    "generatedAt": "2026-12-16T03:48:06.807Z"
   },
   "items": [
     {
@@ -36,6 +36,120 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZtYXRoLm1pdC5lZHUlMkZ+ZHJldyUyRmFscG9nZS1hbm9uLWNsYXVkZSUyRmluZGV4Lmh0bWwlN0NodHRwcyUzQSUyRiUyRm1hdGgubWl0LmVkdSUyRn5kcmV3JTJGYWxwb2dlLWFub24tY2xhdWRlJTJGaW5kZXguaHRtbCU3Q1ZlcmlmaWNhdGlvbiUyMG9mJTIwdGhlJTIwQWxwJUMzJUI2Z2UlRTIlODAlOTNBbm9ueW1vdXMlRTIlODAlOTNDbGF1ZGUlMjBMZWFuJTIwUHJvb2ZzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4OTkwOTMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAxNSUyMERlYyUyMDIwMjYlMjAwMCUzQTA1JTNBMjglMjAlMkIwMDAw",
       "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
       "pubDate": "Tue, 15 Dec 2026 00:05:28 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-15-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmdvb2dsZSUyRmlubm92YXRpb24tYW5kLWFpJTJGbW9kZWxzLWFuZC1yZXNlYXJjaCUyRmdlbWluaS1tb2RlbHMlMkZnZW1pbmktZGVjaXNpb24tMiUyRiU3Q2h0dHBzJTNBJTJGJTJGYmxvZy5nb29nbGUlMkZpbm5vdmF0aW9uLWFuZC1haSUyRm1vZGVscy1hbmQtcmVzZWFyY2glMkZnZW1pbmktbW9kZWxzJTJGZ2VtaW5pLWRlY2lzaW9uLTIlMkYlN0NHZW1pbmklMjBEZWNpc2lvbiUyMDIlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkxMTQ4MiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDE1JTIwRGVjJTIwMjAyNiUyMDIyJTNBMDclM0EyMCUyMCUyQjAwMDA",
+      "title": "Gemini Decision 2",
+      "pubDate": "Tue, 15 Dec 2026 22:07:20 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-15-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cudGhlcHJpY2VyLm9yZyUyRmFpLXdhcy1jaGVhcC11bnRpbC13ZS1jb3VsZG50LXdvcmstd2l0aG91dC1pdCUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LnRoZXByaWNlci5vcmclMkZhaS13YXMtY2hlYXAtdW50aWwtd2UtY291bGRudC13b3JrLXdpdGhvdXQtaXQlMkYlN0NBSSUyMHdhcyUyMGNoZWFwJTIwdW50aWwlMjB3ZSUyMGNvdWxkbid0JTIwd29yayUyMHdpdGhvdXQlMjBpdCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTExMzU5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMTUlMjBEZWMlMjAyMDI2JTIwMjElM0E1NyUzQTM0JTIwJTJCMDAwMA",
+      "title": "AI was cheap until we couldn't work without it",
+      "pubDate": "Tue, 15 Dec 2026 21:57:34 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-15-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuaXBkLnV3LmVkdSUyRjIwMjYlMkYxMiUyRnN0YXRlbWVudC1vbi10aGlzLXdlZWtzLWJsYWNrbGlnaHQtZmluZGluZ3MlMkYlN0NodHRwcyUzQSUyRiUyRnd3dy5pcGQudXcuZWR1JTJGMjAyNiUyRjEyJTJGc3RhdGVtZW50LW9uLXRoaXMtd2Vla3MtYmxhY2tsaWdodC1maW5kaW5ncyUyRiU3Q1N0YXRlbWVudCUyMG9uJTIwQmxhY2tsaWdodCUyMEZpbmRpbmdzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MTA5MDQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAxNSUyMERlYyUyMDIwMjYlMjAyMSUzQTIxJTNBMzYlMjAlMkIwMDAw",
+      "title": "Statement on Blacklight Findings",
+      "pubDate": "Tue, 15 Dec 2026 21:21:36 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-15-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTEwNjgzJTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTEwNjgzJTdDQXNrJTIwSE4lM0ElMjBJcyUyMEhhY2tlciUyME5ld3MlMjBnZXR0aW5nJTIwc2xvd2VyJTNGJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MTA2ODMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAxNSUyMERlYyUyMDIwMjYlMjAyMSUzQTAyJTNBNDMlMjAlMkIwMDAw",
+      "title": "Ask HN: Is Hacker News getting slower?",
+      "pubDate": "Tue, 15 Dec 2026 21:02:43 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-15-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuaGVhbHRoMTAwLmNvbSUyRnBocl9wcml2YWN5X3BvbGljeSU3Q2h0dHBzJTNBJTJGJTJGd3d3LmhlYWx0aDEwMC5jb20lMkZwaHJfcHJpdmFjeV9wb2xpY3klN0NQcml2YWN5JTIwYW5kJTIwU2VjdXJpdHklMjBOb3RpY2UlM0ElMjBIZWFsdGgxMDAlMjBQZXJzb25hbCUyMEhlYWx0aCUyMFJlY29yZHMlMjBQcml2YWN5JTIwUG9saWN5JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MTA1MjUlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAxNSUyMERlYyUyMDIwMjYlMjAyMCUzQTQ4JTNBNDQlMjAlMkIwMDAw",
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "pubDate": "Tue, 15 Dec 2026 20:48:44 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-15-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLmNvcm5lbGwuZWR1JTJGc3RvcmllcyUyRjIwMjYlMkYxMSUyRmNvcm5lbGwtYm9ybi1kZXRlY3Rvci1zZWVzLWF0b21zLW5vdy1tYXJrZXQlN0NodHRwcyUzQSUyRiUyRm5ld3MuY29ybmVsbC5lZHUlMkZzdG9yaWVzJTJGMjAyNiUyRjExJTJGY29ybmVsbC1ib3JuLWRldGVjdG9yLXNlZXMtYXRvbXMtbm93LW1hcmtldCU3Q0Nvcm5lbGwtYm9ybiUyMGRldGVjdG9yJTIwdGhhdCUyMHNlZXMlMjBhdG9tcyUyMG5vdyUyMG9uJTIwdGhlJTIwbWFya2V0JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MTAzNTklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAxNSUyMERlYyUyMDIwMjYlMjAyMCUzQTM0JTNBNTYlMjAlMkIwMDAw",
+      "title": "Cornell-born detector that sees atoms now on the market",
+      "pubDate": "Tue, 15 Dec 2026 20:34:56 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-15-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmNvbW1hLmFpJTJGb3BlbnBpbG90MS4wJTJGJTdDaHR0cHMlM0ElMkYlMkZibG9nLmNvbW1hLmFpJTJGb3BlbnBpbG90MS4wJTJGJTdDT3BlblBpbG90JTIwMS4wJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MDkzNDglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAxNSUyMERlYyUyMDIwMjYlMjAxOSUzQTE0JTNBMzYlMjAlMkIwMDAw",
+      "title": "OpenPilot 1.0",
+      "pubDate": "Tue, 15 Dec 2026 19:14:36 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-15-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmdvb2dsZSUyRmlubm92YXRpb24tYW5kLWFpJTJGbW9kZWxzLWFuZC1yZXNlYXJjaCUyRmdvb2dsZS1kZWVwbWluZCUyRmx5cmlhLTQlMkYlN0NodHRwcyUzQSUyRiUyRmJsb2cuZ29vZ2xlJTJGaW5ub3ZhdGlvbi1hbmQtYWklMkZtb2RlbHMtYW5kLXJlc2VhcmNoJTJGZ29vZ2xlLWRlZXBtaW5kJTJGbHlyaWEtNCUyRiU3Q0x5cmlhJTIwNCUzQSUyMEV2b2x2aW5nJTIwbXVzaWMlMjBnZW5lcmF0aW9uJTIwaW50byUyMGNvLXByb2R1Y3Rpb24lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkwODgxNyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDE1JTIwRGVjJTIwMjAyNiUyMDE4JTNBMzYlM0EwOCUyMCUyQjAwMDA",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "pubDate": "Tue, 15 Dec 2026 18:36:08 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-15-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTA4MzI2JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTA4MzI2JTdDQXNrJTIwSE4lM0ElMjBBcmUlMjB5b3UlMjB1c2luZyUyMHlvdXIlMjBjby13b3JrZXJzJTIwdmliZWNvZGVkJTIwdG9vbHMlM0YlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkwODMyNiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDE1JTIwRGVjJTIwMjAyNiUyMDE4JTNBMDIlM0EwOSUyMCUyQjAwMDA",
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "pubDate": "Tue, 15 Dec 2026 18:02:09 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-15-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGcmZncGxrJTJGZmlibWFsbG9jJTdDaHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGcmZncGxrJTJGZmlibWFsbG9jJTdDRmlibWFsbG9jJTJDJTIwdGhlJTIwbmV3JTIwZmFzdGVzdCUyMGdlbmVyYWwtcHVycG9zZSUyMG1lbW9yeSUyMGFsbG9jYXRvciU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTA3Nzc5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMTUlMjBEZWMlMjAyMDI2JTIwMTclM0EyNiUzQTIzJTIwJTJCMDAwMA",
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "pubDate": "Tue, 15 Dec 2026 17:26:23 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-15-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkb2NzLmZseS5pbyUyRnNwcml0ZXMlMkZzcHJpdGVzLTIlMkZvdmVydmlldyU3Q2h0dHBzJTNBJTJGJTJGZG9jcy5mbHkuaW8lMkZzcHJpdGVzJTJGc3ByaXRlcy0yJTJGb3ZlcnZpZXclN0NTcHJpdGVzJTIwMiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTA2OTY5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMTUlMjBEZWMlMjAyMDI2JTIwMTYlM0EzMiUzQTUzJTIwJTJCMDAwMA",
+      "title": "Sprites 2",
+      "pubDate": "Tue, 15 Dec 2026 16:32:53 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-15-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZqbzMtbC5kZXYlMkZwb3N0cyUyRmNob25reS1zZGslMkYlN0NodHRwcyUzQSUyRiUyRmpvMy1sLmRldiUyRnBvc3RzJTJGY2hvbmt5LXNkayUyRiU3Q1RoZSUyMEFudGhyb3BpYyUyMGFuZCUyME9wZW5BSSUyMFNES3MlMjBibGV3JTIwdXAlMjBteSUyMEdvJTIwYmluYXJ5JTIwc2l6ZSUyMGJ5JTIwNzUlMjBNQiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTA2NzY3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMTUlMjBEZWMlMjAyMDI2JTIwMTYlM0ExOSUzQTI0JTIwJTJCMDAwMA",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "pubDate": "Tue, 15 Dec 2026 16:19:24 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-15-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGbG9zdGZubSUyRmhvdGQwZyU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRmxvc3Rmbm0lMkZob3RkMGclN0NSZXNlYXJjaGVyJTIwcmVsZWFzZXMlMjBpT1MlMjB6ZXJvLWRheSUyMGFmdGVyJTIwbm8lMjByZXNwb25zZSUyMGZyb20lMjBBcHBsZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTA2NTcxJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMTUlMjBEZWMlMjAyMDI2JTIwMTYlM0EwMyUzQTMyJTIwJTJCMDAwMA",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "pubDate": "Tue, 15 Dec 2026 16:03:32 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-15-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGdGVuZGVybG92ZSUyRnpydWJ5JTdDaHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGdGVuZGVybG92ZSUyRnpydWJ5JTdDWlJ1YnklM0ElMjBBJTIwUnVieSUyMEltcGxlbWVudGF0aW9uJTIwaW4lMjBaaWclN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkwNjE0OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDE1JTIwRGVjJTIwMjAyNiUyMDE1JTNBMzElM0EwNSUyMCUyQjAwMDA",
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "pubDate": "Tue, 15 Dec 2026 15:31:05 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-15-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGY2xlZXR0JTJGYW1kYSU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRmNsZWV0dCUyRmFtZGElN0NTaG93JTIwSE4lM0ElMjBBTURBJTIwJUUyJTgwJTkzJTIwUnVuJTIwQ1VEQSUyMEJpbmFyaWVzJTIwb24lMjBBTUQlMjBHUFVzJTIwV2l0aG91dCUyMFJPQ20lMjAoMTAlMjBNQiUyQyUyMFB1cmUlMjBSdXN0KSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTA2MDI2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMTUlMjBEZWMlMjAyMDI2JTIwMTUlM0EyMSUzQTUwJTIwJTJCMDAwMA",
+      "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+      "pubDate": "Tue, 15 Dec 2026 15:21:50 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-15-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTA1ODg2JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTA1ODg2JTdDU2hvdyUyMEhOJTNBJTIwRGVkYWx1cyUyME1hY2hpbmVzJTIwJUUyJTgwJTkzJTIwUHV0dGluZyUyMHRoZSUyMEUlMjBiYWNrJTIwaW4lMjBFQzIlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkwNTg4NiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDE1JTIwRGVjJTIwMjAyNiUyMDE1JTNBMTAlM0EzOSUyMCUyQjAwMDA",
+      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+      "pubDate": "Tue, 15 Dec 2026 15:10:39 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-15-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZpYW5iYXJiZXIuYmxvZyUyRjIwMjYlMkYxMSUyRjE4JTJGdGhpcy13ZWlnaHQtZG9lcy1ub3Qtc3Bhcmstam95JTJGJTdDaHR0cHMlM0ElMkYlMkZpYW5iYXJiZXIuYmxvZyUyRjIwMjYlMkYxMSUyRjE4JTJGdGhpcy13ZWlnaHQtZG9lcy1ub3Qtc3Bhcmstam95JTJGJTdDVGhpcyUyMHdlaWdodCUyMGRvZXMlMjBub3QlMjBzcGFyayUyMGpveSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTA1NjcyJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMTUlMjBEZWMlMjAyMDI2JTIwMTQlM0E1NCUzQTAyJTIwJTJCMDAwMA",
+      "title": "This weight does not spark joy",
+      "pubDate": "Tue, 15 Dec 2026 14:54:02 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-15-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnby5kZXYlMkZibG9nJTJGbGxtLWVyYSU3Q2h0dHBzJTNBJTJGJTJGZ28uZGV2JTJGYmxvZyUyRmxsbS1lcmElN0NHbyUyMENvbnRyaWJ1dGlvbnMlMjBpbiUyMHRoZSUyMExMTSUyMEVyYSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTA1NjY2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMTUlMjBEZWMlMjAyMDI2JTIwMTQlM0E1MyUzQTQ3JTIwJTJCMDAwMA",
+      "title": "Go Contributions in the LLM Era",
+      "pubDate": "Tue, 15 Dec 2026 14:53:47 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-15-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cub3BlbmN1bHR1cmUuY29tJTJGMjAyNiUyRjEyJTJGd2h5LXNjaWVudGlzdHMtY2FudC1yZWNyZWF0ZS10aGUtc291bmQtb2Ytc3RyYWRpdmFyaXVzLXZpb2xpbnMtdGhlLW15c3Rlcnktb2YtdGhlaXItaW5pbWl0YWJsZS1zb3VuZC5odG1sJTdDaHR0cHMlM0ElMkYlMkZ3d3cub3BlbmN1bHR1cmUuY29tJTJGMjAyNiUyRjEyJTJGd2h5LXNjaWVudGlzdHMtY2FudC1yZWNyZWF0ZS10aGUtc291bmQtb2Ytc3RyYWRpdmFyaXVzLXZpb2xpbnMtdGhlLW15c3Rlcnktb2YtdGhlaXItaW5pbWl0YWJsZS1zb3VuZC5odG1sJTdDV2h5JTIwc2NpZW50aXN0cyUyMGNhbid0JTIwcmVjcmVhdGUlMjB0aGUlMjBzb3VuZCUyMG9mJTIwU3RyYWRpdmFyaXVzJTIwdmlvbGlucyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTAxNzYwJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMTUlMjBEZWMlMjAyMDI2JTIwMDYlM0E1NCUzQTU0JTIwJTJCMDAwMA",
+      "title": "Why scientists can't recreate the sound of Stradivarius violins",
+      "pubDate": "Tue, 15 Dec 2026 06:54:54 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-15-0.json"
     }
   ]

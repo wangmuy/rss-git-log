@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-11",
     "newestItemDate": "2026-12-11",
-    "itemCount": 35,
-    "generatedAt": "2026-12-15T05:20:16.545Z"
+    "itemCount": 36,
+    "generatedAt": "2026-12-16T03:48:06.808Z"
   },
   "items": [
     {
@@ -216,6 +216,12 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZzc2xib2FyZC5jb20lMkZibG9nJTJGcDM4NC1jZXJ0aWZpY2F0ZXMtbGV0cy1lbmNyeXB0Lm1kJTJGJTdDaHR0cHMlM0ElMkYlMkZzc2xib2FyZC5jb20lMkZibG9nJTJGcDM4NC1jZXJ0aWZpY2F0ZXMtbGV0cy1lbmNyeXB0Lm1kJTJGJTdDSG93JTIwdG8lMjBnZXQlMjBQLTM4NCUyMGNlcnRpZmljYXRlcyUyMGZyb20lMjBMZXQncyUyMEVuY3J5cHQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDg1NDE3OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDExJTIwRGVjJTIwMjAyNiUyMDE1JTNBMTQlM0E0MCUyMCUyQjAwMDA",
       "title": "How to get P-384 certificates from Let's Encrypt",
       "pubDate": "Fri, 11 Dec 2026 15:14:40 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-11-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZpdnlsb2NhbGl6YXRpb24uY29tJTJGYXJ0aWNsZXMlMkZ3aHktZGV2cy1zaG91bGRudC1jb25jYXRlbmF0ZS10cmFuc2xhdGVkLXN0cmluZ3MlN0NodHRwcyUzQSUyRiUyRml2eWxvY2FsaXphdGlvbi5jb20lMkZhcnRpY2xlcyUyRndoeS1kZXZzLXNob3VsZG50LWNvbmNhdGVuYXRlLXRyYW5zbGF0ZWQtc3RyaW5ncyU3Q1doeSUyMGRldnMlMjBzaG91bGRuJ3QlMjBjb25jYXRlbmF0ZSUyMHRyYW5zbGF0ZWQlMjBzdHJpbmdzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4NTc0NjYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAxMSUyMERlYyUyMDIwMjYlMjAxOSUzQTAwJTNBMDUlMjAlMkIwMDAw",
+      "title": "Why devs shouldn't concatenate translated strings",
+      "pubDate": "Fri, 11 Dec 2026 19:00:05 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-11-0.json"
     }
   ]

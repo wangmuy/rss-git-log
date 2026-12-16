@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-13",
     "newestItemDate": "2026-12-13",
-    "itemCount": 28,
-    "generatedAt": "2026-12-15T05:20:16.545Z"
+    "itemCount": 31,
+    "generatedAt": "2026-12-16T03:48:06.808Z"
   },
   "items": [
     {
@@ -174,6 +174,24 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZmcHZzaW0uY29tJTJGaG93LXRvcyUyRmJldGFmbGlnaHQtaGlsJTdDaHR0cHMlM0ElMkYlMkZmcHZzaW0uY29tJTJGaG93LXRvcyUyRmJldGFmbGlnaHQtaGlsJTdDSElMJTIwdGhyb3VnaCUyMEhJRCUyMHdpdGglMjBzdWIlMjAxbXMlMjBsYXRlbmN5JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4NzMwNzMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAxMyUyMERlYyUyMDIwMjYlMjAwNSUzQTIwJTNBMjElMjAlMkIwMDAw",
       "title": "HIL through HID with sub 1ms latency",
       "pubDate": "Sun, 13 Dec 2026 05:20:21 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-13-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnYXJ5cm9iaW5zb24ubmV0JTJGMjAyNiUyRjEyJTJGMDklMkZnYXVzc2lhbi1wcmltZXMtYW5kLXRoZS1tb2F0LXByb2JsZW0lMkYlN0NodHRwcyUzQSUyRiUyRmdhcnlyb2JpbnNvbi5uZXQlMkYyMDI2JTJGMTIlMkYwOSUyRmdhdXNzaWFuLXByaW1lcy1hbmQtdGhlLW1vYXQtcHJvYmxlbSUyRiU3Q0klMjBmb3VuZCUyMGElMjBiaXJkJTIwaW4lMjBHYXVzc2lhbiUyMHByaW1lcyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODc3MTQzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMTMlMjBEZWMlMjAyMDI2JTIwMTQlM0E1NyUzQTU2JTIwJTJCMDAwMA",
+      "title": "I found a bird in Gaussian primes",
+      "pubDate": "Sun, 13 Dec 2026 14:57:56 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-13-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmx4ODYyLmNvbSUyRmJsb2clMkYyMDI0LTA1LTEzLXJldmVyc2UtZW5naW5lZXJpbmctYS1tb3VzZSUyRiU3Q2h0dHBzJTNBJTJGJTJGYmxvZy5seDg2Mi5jb20lMkZibG9nJTJGMjAyNC0wNS0xMy1yZXZlcnNlLWVuZ2luZWVyaW5nLWEtbW91c2UlMkYlN0NSZXZlcnNlJTIwRW5naW5lZXJpbmclMjBhbiUyMFVTQiUyMG1vdXNlJTIwKDIwMjQpJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA4NzM1MzQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAxMyUyMERlYyUyMDIwMjYlMjAwNyUzQTA5JTNBNDAlMjAlMkIwMDAw",
+      "title": "Reverse Engineering an USB mouse (2024)",
+      "pubDate": "Sun, 13 Dec 2026 07:09:40 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-13-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubnl0aW1lcy5jb20lMkYyMDI2JTJGMTIlMkYxMCUyRnVzJTJGb3dsLWF0dGFja3MtYnJvb2tsaW5lLW1hc3NhY2h1c2V0dHMuaHRtbCU3Q2h0dHBzJTNBJTJGJTJGd3d3Lm55dGltZXMuY29tJTJGMjAyNiUyRjEyJTJGMTAlMkZ1cyUyRm93bC1hdHRhY2tzLWJyb29rbGluZS1tYXNzYWNodXNldHRzLmh0bWwlN0NPd2wlMjBhdHRhY2tzJTIwcGVyc2lzdCUyMG91dHNpZGUlMjBCb3N0b24lMkMlMjBkZXNwaXRlJTIwY2FwdHVyZSUyMG9mJTIwdG9wJTIwc3VzcGVjdCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODcyMDM1JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMTMlMjBEZWMlMjAyMDI2JTIwMDElM0E1MyUzQTIxJTIwJTJCMDAwMA",
+      "title": "Owl attacks persist outside Boston, despite capture of top suspect",
+      "pubDate": "Sun, 13 Dec 2026 01:53:21 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-13-0.json"
     }
   ]

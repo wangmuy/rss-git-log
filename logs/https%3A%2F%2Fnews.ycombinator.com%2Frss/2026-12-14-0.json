@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-14",
     "newestItemDate": "2026-12-14",
-    "itemCount": 29,
-    "generatedAt": "2026-12-15T05:20:16.545Z"
+    "itemCount": 30,
+    "generatedAt": "2026-12-16T03:48:06.807Z"
   },
   "items": [
     {
@@ -180,6 +180,12 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZhcGktZG9jcy5kZWVwc2Vlay5jb20lMkZ6aC1jbiUyRnVwZGF0ZXMlMkYlN0NodHRwcyUzQSUyRiUyRmFwaS1kb2NzLmRlZXBzZWVrLmNvbSUyRnpoLWNuJTJGdXBkYXRlcyUyRiU3Q0RlZXBTZWVrLXY0LjEtRmxhc2gtMTIxNCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwODg5MDEzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMTQlMjBEZWMlMjAyMDI2JTIwMTIlM0E0MCUzQTE3JTIwJTJCMDAwMA",
       "title": "DeepSeek-v4.1-Flash-1214",
       "pubDate": "Mon, 14 Dec 2026 12:40:17 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkaHJ1dmFodWphLm1lJTJGcG9zdHMlMkZweXRob24tZnVuY3Rpb24taW5zcGVjdGlvbiUyRiU3Q2h0dHBzJTNBJTJGJTJGZGhydXZhaHVqYS5tZSUyRnBvc3RzJTJGcHl0aG9uLWZ1bmN0aW9uLWluc3BlY3Rpb24lMkYlN0NVbmRlcnN0YW5kaW5nJTIwdGhlJTIwbGltaXRzJTIwb2YlMjBQeXRob24lMjBmdW5jdGlvbiUyMGluc3BlY3Rpb24lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDg4OTY3MyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDE0JTIwRGVjJTIwMjAyNiUyMDEzJTNBMzIlM0EwMiUyMCUyQjAwMDA",
+      "title": "Understanding the limits of Python function inspection",
+      "pubDate": "Mon, 14 Dec 2026 13:32:02 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-14-0.json"
     }
   ]
