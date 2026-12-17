@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-16",
     "newestItemDate": "2026-12-16",
-    "itemCount": 43,
-    "generatedAt": "2026-12-17T06:06:23.269Z"
+    "itemCount": 48,
+    "generatedAt": "2026-12-17T20:38:39.238Z"
   },
   "items": [
     {
@@ -264,6 +264,36 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZzZWJhc3RpYW4uaW8lMkZibG9nJTJGdHJhY2tpbmctaW9zLXN0b3JhZ2Utc3lzdGVtLWRhdGElN0NodHRwcyUzQSUyRiUyRnNlYmFzdGlhbi5pbyUyRmJsb2clMkZ0cmFja2luZy1pb3Mtc3RvcmFnZS1zeXN0ZW0tZGF0YSU3Q1doYXQncyUyMHVzaW5nJTIwYWxsJTIwbXklMjBTeXN0ZW0lMjBEYXRhJTIwb24lMjBpT1MlM0YlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkyMTQ5OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDE2JTIwRGVjJTIwMjAyNiUyMDE2JTNBMDAlM0ExMCUyMCUyQjAwMDA",
       "title": "What's using all my System Data on iOS?",
       "pubDate": "Wed, 16 Dec 2026 16:00:10 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubXBpYy5kZSUyRjYxMzI2OTUlMkZzdXBlcmNvbmR1Y3Rpdml0eS1pbi1oaWdoLXByZXNzdXJlLWh5ZHJpZGVzJTdDaHR0cHMlM0ElMkYlMkZ3d3cubXBpYy5kZSUyRjYxMzI2OTUlMkZzdXBlcmNvbmR1Y3Rpdml0eS1pbi1oaWdoLXByZXNzdXJlLWh5ZHJpZGVzJTdDU3VwZXJjb25kdWN0aXZpdHklMjBpbiUyMGhpZ2gtcHJlc3N1cmUlMjBoeWRyaWRlcyUyMGNvbmZpcm1lZCUyMG5lYXIlMjB0aGUlMjBpY2UlMjBwb2ludCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTI3OTExJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMTYlMjBEZWMlMjAyMDI2JTIwMjMlM0EzNiUzQTQ1JTIwJTJCMDAwMA",
+      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+      "pubDate": "Wed, 16 Dec 2026 23:36:45 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZoZXhhZ29ubWF0aC5vcmclMkYyNjEyLjAzMDQ4djElN0NodHRwcyUzQSUyRiUyRmhleGFnb25tYXRoLm9yZyUyRjI2MTIuMDMwNDh2MSU3Q0VsbGlwdGljJTIwQ3VydmUlMjBEaXNjcmV0ZSUyMExvZ3MlMjBpbiUyMEwlNUIxJTJGMiUyQyUyMDMuNCUzRCUzRTIlNUQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkyNjc1OSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDE2JTIwRGVjJTIwMjAyNiUyMDIxJTNBNTMlM0ExOCUyMCUyQjAwMDA",
+      "title": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
+      "pubDate": "Wed, 16 Dec 2026 21:53:18 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZoZWFsZXljb2Rlcy5jb20lMkZldm9sdmluZy1hLWNvZGluZy1mb250LWZvci1hc3RpZ21hdGlzbSU3Q2h0dHBzJTNBJTJGJTJGaGVhbGV5Y29kZXMuY29tJTJGZXZvbHZpbmctYS1jb2RpbmctZm9udC1mb3ItYXN0aWdtYXRpc20lN0NFdm9sdmluZyUyMGElMjBDb2RpbmclMjBGb250JTIwZm9yJTIwQXN0aWdtYXRpc20lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkyNjA5MyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDE2JTIwRGVjJTIwMjAyNiUyMDIxJTNBMDMlM0ExMSUyMCUyQjAwMDA",
+      "title": "Evolving a Coding Font for Astigmatism",
+      "pubDate": "Wed, 16 Dec 2026 21:03:11 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjYWJyaW5oYS5lbmdpbmVlcmluZyUyRndyaXRpbmclMkZ3aHktaXMteW91dHViZS1idWZmZXJpbmclMkYlN0NodHRwcyUzQSUyRiUyRmNhYnJpbmhhLmVuZ2luZWVyaW5nJTJGd3JpdGluZyUyRndoeS1pcy15b3V0dWJlLWJ1ZmZlcmluZyUyRiU3Q1doeSUyMGlzJTIwWW91VHViZSUyMGJ1ZmZlcmluZyUyMG9uJTIwbXklMjAyJTIwR2JwcyUyMGZpYmVyJTNGJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MjUzMjclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAxNiUyMERlYyUyMDIwMjYlMjAyMCUzQTA5JTNBMDAlMjAlMkIwMDAw",
+      "title": "Why is YouTube buffering on my 2 Gbps fiber?",
+      "pubDate": "Wed, 16 Dec 2026 20:09:00 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ4a2NkLmNvbSUyRjMzMzglMkYlN0NodHRwcyUzQSUyRiUyRnhrY2QuY29tJTJGMzMzOCUyRiU3Q0ludGVybmV0JTIwRnJpZW5kcyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTI0MTIxJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMTYlMjBEZWMlMjAyMDI2JTIwMTglM0E1MyUzQTQ3JTIwJTJCMDAwMA",
+      "title": "Internet Friends",
+      "pubDate": "Wed, 16 Dec 2026 18:53:47 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
     }
   ]

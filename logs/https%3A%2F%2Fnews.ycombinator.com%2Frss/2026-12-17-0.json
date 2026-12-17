@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-17",
     "newestItemDate": "2026-12-17",
-    "itemCount": 13,
-    "generatedAt": "2026-12-17T15:12:32.875Z"
+    "itemCount": 34,
+    "generatedAt": "2026-12-17T20:38:39.237Z"
   },
   "items": [
     {
@@ -84,6 +84,132 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZkZXZibG9ncy5taWNyb3NvZnQuY29tJTJGb2xkbmV3dGhpbmclMkYyMDI2MTIxNS0wMCUyRiUzRnAlM0QxMTI5NTIlMkYlN0NodHRwcyUzQSUyRiUyRmRldmJsb2dzLm1pY3Jvc29mdC5jb20lMkZvbGRuZXd0aGluZyUyRjIwMjYxMjE1LTAwJTJGJTNGcCUzRDExMjk1MiUyNTJGJTdDVGhlJTIwY2FzZSUyMG9mJTIwdGhlJTIwYnVnJTIwdGhhdCUyMGNhdXNlZCUyMG5ldHdvcmslMjBjYXJkcyUyMHRvJTIwY2F0Y2glMjBmaXJlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MzI2OTglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAxNyUyMERlYyUyMDIwMjYlMjAwOCUzQTI1JTNBNDklMjAlMkIwMDAw",
       "title": "The case of the bug that caused network cards to catch fire",
       "pubDate": "Thu, 17 Dec 2026 08:25:49 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtb2pvbGFuZy5vcmclMkZyZWxlYXNlcyUyRnYxLjMuMCUyRiU3Q2h0dHBzJTNBJTJGJTJGbW9qb2xhbmcub3JnJTJGcmVsZWFzZXMlMkZ2MS4zLjAlMkYlN0NNb2pvJTIwdjEuMy4wJTIwUmVsZWFzZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTQwNzg2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMTclMjBEZWMlMjAyMDI2JTIwMTklM0EwMiUzQTMxJTIwJTJCMDAwMA",
+      "title": "Mojo v1.3.0 Release",
+      "pubDate": "Thu, 17 Dec 2026 19:02:31 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtaXN0cmFsLmFpJTJGbmV3cyUyRm1pc3RyYWwtNSUyRiU3Q2h0dHBzJTNBJTJGJTJGbWlzdHJhbC5haSUyRm5ld3MlMkZtaXN0cmFsLTUlMkYlN0NNaXN0cmFsJTIwNSUyME5hbm8lMjBhbmQlMjBGbGFzaCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTQwMzI1JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMTclMjBEZWMlMjAyMDI2JTIwMTglM0EzMyUzQTU3JTIwJTJCMDAwMA",
+      "title": "Mistral 5 Nano and Flash",
+      "pubDate": "Thu, 17 Dec 2026 18:33:57 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTM5Njc4JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTM5Njc4JTdDQXNrJTIwSE4lM0ElMjBIb3clMjBzaG91bGQlMjBJJTIwc2VjdXJlbHklMjBzaHJlZCUyMGRvY3VtZW50cyUyMG5vdyUzRiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTM5Njc4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMTclMjBEZWMlMjAyMDI2JTIwMTclM0E1OCUzQTExJTIwJTJCMDAwMA",
+      "title": "Ask HN: How should I securely shred documents now?",
+      "pubDate": "Thu, 17 Dec 2026 17:58:11 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cudGVycmEuc2VjdXJpdHklMkZibG9nJTJGMWxlYWstMXBhc3N3b3JkLWF1dG9maWxsLWxlYWslN0NodHRwcyUzQSUyRiUyRnd3dy50ZXJyYS5zZWN1cml0eSUyRmJsb2clMkYxbGVhay0xcGFzc3dvcmQtYXV0b2ZpbGwtbGVhayU3QzFQYXNzd29yZCUyMGF1dG9maWxsJTIwbGVha2VkJTIwbmFtZSUyQyUyMGVtYWlsJTIwYW5kJTIwcGFydGlhbCUyMGNhcmQlMjBudW1iZXJzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5Mzk0MzklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAxNyUyMERlYyUyMDIwMjYlMjAxNyUzQTQzJTNBNDIlMjAlMkIwMDAw",
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "pubDate": "Thu, 17 Dec 2026 17:43:42 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnby5kZXYlMkZkb2MlMkZnbzEuMjglN0NodHRwcyUzQSUyRiUyRmdvLmRldiUyRmRvYyUyRmdvMS4yOCU3Q0dvJTIwMS4yOCUyMFJlbGVhc2UlMjBDYW5kaWRhdGUlMjBpcyUyMHJlbGVhc2VkJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5Mzg4OTclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAxNyUyMERlYyUyMDIwMjYlMjAxNyUzQTA4JTNBMTglMjAlMkIwMDAw",
+      "title": "Go 1.28 Release Candidate is released",
+      "pubDate": "Thu, 17 Dec 2026 17:08:18 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYW50aHJvcGljLmNvbSUyRmNvbmplY3R1cmVzJTdDaHR0cHMlM0ElMkYlMkZ3d3cuYW50aHJvcGljLmNvbSUyRmNvbmplY3R1cmVzJTdDQ2xhdWRlJTIwQ29uamVjdHVyZXMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkzODg2OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDE3JTIwRGVjJTIwMjAyNiUyMDE3JTNBMDUlM0EzNCUyMCUyQjAwMDA",
+      "title": "Claude Conjectures",
+      "pubDate": "Thu, 17 Dec 2026 17:05:34 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0YXNrbGV0LmFpJTJGY2FyZWVycyUyRmN1c3RvbWVyLXN1Y2Nlc3MtZW5naW5lZXIlN0NodHRwcyUzQSUyRiUyRnRhc2tsZXQuYWklMkZjYXJlZXJzJTJGY3VzdG9tZXItc3VjY2Vzcy1lbmdpbmVlciU3Q1Rhc2tsZXQlMjAoWUMlMjBQMjYpJTIwSXMlMjBIaXJpbmclMjBmb3IlMjBDdXN0b21lciUyMFN1Y2Nlc3MlMjBpbiUyMFNGJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5Mzg3ODYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAxNyUyMERlYyUyMDIwMjYlMjAxNyUzQTAwJTNBMTQlMjAlMkIwMDAw",
+      "title": "Tasklet (YC P26) Is Hiring for Customer Success in SF",
+      "pubDate": "Thu, 17 Dec 2026 17:00:14 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGUmVtaUZNJTJGVVNCLUxpREFSLVZMNTNMOSU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRlJlbWlGTSUyRlVTQi1MaURBUi1WTDUzTDklN0NVU0IlMjBMaWRhciU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTM3MDI3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMTclMjBEZWMlMjAyMDI2JTIwMTUlM0ExNyUzQTI1JTIwJTJCMDAwMA",
+      "title": "USB Lidar",
+      "pubDate": "Thu, 17 Dec 2026 15:17:25 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuaW1wdWxzZWxhYnMuYWklMkYlN0NodHRwcyUzQSUyRiUyRnd3dy5pbXB1bHNlbGFicy5haSUyRiU3Q1Nob3clMjBITiUzQSUyMFdlJTIwYnVpbHQlMjBhbiUyME1MJTIwZW5naW5lZXIlMjBhZ2VudCUyMHRoYXQlMjB0b3BwZWQlMjBPcGVuQUkncyUyME1MRS1iZW5jaCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTM2ODY5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMTclMjBEZWMlMjAyMDI2JTIwMTUlM0EwOCUzQTA1JTIwJTJCMDAwMA",
+      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "pubDate": "Thu, 17 Dec 2026 15:08:05 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZvcGVuY29kZS5haSUyRmNoYW5nZWxvZyUyRnYyLjYuMCU3Q2h0dHBzJTNBJTJGJTJGb3BlbmNvZGUuYWklMkZjaGFuZ2Vsb2clMkZ2Mi42LjAlN0NHb29kYnllJTIwRWxlY3Ryb24lM0ElMjBOYXRpdmUlMjBkZXNrdG9wJTIwYW5kJTIwd2ViJTIwb24lMjBSdW5lJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MzY3NTMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAxNyUyMERlYyUyMDIwMjYlMjAxNSUzQTAxJTNBMDYlMjAlMkIwMDAw",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "pubDate": "Thu, 17 Dec 2026 15:01:06 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZvcGVuaWkuZ3MlMkYlN0NodHRwcyUzQSUyRiUyRm9wZW5paS5ncyUyRiU3Q1Nob3clMjBITiUzQSUyMDk5JTI1JTIwY29tcGF0aWJsZSUyME1JVC1saWNlbnNlZCUyMGNsZWFucm9vbSUyMGltcGxlbWVudGF0aW9uJTIwb2YlMjBBcHBsZSUyMElJZSUyMFJPTSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTM2Mjg5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMTclMjBEZWMlMjAyMDI2JTIwMTQlM0EzMSUzQTE2JTIwJTJCMDAwMA",
+      "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+      "pubDate": "Thu, 17 Dec 2026 14:31:16 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTM2MTc3JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTM2MTc3JTdDQXNrJTIwSE4lM0ElMjBHb29nbGUlMjBkaXNhYmxlZCUyMG15JTIwY29tcGFueSdzJTIwYmlsbGluZyUyMG1haWwlMjBvdXQlMjBvZiUyMHRoZSUyMGJsdWUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkzNjE3NyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDE3JTIwRGVjJTIwMjAyNiUyMDE0JTNBMjQlM0E0MSUyMCUyQjAwMDA",
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "pubDate": "Thu, 17 Dec 2026 14:24:41 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYnhmb3VuZHJ5LmNvbSUyRmJ4M2QlMkYlN0NodHRwcyUzQSUyRiUyRnd3dy5ieGZvdW5kcnkuY29tJTJGYngzZCUyRiU3Q0JYM0QlMjBFbmdpbmUlMjBmb3IlMjBORVMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkzNTkxMyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDE3JTIwRGVjJTIwMjAyNiUyMDE0JTNBMDUlM0EzOSUyMCUyQjAwMDA",
+      "title": "BX3D Engine for NES",
+      "pubDate": "Thu, 17 Dec 2026 14:05:39 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYmJjLmNvLnVrJTJGbmV3cyUyRmxpdmUlMkZjNm40ZThnZDc3eXJ0JTdDaHR0cHMlM0ElMkYlMkZ3d3cuYmJjLmNvLnVrJTJGbmV3cyUyRmxpdmUlMkZjNm40ZThnZDc3eXJ0JTdDVUslMjBIb3VzZSUyMG9mJTIwTG9yZHMlMjB0byUyMGJlJTIwcmVwbGFjZWQlMjB3aXRoJTIwZWxlY3RlZCUyMFNlbmF0ZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTM0NjE0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMTclMjBEZWMlMjAyMDI2JTIwMTIlM0ExMiUzQTAxJTIwJTJCMDAwMA",
+      "title": "UK House of Lords to be replaced with elected Senate",
+      "pubDate": "Thu, 17 Dec 2026 12:12:01 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuZnQuY29tJTJGY29udGVudCUyRjdlYzcxNWUwLWUxZjMtNDJkNC04OWQxLWQ1ZWU5ZjYzYmFhMCU3Q2h0dHBzJTNBJTJGJTJGd3d3LmZ0LmNvbSUyRmNvbnRlbnQlMkY3ZWM3MTVlMC1lMWYzLTQyZDQtODlkMS1kNWVlOWY2M2JhYTAlN0NTZXJnZXklMjBCcmluJ3MlMjByZW1ha2luZyUyMG9mJTIwR29vZ2xlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MzMyMTQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAxNyUyMERlYyUyMDIwMjYlMjAwOSUzQTMwJTNBMDElMjAlMkIwMDAw",
+      "title": "Sergey Brin's remaking of Google",
+      "pubDate": "Thu, 17 Dec 2026 09:30:01 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTMzMTA3JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTMzMTA3JTdDVGVsbCUyMEhOJTNBJTIwT3B1czUuNSUyMHNhZmVndWFyZHMlMjB0cmlnZ2VyJTIwd2hlbiUyMGFza2luZyUyMGFib3V0JTIwSHVhd2VpJTIwR1BVJTJDJTIwbG9jYWwlMjBtb2RlbHMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkzMzEwNyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDE3JTIwRGVjJTIwMjAyNiUyMDA5JTNBMTglM0ExMiUyMCUyQjAwMDA",
+      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+      "pubDate": "Thu, 17 Dec 2026 09:18:12 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubm9haHBpbmlvbi5ibG9nJTJGcCUyRmJ1bWJpdGlvbiU3Q2h0dHBzJTNBJTJGJTJGd3d3Lm5vYWhwaW5pb24uYmxvZyUyRnAlMkZidW1iaXRpb24lN0NCdW1iaXRpb24lMjAlRTIlODAlOTMlMjBBbiUyMGFsdGVybmF0aXZlJTIwcm91dGUlMjB0byUyMHN1Y2Nlc3MlMjBpbiUyMGxpZmUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkzMjE1MiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDE3JTIwRGVjJTIwMjAyNiUyMDA3JTNBMjElM0EwMiUyMCUyQjAwMDA",
+      "title": "Bumbition – An alternative route to success in life",
+      "pubDate": "Thu, 17 Dec 2026 07:21:02 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuc3RhbmRpbmdwYWQub3JnJTJGcG9zdHMlMkYyMDI2JTJGMTIlMkZyZWZsZWN0aW9ucy1vbi14a2NkLXMtaW50ZXJuZXQtZnJpZW5kcyUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LnN0YW5kaW5ncGFkLm9yZyUyRnBvc3RzJTJGMjAyNiUyRjEyJTJGcmVmbGVjdGlvbnMtb24teGtjZC1zLWludGVybmV0LWZyaWVuZHMlMkYlN0NSZWZsZWN0aW9ucyUyMG9uJTIweGtjZCdzJTIwJUUyJTgwJTlDSW50ZXJuZXQlMjBGcmllbmRzJUUyJTgwJTlEJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MzEzNzQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAxNyUyMERlYyUyMDIwMjYlMjAwNSUzQTU1JTNBMjclMjAlMkIwMDAw",
+      "title": "Reflections on xkcd's “Internet Friends”",
+      "pubDate": "Thu, 17 Dec 2026 05:55:27 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjaGl0dGVyLjI1Ni5maSUyRiU3Q2h0dHBzJTNBJTJGJTJGY2hpdHRlci4yNTYuZmklMkYlN0NDaGl0dGVyJTNBJTIwTWVzc2FnZXMlMjBvdmVyJTIwU291bmQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkzMTI5NSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDE3JTIwRGVjJTIwMjAyNiUyMDA1JTNBNDYlM0EzNiUyMCUyQjAwMDA",
+      "title": "Chitter: Messages over Sound",
+      "pubDate": "Thu, 17 Dec 2026 05:46:36 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0aGlqcy5uZXQlMkZwb3N0cyUyRmVwc3RlaW4tZmlsZXMtdW5zaHJlZGRlZCU3Q2h0dHBzJTNBJTJGJTJGdGhpanMubmV0JTJGcG9zdHMlMkZlcHN0ZWluLWZpbGVzLXVuc2hyZWRkZWQlN0NVbnNocmVkZGluZyUyMHRoZSUyMEVwc3RlaW4lMjBGaWxlcyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTMwODE3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMTclMjBEZWMlMjAyMDI2JTIwMDQlM0E0NCUzQTA3JTIwJTJCMDAwMA",
+      "title": "Unshredding the Epstein Files",
+      "pubDate": "Thu, 17 Dec 2026 04:44:07 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuc2Vyb3VuZHRhYmxlLmNvbSUyRmdvb2dsZS1zZWFyY2gtbG9naW4tMzAtcmVzdWx0cy00Mjc4My5odG1sJTdDaHR0cHMlM0ElMkYlMkZ3d3cuc2Vyb3VuZHRhYmxlLmNvbSUyRmdvb2dsZS1zZWFyY2gtbG9naW4tMzAtcmVzdWx0cy00Mjc4My5odG1sJTdDR29vZ2xlJTIwU2VhcmNoJTIwbm93JTIwZm9yY2luZyUyMGxvZ2luJTIwYWZ0ZXIlMjAzMCUyMHJlc3VsdHMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkyODM2MCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDE3JTIwRGVjJTIwMjAyNiUyMDAwJTNBMTclM0E0MCUyMCUyQjAwMDA",
+      "title": "Google Search now forcing login after 30 results",
+      "pubDate": "Thu, 17 Dec 2026 00:17:40 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
     }
   ]
