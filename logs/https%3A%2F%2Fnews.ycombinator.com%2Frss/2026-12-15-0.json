@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-15",
     "newestItemDate": "2026-12-15",
-    "itemCount": 25,
-    "generatedAt": "2026-12-17T06:06:23.269Z"
+    "itemCount": 28,
+    "generatedAt": "2026-12-17T15:12:32.875Z"
   },
   "items": [
     {
@@ -155,6 +155,24 @@
     {
       "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuZnJlZWJzZC5vcmclMkZyZWxlYXNlcyUyRjE1LjJSJTJGcmVsbm90ZXMlMkYlN0NodHRwcyUzQSUyRiUyRnd3dy5mcmVlYnNkLm9yZyUyRnJlbGVhc2VzJTJGMTUuMlIlMkZyZWxub3RlcyUyRiU3Q0ZyZWVCU0QlMjAxNS4yJTIwUmVsZWFzZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTAwOTAyJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMTUlMjBEZWMlMjAyMDI2JTIwMDQlM0EyMCUzQTQ4JTIwJTJCMDAwMA",
       "title": "FreeBSD 15.2 Release",
+      "pubDate": "Tue, 15 Dec 2026 04:20:48 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-15-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ1cGNvZGVyLmNvbSUyRjIzJTJGdGhlLW9sZGVzdC1kaWdpdGFsLXNpZ25hdHVyZSUyRiU3Q2h0dHBzJTNBJTJGJTJGdXBjb2Rlci5jb20lMkYyMyUyRnRoZS1vbGRlc3QtZGlnaXRhbC1zaWduYXR1cmUlMkYlN0NUaGUlMjBPbGRlc3QlMjBEaWdpdGFsJTIwU2lnbmF0dXJlJTIwKEhhc2gtYmFzZWQlMjBzaWduYXR1cmVzJTJDJTIwcGFydCUyMDEpJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MDQ5NzUlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAxNSUyMERlYyUyMDIwMjYlMjAxNCUzQTAxJTNBNTYlMjAlMkIwMDAw",
+      "title": "The Oldest Digital Signature (Hash-based signatures, part 1)",
+      "pubDate": "Tue, 15 Dec 2026 14:01:56 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-15-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZwbHVzLm1hdGhzLm9yZyUyRnRvcG9sb2d5LW11c2ljLW0tYml1cy1zdHJpcCU3Q2h0dHBzJTNBJTJGJTJGcGx1cy5tYXRocy5vcmclMkZ0b3BvbG9neS1tdXNpYy1tLWJpdXMtc3RyaXAlN0NCYWNoJTIwYW5kJTIwdGhlJTIwTXVzaWNhbCUyME0lQzMlQjZiaXVzJTIwU3RyaXAlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkwMTgxMSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDE1JTIwRGVjJTIwMjAyNiUyMDA3JTNBMDElM0E1MCUyMCUyQjAwMDA",
+      "title": "Bach and the Musical Möbius Strip",
+      "pubDate": "Tue, 15 Dec 2026 07:01:50 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-15-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuZnJlZWJzZC5vcmclMkZyZWxlYXNlcyUyRjE1LjJSJTJGcmVsbm90ZXMlMkYlN0NodHRwcyUzQSUyRiUyRnd3dy5mcmVlYnNkLm9yZyUyRnJlbGVhc2VzJTJGMTUuMlIlMkZyZWxub3RlcyUyRiU3Q0ZyZWVCU0QlMjAxNS4yJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MDA5MDIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAxNSUyMERlYyUyMDIwMjYlMjAwNCUzQTIwJTNBNDglMjAlMkIwMDAw",
+      "title": "FreeBSD 15.2",
       "pubDate": "Tue, 15 Dec 2026 04:20:48 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-15-0.json"
     }
