@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-16",
     "newestItemDate": "2026-12-16",
-    "itemCount": 28,
-    "generatedAt": "2026-12-16T19:00:12.492Z"
+    "itemCount": 43,
+    "generatedAt": "2026-12-17T06:06:23.269Z"
   },
   "items": [
     {
@@ -174,6 +174,96 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGa3pvYWNuJTJGbWF0aCUyRnRyZWUlMkZtYWluJTJGcHJlcHJpbnRzJTJGRWxsaXB0aWMtQ3VydmUtRGlzY3JldGUtTG9nYXJpdGhtcy1pbi1MLWhhbGYtVGltZS1EZWNlbWJlci0xNi0yMDI2JTdDaHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGa3pvYWNuJTJGbWF0aCUyRnRyZWUlMkZtYWluJTJGcHJlcHJpbnRzJTJGRWxsaXB0aWMtQ3VydmUtRGlzY3JldGUtTG9nYXJpdGhtcy1pbi1MLWhhbGYtVGltZS1EZWNlbWJlci0xNi0yMDI2JTdDRWxsaXB0aWMlMjBDdXJ2ZSUyMERpc2NyZXRlJTIwTG9nYXJpdGhtcyUyMGluJTIwTCU1QjElMkYyJTVEJTIwVGltZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTE0NTk0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMTYlMjBEZWMlMjAyMDI2JTIwMDMlM0E0OCUzQTI0JTIwJTJCMDAwMA",
       "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
       "pubDate": "Wed, 16 Dec 2026 03:48:24 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuY29sb3JhZG8uZWR1JTJGdG9kYXklMkYyMDI2JTJGMTIlMkYxNSUyRmN1LXNjaWVudGlzdHMtZGlzY292ZXItZmlyc3QtbmV3LWxhbmQtbWFtbWFsLXVzLTgtZGVjYWRlcyU3Q2h0dHBzJTNBJTJGJTJGd3d3LmNvbG9yYWRvLmVkdSUyRnRvZGF5JTJGMjAyNiUyRjEyJTJGMTUlMkZjdS1zY2llbnRpc3RzLWRpc2NvdmVyLWZpcnN0LW5ldy1sYW5kLW1hbW1hbC11cy04LWRlY2FkZXMlN0NDVSUyMHNjaWVudGlzdHMlMjBkaXNjb3ZlciUyMGZpcnN0JTIwbmV3JTIwbGFuZCUyMG1hbW1hbCUyMGZyb20lMjB0aGUlMjBVUyUyMGluJTIwOCUyMGRlY2FkZXMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkyNzk4NyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDE2JTIwRGVjJTIwMjAyNiUyMDIzJTNBNDUlM0EzNiUyMCUyQjAwMDA",
+      "title": "CU scientists discover first new land mammal from the US in 8 decades",
+      "pubDate": "Wed, 16 Dec 2026 23:45:36 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTI3OTgwJTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTI3OTgwJTdDVGVsbCUyMEhOJTNBJTIwQ2FuYWRhJTIwanVzdCUyMHBhc3NlZCUyMHByaXZhY3ktZGVzdHJveWluZyUyMEJpbGwlMjBDLTIyJTJDJTIwY29tcGFuaWVzJTIwYXJlJTIwbGVhdmluZyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTI3OTgwJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMTYlMjBEZWMlMjAyMDI2JTIwMjMlM0E0NCUzQTQ2JTIwJTJCMDAwMA",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "pubDate": "Wed, 16 Dec 2026 23:44:46 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTI3ODE0JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTI3ODE0JTdDSSUyMGRvbid0JTIwd2FudCUyMHlvdXIlMjBnb2RkYW1uJTIwQ2xhdWRlJTIwb3V0cHV0JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5Mjc4MTQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAxNiUyMERlYyUyMDIwMjYlMjAyMyUzQTI4JTNBNDAlMjAlMkIwMDAw",
+      "title": "I don't want your goddamn Claude output",
+      "pubDate": "Wed, 16 Dec 2026 23:28:40 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3aXNkb210YWJsZS5haSUyRiU3Q2h0dHBzJTNBJTJGJTJGd2lzZG9tdGFibGUuYWklMkYlN0NTaG93JTIwSE4lM0ElMjBJJ20lMjA4MCUyMGFuZCUyMGJ1aWx0JTIwYSUyMHdpc2RvbSUyMHBsYXlncm91bmQlMjB3aXRoJTIwQUklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkyNzU2MCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDE2JTIwRGVjJTIwMjAyNiUyMDIzJTNBMDIlM0EyNSUyMCUyQjAwMDA",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "pubDate": "Wed, 16 Dec 2026 23:02:25 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3aW5kc2NyaWJlLmNvbSUyRmJsb2clMkZ3aW5kc2NyaWJlLWlzLWxlYXZpbmctY2FuYWRhJTJGJTdDaHR0cHMlM0ElMkYlMkZ3aW5kc2NyaWJlLmNvbSUyRmJsb2clMkZ3aW5kc2NyaWJlLWlzLWxlYXZpbmctY2FuYWRhJTJGJTdDV2luZHNjcmliZSUyMElzJTIwTGVhdmluZyUyMENhbmFkYSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTI2OTMxJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMTYlMjBEZWMlMjAyMDI2JTIwMjIlM0EwNSUzQTQ4JTIwJTJCMDAwMA",
+      "title": "Windscribe Is Leaving Canada",
+      "pubDate": "Wed, 16 Dec 2026 22:05:48 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkZXYubWV0YS5haSUyRm1vZGVscyUyRm11c2UtZW1iZXIlN0NodHRwcyUzQSUyRiUyRmRldi5tZXRhLmFpJTJGbW9kZWxzJTJGbXVzZS1lbWJlciU3Q011c2UlMjBFbWJlciUyMDEuMSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTI1NjQ4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMTYlMjBEZWMlMjAyMDI2JTIwMjAlM0EzMSUzQTUzJTIwJTJCMDAwMA",
+      "title": "Muse Ember 1.1",
+      "pubDate": "Wed, 16 Dec 2026 20:31:53 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmdvb2dsZSUyRmlubm92YXRpb24tYW5kLWFpJTJGbW9kZWxzLWFuZC1yZXNlYXJjaCUyRmdlbWluaS1tb2RlbHMlMkZnZW1pbmktbGl2ZS1kdXBsZXgtMSUyRiU3Q2h0dHBzJTNBJTJGJTJGYmxvZy5nb29nbGUlMkZpbm5vdmF0aW9uLWFuZC1haSUyRm1vZGVscy1hbmQtcmVzZWFyY2glMkZnZW1pbmktbW9kZWxzJTJGZ2VtaW5pLWxpdmUtZHVwbGV4LTElMkYlN0NHZW1pbmklMjBMaXZlJTIwMSUyMGFuZCUyMEdlbWluaSUyMExpdmUlMjBEdXBsZXglMjAxJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MjUyOTglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAxNiUyMERlYyUyMDIwMjYlMjAyMCUzQTA3JTNBMjUlMjAlMkIwMDAw",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "pubDate": "Wed, 16 Dec 2026 20:07:25 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cub3dueW91cnBob25lLm9yZyUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3Lm93bnlvdXJwaG9uZS5vcmclMkYlN0NPd24lMjBZb3VyJTIwUGhvbmUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkyNTE1NCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDE2JTIwRGVjJTIwMjAyNiUyMDE5JTNBNTglM0EyNSUyMCUyQjAwMDA",
+      "title": "Own Your Phone",
+      "pubDate": "Wed, 16 Dec 2026 19:58:25 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cucGhwLm5ldCUyRmFyY2hpdmUlMkYyMDI2LnBocCU3Q2h0dHBzJTNBJTJGJTJGd3d3LnBocC5uZXQlMkZhcmNoaXZlJTJGMjAyNi5waHAlN0NVcGNvbWluZyUyMENyaXRpY2FsJTIwUEhQJTIwU2VjdXJpdHklMjBSZWxlYXNlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MjUxMjElMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAxNiUyMERlYyUyMDIwMjYlMjAxOSUzQTU2JTNBMDElMjAlMkIwMDAw",
+      "title": "Upcoming Critical PHP Security Release",
+      "pubDate": "Wed, 16 Dec 2026 19:56:01 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZsaXN0cy54Lm9yZyUyRmFyY2hpdmVzJTJGeG9yZy1hbm5vdW5jZSUyRjIwMjYtRGVjZW1iZXIlMkYwMDM3NzUuaHRtbCU3Q2h0dHBzJTNBJTJGJTJGbGlzdHMueC5vcmclMkZhcmNoaXZlcyUyRnhvcmctYW5ub3VuY2UlMkYyMDI2LURlY2VtYmVyJTJGMDAzNzc1Lmh0bWwlN0NYb3JnLVNlcnZlciUyMDI2LjEuMCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTI1MTE4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMTYlMjBEZWMlMjAyMDI2JTIwMTklM0E1NSUzQTU4JTIwJTJCMDAwMA",
+      "title": "Xorg-Server 26.1.0",
+      "pubDate": "Wed, 16 Dec 2026 19:55:58 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkYmcucmUlMkZwb3N0cyUyRmN2ZS0yMDI2LTg2OTkwLWNtY2FwdHVyZS1jYW1lcmEtcGVybWlzc2lvbi1ieXBhc3MlMkYlN0NodHRwcyUzQSUyRiUyRmRiZy5yZSUyRnBvc3RzJTJGY3ZlLTIwMjYtODY5OTAtY21jYXB0dXJlLWNhbWVyYS1wZXJtaXNzaW9uLWJ5cGFzcyUyRiU3Q1RhcHBpbmclMjBEb24ndCUyMEFsbG93JTIwZGlkJTIwbm90JTIwc3RvcCUyMGFuJTIwYXBwJTIwZnJvbSUyMGFjY2Vzc2luZyUyMGNhbWVyYSUyMGluJTIwaU9TJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MjQ1NDglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAxNiUyMERlYyUyMDIwMjYlMjAxOSUzQTE5JTNBNDAlMjAlMkIwMDAw",
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "pubDate": "Wed, 16 Dec 2026 19:19:40 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtYXRoLm1pdC5lZHUlMkZ+ZHJldyUyRmFscG9nZS1hbm9uLWNsYXVkZSUyRmZ1cnRoZXIlMkZpbmRleC5odG1sJTdDaHR0cHMlM0ElMkYlMkZtYXRoLm1pdC5lZHUlMkZ+ZHJldyUyRmFscG9nZS1hbm9uLWNsYXVkZSUyRmZ1cnRoZXIlMkZpbmRleC5odG1sJTdDRnVydGhlciUyMHRoZW9yZW1zJTIwYmV5b25kJTIwdGhlJTIwNDElMjBkcm9wcGVkJTIwYnklMjBBbHAlQzMlQjZnZSVFMiU4MCU5M0Fub24lRTIlODAlOTNDbGF1ZGUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkyNDQ2NyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDE2JTIwRGVjJTIwMjAyNiUyMDE5JTNBMTUlM0EwNSUyMCUyQjAwMDA",
+      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "pubDate": "Wed, 16 Dec 2026 19:15:05 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhbm5hcy1hcmNoaXZlLmdsJTJGJTdDaHR0cHMlM0ElMkYlMkZhbm5hcy1hcmNoaXZlLmdsJTJGJTdDVGhlJTIwZW5kJTIwb2YlMjBBbm5hJ3MlMjBBcmNoaXZlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MjQyMDIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAxNiUyMERlYyUyMDIwMjYlMjAxOCUzQTU4JTNBNDAlMjAlMkIwMDAw",
+      "title": "The end of Anna's Archive",
+      "pubDate": "Wed, 16 Dec 2026 18:58:40 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZyZWRpcy5pbyUyRmJsb2clMkZzZWN1cml0eS1pbmNpZGVudC1yZWRpcy1kZXZlbG9wbWVudC1zeXN0ZW1zLTEyMjAyNiUyRiU3Q2h0dHBzJTNBJTJGJTJGcmVkaXMuaW8lMkZibG9nJTJGc2VjdXJpdHktaW5jaWRlbnQtcmVkaXMtZGV2ZWxvcG1lbnQtc3lzdGVtcy0xMjIwMjYlMkYlN0NSZWRpcyUyMGNvbmZpcm1zJTIwYnJlYWNoJTNBJTIwOC40JTIwTUIlMjBvZiUyMGJhY2t1cHMlMjBmcm9tJTIwMjYlMjBjdXN0b21lciUyMGRhdGFiYXNlcyUyMHRha2VuJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MjM5ODUlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAxNiUyMERlYyUyMDIwMjYlMjAxOCUzQTQ1JTNBNDclMjAlMkIwMDAw",
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "pubDate": "Wed, 16 Dec 2026 18:45:47 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzZWJhc3RpYW4uaW8lMkZibG9nJTJGdHJhY2tpbmctaW9zLXN0b3JhZ2Utc3lzdGVtLWRhdGElN0NodHRwcyUzQSUyRiUyRnNlYmFzdGlhbi5pbyUyRmJsb2clMkZ0cmFja2luZy1pb3Mtc3RvcmFnZS1zeXN0ZW0tZGF0YSU3Q1doYXQncyUyMHVzaW5nJTIwYWxsJTIwbXklMjBTeXN0ZW0lMjBEYXRhJTIwb24lMjBpT1MlM0YlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkyMTQ5OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDE2JTIwRGVjJTIwMjAyNiUyMDE2JTNBMDAlM0ExMCUyMCUyQjAwMDA",
+      "title": "What's using all my System Data on iOS?",
+      "pubDate": "Wed, 16 Dec 2026 16:00:10 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
     }
   ]
