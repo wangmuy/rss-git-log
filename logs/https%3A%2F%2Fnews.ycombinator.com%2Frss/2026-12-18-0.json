@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-18",
     "newestItemDate": "2026-12-18",
-    "itemCount": 19,
-    "generatedAt": "2026-12-18T15:07:12.188Z"
+    "itemCount": 31,
+    "generatedAt": "2026-12-18T20:37:32.383Z"
   },
   "items": [
     {
@@ -120,6 +120,78 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZsaXZpbmdtZWNoYW5pc21zLmNvbSUyRmJsb2clMkZwaWFmLWluLXNoZW56aGVuJTJGJTdDaHR0cHMlM0ElMkYlMkZsaXZpbmdtZWNoYW5pc21zLmNvbSUyRmJsb2clMkZwaWFmLWluLXNoZW56aGVuJTJGJTdDTXklMjBmaXJzdCUyMGhhcmR3YXJlJTIwcHJvamVjdCUyMGluJTIwU2hlbnpoZW4lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk0NjU2MSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDE4JTIwRGVjJTIwMjAyNiUyMDAzJTNBMjYlM0EzMiUyMCUyQjAwMDA",
       "title": "My first hardware project in Shenzhen",
       "pubDate": "Fri, 18 Dec 2026 03:26:32 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGVjNzciUyRmNob25rLmNwcCU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRlYzc3IlMkZjaG9uay5jcHAlN0NTaG93JTIwSE4lM0ElMjAxMDcuOSUyMHRvayUyRnMlMjBvbiUyMG9uZSUyMFJUWCUyMDMwOTAlMjB3aXRoJTIwTWlzdHJhbCUyMDUlMjBOYW5vJTIwKDk1QiklMjAoY2hvbmsuY3BwKSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTU2NTMwJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMTglMjBEZWMlMjAyMDI2JTIwMTklM0E1NyUzQTE4JTIwJTJCMDAwMA",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+      "pubDate": "Fri, 18 Dec 2026 19:57:18 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZlYXJ0aHF1YWtlLnVzZ3MuZ292JTJGZWFydGhxdWFrZXMlMkZldmVudHBhZ2UlMkZ1czcwMDB1NzI3JTJGZXhlY3V0aXZlJTdDaHR0cHMlM0ElMkYlMkZlYXJ0aHF1YWtlLnVzZ3MuZ292JTJGZWFydGhxdWFrZXMlMkZldmVudHBhZ2UlMkZ1czcwMDB1NzI3JTJGZXhlY3V0aXZlJTdDTSUyMDcuMSUyMCVFMiU4MCU5MyUyMEVhc3QlMjBvZiUyMEhva2thaWRvJTJDJTIwSmFwYW4lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk1NTYzMCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDE4JTIwRGVjJTIwMjAyNiUyMDE4JTNBNDglM0ExMiUyMCUyQjAwMDA",
+      "title": "M 7.1 – East of Hokkaido, Japan",
+      "pubDate": "Fri, 18 Dec 2026 18:48:12 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0aGVyZWNvcmQubWVkaWElMkZicml0aXNoLXRheC1hZ2VuY3ktaGFja2VkLWFuZC1uZXZlci10b2xkLXZpY3RpbXMlN0NodHRwcyUzQSUyRiUyRnRoZXJlY29yZC5tZWRpYSUyRmJyaXRpc2gtdGF4LWFnZW5jeS1oYWNrZWQtYW5kLW5ldmVyLXRvbGQtdmljdGltcyU3Q0JyaXRpc2glMjB0YXglMjBhZ2VuY3klMjB3YXMlMjBoYWNrZWQlMjBhbmQlMjBuZXZlciUyMHRvbGQlMjA4LjVNJTIwcGVvcGxlJTIwdGhlaXIlMjBkYXRhJTIwd2FzJTIwc3RvbGVuJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NTUyMjMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAxOCUyMERlYyUyMDIwMjYlMjAxOCUzQTIwJTNBNTklMjAlMkIwMDAw",
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "pubDate": "Fri, 18 Dec 2026 18:20:59 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhcG5ld3MuY29tJTJGYXJ0aWNsZSUyRnRveXMtYXJ0aWZpY2lhbC1pbnRlbGxpZ2VuY2UtY2hhdGJvdHMtYW1hem9uLXdhbG1hcnQtMTM2ZjA3ZWVjMzI3ZjNiZWRjZTNlMzA4NzNhZDJiZmMlN0NodHRwcyUzQSUyRiUyRmFwbmV3cy5jb20lMkZhcnRpY2xlJTJGdG95cy1hcnRpZmljaWFsLWludGVsbGlnZW5jZS1jaGF0Ym90cy1hbWF6b24td2FsbWFydC0xMzZmMDdlZWMzMjdmM2JlZGNlM2UzMDg3M2FkMmJmYyU3Q01ham9yJTIwVVMlMjByZXRhaWxlcnMlMjBwdWxsJTIwQUklMjBjaGF0Ym90JTIwdG95cyUyMGFmdGVyJTIwdHJvdWJsaW5nJTIwY29uc3VtZXIlMjB0ZXN0cyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTU1MTYwJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMTglMjBEZWMlMjAyMDI2JTIwMTglM0ExNiUzQTU3JTIwJTJCMDAwMA",
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "pubDate": "Fri, 18 Dec 2026 18:16:57 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZwcm9qZWN0LWVseXguZ2l0aHViLmlvJTJGQVRvciUyRiU3Q2h0dHBzJTNBJTJGJTJGcHJvamVjdC1lbHl4LmdpdGh1Yi5pbyUyRkFUb3IlMkYlN0NBbm5hJ3MlMjBBcmNoaXZlJTIwVG9ycmVudCUyMFN3YXJtJTIwVHJpYWdlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NTUwMDIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAxOCUyMERlYyUyMDIwMjYlMjAxOCUzQTA2JTNBMDElMjAlMkIwMDAw",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "pubDate": "Fri, 18 Dec 2026 18:06:01 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGZW1iZXJpYW4lMkZzd2FybWhvbGxlciU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRmVtYmVyaWFuJTJGc3dhcm1ob2xsZXIlN0NTd2FybWhvbGxlciUzQSUyMFNlYXJjaCUyMEFubmEncyUyMEFyY2hpdmUlMjBhbmQlMjBvdGhlciUyMGJvb2slMjBhbmQlMjBwYXBlciUyMGNhdGFsb2dzJTIwb2ZmbGluZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTU0OTgwJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMTglMjBEZWMlMjAyMDI2JTIwMTglM0EwNCUzQTM2JTIwJTJCMDAwMA",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "pubDate": "Fri, 18 Dec 2026 18:04:36 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZyb2hhbi5wYWRoeWUub3JnJTJGcG9zdHMlMkZwZWVyLXJldmlldy1pcy1icm9rZW4uaHRtbCU3Q2h0dHBzJTNBJTJGJTJGcm9oYW4ucGFkaHllLm9yZyUyRnBvc3RzJTJGcGVlci1yZXZpZXctaXMtYnJva2VuLmh0bWwlN0NBY2FkZW1pYyUyMENvbmZlcmVuY2VzJTIwQXJlJTIwT3ZlcmxvYWRlZC4lMjBQZWVyJTIwUmV2aWV3JTIwSXMlMjBCcm9rZW4lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk1MzgzNyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDE4JTIwRGVjJTIwMjAyNiUyMDE2JTNBNDglM0EyOSUyMCUyQjAwMDA",
+      "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+      "pubDate": "Fri, 18 Dec 2026 16:48:29 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmdvb2dsZSUyRmlubm92YXRpb24tYW5kLWFpJTJGbW9kZWxzLWFuZC1yZXNlYXJjaCUyRmdlbWluaS1tb2RlbHMlMkZpbnRyb2R1Y2luZy1nZW1pbmktaGVsaXVtJTJGJTdDaHR0cHMlM0ElMkYlMkZibG9nLmdvb2dsZSUyRmlubm92YXRpb24tYW5kLWFpJTJGbW9kZWxzLWFuZC1yZXNlYXJjaCUyRmdlbWluaS1tb2RlbHMlMkZpbnRyb2R1Y2luZy1nZW1pbmktaGVsaXVtJTJGJTdDR2VtaW5pJTIwSGVsaXVtJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NTM1ODclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAxOCUyMERlYyUyMDIwMjYlMjAxNiUzQTMzJTNBMTIlMjAlMkIwMDAw",
+      "title": "Gemini Helium",
+      "pubDate": "Fri, 18 Dec 2026 16:33:12 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGYW50aHJvcGljcyUyRnJhdHRsZSU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRmFudGhyb3BpY3MlMkZyYXR0bGUlN0NBbnRocm9waWMncyUyMFJhdHRsZSUyMExhbmd1YWdlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NTMzNDUlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAxOCUyMERlYyUyMDIwMjYlMjAxNiUzQTE1JTNBMDElMjAlMkIwMDAw",
+      "title": "Anthropic's Rattle Language",
+      "pubDate": "Fri, 18 Dec 2026 16:15:01 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZvcGVuYWkuY29tJTJGaW5kZXglMkZpbnRyb2R1Y2luZy1ncHQtbGl2ZS0xLTIlMkYlN0NodHRwcyUzQSUyRiUyRm9wZW5haS5jb20lMkZpbmRleCUyRmludHJvZHVjaW5nLWdwdC1saXZlLTEtMiUyRiU3Q0dQVCVFMiU4MCU5MUxpdmUlRTIlODAlOTExLjIlMjB3aXRoJTIwZnVsbC1kdXBsZXglMjB2aWRlbyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTUzMjA4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMTglMjBEZWMlMjAyMDI2JTIwMTYlM0EwNCUzQTM5JTIwJTJCMDAwMA",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "pubDate": "Fri, 18 Dec 2026 16:04:39 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkZXZlbG9wZXJzLmdvb2dsZWJsb2cuY29tJTJGcnVuLWdlbW1hLTQtZmFzdGVyLW9uLWRlc2t0b3Atd2l0aC1uZXctbGl0ZXJ0LWFjY2VsZXJhdG9ycyUyRiU3Q2h0dHBzJTNBJTJGJTJGZGV2ZWxvcGVycy5nb29nbGVibG9nLmNvbSUyRnJ1bi1nZW1tYS00LWZhc3Rlci1vbi1kZXNrdG9wLXdpdGgtbmV3LWxpdGVydC1hY2NlbGVyYXRvcnMlMkYlN0NSdW4lMjBHZW1tYSUyMDQlMjBmYXN0ZXIlMjBvbiUyMGRlc2t0b3AlMjB3aXRoJTIwbmV3JTIwTGl0ZVJUJTIwYWNjZWxlcmF0b3JzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NTIzNDYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAxOCUyMERlYyUyMDIwMjYlMjAxNCUzQTU3JTNBNDclMjAlMkIwMDAw",
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "pubDate": "Fri, 18 Dec 2026 14:57:47 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGbGlianBlZy10dXJibyUyRmxpYmpwZWctdHVyYm8lMkZkaXNjdXNzaW9ucyUyRjk1OSU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRmxpYmpwZWctdHVyYm8lMkZsaWJqcGVnLXR1cmJvJTJGZGlzY3Vzc2lvbnMlMkY5NTklN0NUaGUlMjBGdXR1cmUlMjBvZiUyMExpYmpwZWctVHVyYm8lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk1MTgwMiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDE4JTIwRGVjJTIwMjAyNiUyMDE0JTNBMTglM0EzMiUyMCUyQjAwMDA",
+      "title": "The Future of Libjpeg-Turbo",
+      "pubDate": "Fri, 18 Dec 2026 14:18:32 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
     }
   ]
