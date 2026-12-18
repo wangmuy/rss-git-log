@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-17",
     "newestItemDate": "2026-12-17",
-    "itemCount": 34,
-    "generatedAt": "2026-12-17T20:38:39.237Z"
+    "itemCount": 42,
+    "generatedAt": "2026-12-18T05:37:37.794Z"
   },
   "items": [
     {
@@ -210,6 +210,54 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuc2Vyb3VuZHRhYmxlLmNvbSUyRmdvb2dsZS1zZWFyY2gtbG9naW4tMzAtcmVzdWx0cy00Mjc4My5odG1sJTdDaHR0cHMlM0ElMkYlMkZ3d3cuc2Vyb3VuZHRhYmxlLmNvbSUyRmdvb2dsZS1zZWFyY2gtbG9naW4tMzAtcmVzdWx0cy00Mjc4My5odG1sJTdDR29vZ2xlJTIwU2VhcmNoJTIwbm93JTIwZm9yY2luZyUyMGxvZ2luJTIwYWZ0ZXIlMjAzMCUyMHJlc3VsdHMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkyODM2MCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDE3JTIwRGVjJTIwMjAyNiUyMDAwJTNBMTclM0E0MCUyMCUyQjAwMDA",
       "title": "Google Search now forcing login after 30 results",
       "pubDate": "Thu, 17 Dec 2026 00:17:40 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGRmVkTmF6YXIlMkZLaXR0ZW5SZWQlN0NodHRwcyUzQSUyRiUyRmdpdGh1Yi5jb20lMkZGZWROYXphciUyRktpdHRlblJlZCU3Q1Nob3clMjBITiUzQSUyMEtpdHRlbiUyMFJlZCUyMCVFMiU4MCU5MyUyMGNvbXByZXNzaW9uJTIwcmF0aW9zJTIwY2xvc2UlMjB0byUyMHpsaWIlMjAtOSUyQyUyMExaNC1saWtlJTIwZGVjb2RlJTIwc3BlZWQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk0NDA4MSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDE3JTIwRGVjJTIwMjAyNiUyMDIyJTNBNDYlM0ExNSUyMCUyQjAwMDA",
+      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "pubDate": "Thu, 17 Dec 2026 22:46:15 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cud29ya2F0YXN0YXJ0dXAuY29tJTJGam9icyUyRjEzMTUxOSU3Q2h0dHBzJTNBJTJGJTJGd3d3LndvcmthdGFzdGFydHVwLmNvbSUyRmpvYnMlMkYxMzE1MTklN0NTcHJpdGVzJTIwKFlDJTIwVzIyKSUyMGlzJTIwaGlyaW5nJTIwYW4lMjBBSSUyMGhhcm5lc3MlMjBlbmdpbmVlciUyMGluJTIwU2FuJTIwRnJhbmNpc2NvJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NDI2MjklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAxNyUyMERlYyUyMDIwMjYlMjAyMSUzQTAwJTNBMTAlMjAlMkIwMDAw",
+      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+      "pubDate": "Thu, 17 Dec 2026 21:00:10 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZudmQubmlzdC5nb3YlMkZ2dWxuJTJGZGV0YWlsJTJGY3ZlLTIwMjYtMTI3MjI3JTdDaHR0cHMlM0ElMkYlMkZudmQubmlzdC5nb3YlMkZ2dWxuJTJGZGV0YWlsJTJGY3ZlLTIwMjYtMTI3MjI3JTdDS2V5Y2xvYWslMjBhdXRoZW50aWNhdGlvbiUyMGJ5cGFzcyUyRmFjY291bnQlMjB0YWtlb3ZlciUyMHZ1bG5lcmFiaWxpdHklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk0MjM5NCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDE3JTIwRGVjJTIwMjAyNiUyMDIwJTNBNDQlM0E1NSUyMCUyQjAwMDA",
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "pubDate": "Thu, 17 Dec 2026 20:44:55 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLm1hZ25vbGlhLWNhLmV1JTJGaGVsbG8lMkYlN0NodHRwcyUzQSUyRiUyRmJsb2cubWFnbm9saWEtY2EuZXUlMkZoZWxsbyUyRiU3Q01hZ25vbGlhJTJDJTIwYSUyMGZyZWUlMjBwb3N0LXF1YW50dW0lMjBDQSUyMG9wZXJhdGVkJTIwaW4lMjBFdXJvcGUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk0MjE3OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDE3JTIwRGVjJTIwMjAyNiUyMDIwJTNBMzAlM0E1NyUyMCUyQjAwMDA",
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "pubDate": "Thu, 17 Dec 2026 20:30:57 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3aGl0ZWJvYXJkLmJ1aWxkJTJGJTdDaHR0cHMlM0ElMkYlMkZ3aGl0ZWJvYXJkLmJ1aWxkJTJGJTdDU2hvdyUyMEhOJTNBJTIwV2hpdGVib2FyZCUyMChZQyUyMFcyNiklMjAlRTIlODAlOTMlMjBjb2RlJTIwcmV2aWV3JTIwZm9yJTIwdGhlJTIwMTBrLWxpbmUlMjBQUiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTQxMjg3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMTclMjBEZWMlMjAyMDI2JTIwMTklM0EzNSUzQTMwJTIwJTJCMDAwMA",
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "pubDate": "Thu, 17 Dec 2026 19:35:30 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtb2pvbGFuZy5vcmclMkZyZWxlYXNlcyUyRnYxLjMuMCUyRiU3Q2h0dHBzJTNBJTJGJTJGbW9qb2xhbmcub3JnJTJGcmVsZWFzZXMlMkZ2MS4zLjAlMkYlN0NNb2pvJTIwdjEuMy4wJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NDA3ODYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAxNyUyMERlYyUyMDIwMjYlMjAxOSUzQTAyJTNBMzElMjAlMkIwMDAw",
+      "title": "Mojo v1.3.0",
+      "pubDate": "Thu, 17 Dec 2026 19:02:31 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYmJjLmNvLnVrJTJGbmV3cyUyRmxpdmUlMkZjNm40ZThnZDc3eXJ0JTdDaHR0cHMlM0ElMkYlMkZ3d3cuYmJjLmNvLnVrJTJGbmV3cyUyRmxpdmUlMkZjNm40ZThnZDc3eXJ0JTdDVUslMjBIb3VzZSUyMG9mJTIwTG9yZHMlMjB0byUyMGJlJTIwc2NyYXBwZWQlMjBpbiUyMEJ1cm5oYW0ncyUyMDEwLXllYXIlMjBwbGFuJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MzQ2MTQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAxNyUyMERlYyUyMDIwMjYlMjAxMiUzQTEyJTNBMDElMjAlMkIwMDAw",
+      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+      "pubDate": "Thu, 17 Dec 2026 12:12:01 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzdXBwb3J0Lmdvb2dsZS5jb20lMkZtYWlsJTJGYW5zd2VyJTJGMTcxMDEyMTMlM0ZobCUzRGVuJTdDaHR0cHMlM0ElMkYlMkZzdXBwb3J0Lmdvb2dsZS5jb20lMkZtYWlsJTJGYW5zd2VyJTJGMTcxMDEyMTMlM0ZobCUzRGVuJTdDR21haWwlMjAlMjJTZW5kJTIwYXMlMjIlMjBmb3IlMjB0aGlyZC1wYXJ0eSUyMGFjY291bnRzJTIwaXMlMjBzdGF5aW5nJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MzE3OTklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAxNyUyMERlYyUyMDIwMjYlMjAwNiUzQTQyJTNBMzYlMjAlMkIwMDAw",
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "pubDate": "Thu, 17 Dec 2026 06:42:36 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
     }
   ]
