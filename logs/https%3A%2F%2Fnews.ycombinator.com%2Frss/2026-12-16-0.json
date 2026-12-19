@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-16",
     "newestItemDate": "2026-12-16",
-    "itemCount": 53,
-    "generatedAt": "2026-12-19T05:27:20.344Z"
+    "itemCount": 58,
+    "generatedAt": "2026-12-19T14:19:53.632Z"
   },
   "items": [
     {
@@ -324,6 +324,36 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGbGVhbm1jcCUyRnBhcGVyc29sdmVyJTdDaHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGbGVhbm1jcCUyRnBhcGVyc29sdmVyJTdDUGFwZXIlMjBTaW11bGF0aW9uJTIwZm9yJTIwUm9ib3RpY3MlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkxMzUxNCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDE2JTIwRGVjJTIwMjAyNiUyMDAxJTNBMjYlM0EzMyUyMCUyQjAwMDA",
       "title": "Paper Simulation for Robotics",
       "pubDate": "Wed, 16 Dec 2026 01:26:33 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0cmlnZ2VyLmRldiUyRmJsb2clMkZkZXRlcm1pbmlzdGljLWZpcmVjcmFja2VyLXZtcyU3Q2h0dHBzJTNBJTJGJTJGdHJpZ2dlci5kZXYlMkZibG9nJTJGZGV0ZXJtaW5pc3RpYy1maXJlY3JhY2tlci12bXMlN0NNYWtpbmclMjBGaXJlY3JhY2tlciUyMERldGVybWluaXN0aWMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkyNDU5NyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDE2JTIwRGVjJTIwMjAyNiUyMDE5JTNBMjIlM0EyMyUyMCUyQjAwMDA",
+      "title": "Making Firecracker Deterministic",
+      "pubDate": "Wed, 16 Dec 2026 19:22:23 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZqb2hubGlhbi5uZXQlMkZwb3N0cyUyRndpbmdkZXglMkYlN0NodHRwcyUzQSUyRiUyRmpvaG5saWFuLm5ldCUyRnBvc3RzJTJGd2luZ2RleCUyRiU3Q0lzJTIwVGhpcyUyMGElMjBQaWdlb24lM0YlMjAoJUMzJTk3MzAwKSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTIzNjU0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMTYlMjBEZWMlMjAyMDI2JTIwMTglM0EyNSUzQTI1JTIwJTJCMDAwMA",
+      "title": "Is This a Pigeon? (×300)",
+      "pubDate": "Wed, 16 Dec 2026 18:25:25 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkZmFycS5ob21laXAubmV0JTJGd2h5LTNkZngtZmFpbGVkLWluLXRoZS15ZWFyLTIwMDAlMkYlN0NodHRwcyUzQSUyRiUyRmRmYXJxLmhvbWVpcC5uZXQlMkZ3aHktM2RmeC1mYWlsZWQtaW4tdGhlLXllYXItMjAwMCUyRiU3Q1doYXQlMjBIYXBwZW5lZCUyMHRvJTIwM2RmeCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTIwMTU0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMTYlMjBEZWMlMjAyMDI2JTIwMTQlM0EyOCUzQTAwJTIwJTJCMDAwMA",
+      "title": "What Happened to 3dfx",
+      "pubDate": "Wed, 16 Dec 2026 14:28:00 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZteWxlc21hcmluby5jb20lMkZwb3N0cyUyRmlibSU3Q2h0dHBzJTNBJTJGJTJGbXlsZXNtYXJpbm8uY29tJTJGcG9zdHMlMkZpYm0lN0NUaGUlMjBNaXNzaW5nJTIwSUJNJTIwU2xpZGVzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MTk4NTMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAxNiUyMERlYyUyMDIwMjYlMjAxNCUzQTA2JTNBMDQlMjAlMkIwMDAw",
+      "title": "The Missing IBM Slides",
+      "pubDate": "Wed, 16 Dec 2026 14:06:04 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZwdXJlZGFyd2luLm9yZyUyRm5ld3MlMkZQdXJlRGFyd2luLTIwMjYtMTItQS1GcmVzaC1TdGFydC5odG1sJTdDaHR0cHMlM0ElMkYlMkZwdXJlZGFyd2luLm9yZyUyRm5ld3MlMkZQdXJlRGFyd2luLTIwMjYtMTItQS1GcmVzaC1TdGFydC5odG1sJTdDUHVyZURhcndpbiUyMDIwMjYuMTIlM0ElMjBBJTIwRnJlc2glMjBTdGFydCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTE1MjY3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMTYlMjBEZWMlMjAyMDI2JTIwMDUlM0EyMSUzQTM0JTIwJTJCMDAwMA",
+      "title": "PureDarwin 2026.12: A Fresh Start",
+      "pubDate": "Wed, 16 Dec 2026 05:21:34 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
     }
   ]
