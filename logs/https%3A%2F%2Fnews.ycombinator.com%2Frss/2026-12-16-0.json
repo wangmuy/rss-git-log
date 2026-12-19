@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-16",
     "newestItemDate": "2026-12-16",
-    "itemCount": 58,
-    "generatedAt": "2026-12-19T14:19:53.632Z"
+    "itemCount": 59,
+    "generatedAt": "2026-12-19T19:54:00.318Z"
   },
   "items": [
     {
@@ -354,6 +354,12 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZwdXJlZGFyd2luLm9yZyUyRm5ld3MlMkZQdXJlRGFyd2luLTIwMjYtMTItQS1GcmVzaC1TdGFydC5odG1sJTdDaHR0cHMlM0ElMkYlMkZwdXJlZGFyd2luLm9yZyUyRm5ld3MlMkZQdXJlRGFyd2luLTIwMjYtMTItQS1GcmVzaC1TdGFydC5odG1sJTdDUHVyZURhcndpbiUyMDIwMjYuMTIlM0ElMjBBJTIwRnJlc2glMjBTdGFydCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTE1MjY3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMTYlMjBEZWMlMjAyMDI2JTIwMDUlM0EyMSUzQTM0JTIwJTJCMDAwMA",
       "title": "PureDarwin 2026.12: A Fresh Start",
       "pubDate": "Wed, 16 Dec 2026 05:21:34 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGVW1iZXJhQVBQJTJGVU1CRVJBJTJGdHJlZSUyRm1haW4lMkZyZXNlYXJjaCUyRmNhbGwtcGF1c2UtbGVhayU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRlVtYmVyYUFQUCUyRlVNQkVSQSUyRnRyZWUlMkZtYWluJTJGcmVzZWFyY2glMkZjYWxsLXBhdXNlLWxlYWslN0NFbmNyeXB0ZWQlMjBXZWJSVEMlMjBjYWxscyUyMGNhbiUyMHN0aWxsJTIwcmV2ZWFsJTIwd2hlbiUyMHlvdSUyMGFyZSUyMHNwZWFraW5nJTIwKFJGQyUyMDY0NjQpJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MTY5OTElMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAxNiUyMERlYyUyMDIwMjYlMjAwOSUzQTMzJTNBMjklMjAlMkIwMDAw",
+      "title": "Encrypted WebRTC calls can still reveal when you are speaking (RFC 6464)",
+      "pubDate": "Wed, 16 Dec 2026 09:33:29 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
     }
   ]

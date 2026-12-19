@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-15",
     "newestItemDate": "2026-12-15",
-    "itemCount": 30,
-    "generatedAt": "2026-12-19T14:19:53.632Z"
+    "itemCount": 32,
+    "generatedAt": "2026-12-19T19:54:00.318Z"
   },
   "items": [
     {
@@ -186,6 +186,18 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZjYWxtcGlsb3QuaW5rJTJGJTdDaHR0cHMlM0ElMkYlMkZjYWxtcGlsb3QuaW5rJTJGJTdDQmlnJTIwQm95J3MlMjBlUmVhZGVyJTIwb24lMjBhbiUyMEVTUDMyJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MTIyMDMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAxNSUyMERlYyUyMDIwMjYlMjAyMyUzQTExJTNBMjklMjAlMkIwMDAw",
       "title": "Big Boy's eReader on an ESP32",
       "pubDate": "Tue, 15 Dec 2026 23:11:29 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-15-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuam9lbG9uc29mdHdhcmUuY29tJTJGMjAwMiUyRjExJTJGMTElMkZ0aGUtbGF3LW9mLWxlYWt5LWFic3RyYWN0aW9ucyUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LmpvZWxvbnNvZnR3YXJlLmNvbSUyRjIwMDIlMkYxMSUyRjExJTJGdGhlLWxhdy1vZi1sZWFreS1hYnN0cmFjdGlvbnMlMkYlN0NUaGUlMjBMYXclMjBvZiUyMExlYWt5JTIwQWJzdHJhY3Rpb25zJTIwKDIwMDIpJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MDg3MjAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAxNSUyMERlYyUyMDIwMjYlMjAxOCUzQTMwJTNBMTIlMjAlMkIwMDAw",
+      "title": "The Law of Leaky Abstractions (2002)",
+      "pubDate": "Tue, 15 Dec 2026 18:30:12 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-15-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZiZXJuc3RlaW5iZWFyLmNvbSUyRmJsb2clMkZsc3JhLWRhdGFsb2clMkYlN0NodHRwcyUzQSUyRiUyRmJlcm5zdGVpbmJlYXIuY29tJTJGYmxvZyUyRmxzcmEtZGF0YWxvZyUyRiU3Q0xpbmVhciUyMHNjYW4lMjByZWdpc3RlciUyMGFsbG9jYXRpb24lMjBpbiUyMERhdGFsb2clN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkwNTc3MSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDE1JTIwRGVjJTIwMjAyNiUyMDE1JTNBMDAlM0EwNyUyMCUyQjAwMDA",
+      "title": "Linear scan register allocation in Datalog",
+      "pubDate": "Tue, 15 Dec 2026 15:00:07 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-15-0.json"
     }
   ]
