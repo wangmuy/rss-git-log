@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-16",
     "newestItemDate": "2026-12-16",
-    "itemCount": 48,
-    "generatedAt": "2026-12-17T20:38:39.238Z"
+    "itemCount": 53,
+    "generatedAt": "2026-12-19T05:27:20.344Z"
   },
   "items": [
     {
@@ -294,6 +294,36 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ4a2NkLmNvbSUyRjMzMzglMkYlN0NodHRwcyUzQSUyRiUyRnhrY2QuY29tJTJGMzMzOCUyRiU3Q0ludGVybmV0JTIwRnJpZW5kcyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTI0MTIxJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMTYlMjBEZWMlMjAyMDI2JTIwMTglM0E1MyUzQTQ3JTIwJTJCMDAwMA",
       "title": "Internet Friends",
       "pubDate": "Wed, 16 Dec 2026 18:53:47 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnYWxhdGhldXMtbGFicy5naXRodWIuaW8lMkZkYXdnJTJGcGFwZXIlMkZ0dXRvcmlhbC5odG1sJTdDaHR0cHMlM0ElMkYlMkZnYWxhdGhldXMtbGFicy5naXRodWIuaW8lMkZkYXdnJTJGcGFwZXIlMkZ0dXRvcmlhbC5odG1sJTdDREFXRyUyMCVFMiU4MCU5MyUyMEdlbmVyYXRpbmclMjB0cmFuc2Zvcm1lciUyMGxheWVycyUyMGZyb20lMjBzY3JhdGNoJTIwKGludGVyYWN0aXZlJTIwcGFwZXIpJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MjE4MDYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAxNiUyMERlYyUyMDIwMjYlMjAxNiUzQTIzJTNBMjQlMjAlMkIwMDAw",
+      "title": "DAWG – Generating transformer layers from scratch (interactive paper)",
+      "pubDate": "Wed, 16 Dec 2026 16:23:24 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGQW1vbjB4JTJGbm9pdGEtZXllcyU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRkFtb24weCUyRm5vaXRhLWV5ZXMlN0NTb2x1dGlvbiUyMGZvciUyME5vaXRhJ3MlMjBleWUlMjBtZXNzYWdlcyUyMHB1enpsZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTE5NjU3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMTYlMjBEZWMlMjAyMDI2JTIwMTMlM0E1MiUzQTUzJTIwJTJCMDAwMA",
+      "title": "Solution for Noita's eye messages puzzle",
+      "pubDate": "Wed, 16 Dec 2026 13:52:53 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cud2luZHl0YW4uY29tJTJGMjAyNCUyRjA2JTJGdWx0cmFzb25pYy1pbnZlc3RpZ2F0aW9ucy1pbi1zaG9wcGluZy5odG1sJTdDaHR0cHMlM0ElMkYlMkZ3d3cud2luZHl0YW4uY29tJTJGMjAyNCUyRjA2JTJGdWx0cmFzb25pYy1pbnZlc3RpZ2F0aW9ucy1pbi1zaG9wcGluZy5odG1sJTdDVWx0cmFzb25pYyUyMEludmVzdGlnYXRpb25zJTIwaW4lMjBTaG9wcGluZyUyMENlbnRyZXMlMjAoMjAyNCklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkxNTYyMCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDE2JTIwRGVjJTIwMjAyNiUyMDA2JTNBMTIlM0E1MSUyMCUyQjAwMDA",
+      "title": "Ultrasonic Investigations in Shopping Centres (2024)",
+      "pubDate": "Wed, 16 Dec 2026 06:12:51 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuZ29yZXRyby5jb20lMkYyMDE1JTJGMDklMkZpdHMtanVuZ2xlLWluLXRoZXJlLWludmFzaW9uLW9mLTE5NzBzLmh0bWwlN0NodHRwcyUzQSUyRiUyRnd3dy5nb3JldHJvLmNvbSUyRjIwMTUlMkYwOSUyRml0cy1qdW5nbGUtaW4tdGhlcmUtaW52YXNpb24tb2YtMTk3MHMuaHRtbCU3QzE5NzBzJTIwSG91c2VwbGFudHMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkxNDIyMiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDE2JTIwRGVjJTIwMjAyNiUyMDAyJTNBNTYlM0ExOSUyMCUyQjAwMDA",
+      "title": "1970s Houseplants",
+      "pubDate": "Wed, 16 Dec 2026 02:56:19 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGbGVhbm1jcCUyRnBhcGVyc29sdmVyJTdDaHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGbGVhbm1jcCUyRnBhcGVyc29sdmVyJTdDUGFwZXIlMjBTaW11bGF0aW9uJTIwZm9yJTIwUm9ib3RpY3MlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkxMzUxNCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDE2JTIwRGVjJTIwMjAyNiUyMDAxJTNBMjYlM0EzMyUyMCUyQjAwMDA",
+      "title": "Paper Simulation for Robotics",
+      "pubDate": "Wed, 16 Dec 2026 01:26:33 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
     }
   ]

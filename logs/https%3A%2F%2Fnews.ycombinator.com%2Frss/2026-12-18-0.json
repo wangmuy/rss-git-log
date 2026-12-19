@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-18",
     "newestItemDate": "2026-12-18",
-    "itemCount": 31,
-    "generatedAt": "2026-12-18T20:37:32.383Z"
+    "itemCount": 41,
+    "generatedAt": "2026-12-19T05:27:20.343Z"
   },
   "items": [
     {
@@ -192,6 +192,66 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGbGlianBlZy10dXJibyUyRmxpYmpwZWctdHVyYm8lMkZkaXNjdXNzaW9ucyUyRjk1OSU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRmxpYmpwZWctdHVyYm8lMkZsaWJqcGVnLXR1cmJvJTJGZGlzY3Vzc2lvbnMlMkY5NTklN0NUaGUlMjBGdXR1cmUlMjBvZiUyMExpYmpwZWctVHVyYm8lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk1MTgwMiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDE4JTIwRGVjJTIwMjAyNiUyMDE0JTNBMTglM0EzMiUyMCUyQjAwMDA",
       "title": "The Future of Libjpeg-Turbo",
       "pubDate": "Fri, 18 Dec 2026 14:18:32 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtb2R1bG92YWx1ZS5jb20lMkZibG9nJTJGYnVncy1pbi1hLXZlcmlmaWVkLXBhcnNlciUyRiU3Q2h0dHBzJTNBJTJGJTJGbW9kdWxvdmFsdWUuY29tJTJGYmxvZyUyRmJ1Z3MtaW4tYS12ZXJpZmllZC1wYXJzZXIlMkYlN0NUaHJlZSUyMGJ1Z3MlMjBpbiUyMEFudGhyb3BpYydzJTIwdmVyaWZpZWQlMjBSYXR0bGUlMjBwYXJzZXIlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk1ODgyMiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDE4JTIwRGVjJTIwMjAyNiUyMDIzJTNBMTclM0EyNCUyMCUyQjAwMDA",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "pubDate": "Fri, 18 Dec 2026 23:17:24 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhcnhpdi5vcmclMkZhYnMlMkYyNjEyLjE0MTY4JTdDaHR0cHMlM0ElMkYlMkZhcnhpdi5vcmclMkZhYnMlMkYyNjEyLjE0MTY4JTdDTGVQYWxsYXMlM0ElMjBMZWFuLUFzc2lzdGVkJTIwRm9ybWFsJTIwVmVyaWZpY2F0aW9uJTIwb2YlMjBUUFUlMjBQYWxsYXMlMjBLZXJuZWxzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NTg3OTMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAxOCUyMERlYyUyMDIwMjYlMjAyMyUzQTE0JTNBNDYlMjAlMkIwMDAw",
+      "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+      "pubDate": "Fri, 18 Dec 2026 23:14:46 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhcnhpdi5vcmclMkZhYnMlMkYyNjEyLjI4OTMwJTdDaHR0cHMlM0ElMkYlMkZhcnhpdi5vcmclMkZhYnMlMkYyNjEyLjI4OTMwJTdDTmV4dC10b2tlbiUyMHByZWRpY3Rpb24lMjBpbiUyMDAuNzYlMjBtaWxsaXNlY29uZHMlMjBvbiUyMGElMjBzaW5nbGUlMjBDUFUlMjBjb3JlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NTgzMjYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAxOCUyMERlYyUyMDIwMjYlMjAyMiUzQTMyJTNBMjklMjAlMkIwMDAw",
+      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "pubDate": "Fri, 18 Dec 2026 22:32:29 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZpbW1pY2guYXBwJTJGYmxvZyUyRnY0LjAuMC1yZWxlYXNlJTdDaHR0cHMlM0ElMkYlMkZpbW1pY2guYXBwJTJGYmxvZyUyRnY0LjAuMC1yZWxlYXNlJTdDSW1taWNoJTIwdjQuMCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTU3ODM5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMTglMjBEZWMlMjAyMDI2JTIwMjElM0E1MSUzQTQ2JTIwJTJCMDAwMA",
+      "title": "Immich v4.0",
+      "pubDate": "Fri, 18 Dec 2026 21:51:46 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZwb3J0d2F0Y2gtdmkueHl6JTJGJTdDaHR0cHMlM0ElMkYlMkZwb3J0d2F0Y2gtdmkueHl6JTJGJTdDR1RBJTIwVkklMjBOb3clMjBQbGF5YWJsZSUyMGF0JTIwMzAlMjBGUFMlMjBvbiUyMExpbnV4JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NTc3OTAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAxOCUyMERlYyUyMDIwMjYlMjAyMSUzQTQ3JTNBMTclMjAlMkIwMDAw",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "pubDate": "Fri, 18 Dec 2026 21:47:17 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkZXYubWV0YS5haSUyRm1vZGVscyUyRm11c2UtZ2xpbW1lciU3Q2h0dHBzJTNBJTJGJTJGZGV2Lm1ldGEuYWklMkZtb2RlbHMlMkZtdXNlLWdsaW1tZXIlN0NNdXNlJTIwR2xpbW1lciUyMDEuNSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTU3NTE3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMTglMjBEZWMlMjAyMDI2JTIwMjElM0EyNCUzQTU0JTIwJTJCMDAwMA",
+      "title": "Muse Glimmer 1.5",
+      "pubDate": "Fri, 18 Dec 2026 21:24:54 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZrbm94Y2FsbC5jb20lMkZibG9nJTJGYXJ0aWNsZSUyRnJlZGlzLWdpdGh1Yi1icmVhY2gtcGFja2FnZS1zaWduaW5nLWtleSU3Q2h0dHBzJTNBJTJGJTJGa25veGNhbGwuY29tJTJGYmxvZyUyRmFydGljbGUlMkZyZWRpcy1naXRodWItYnJlYWNoLXBhY2thZ2Utc2lnbmluZy1rZXklN0NSZWRpcyUyMGNvbmZpcm1zJTIwR2l0SHViJTIwYnJlYWNoJTNBJTIwSGlqYWNrZWQlMjBhY2NvdW50cyUyMGhpdCUyMHNpZ25pbmclMjBrZXklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk1NzIwNCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDE4JTIwRGVjJTIwMjAyNiUyMDIwJTNBNTYlM0E1NiUyMCUyQjAwMDA",
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "pubDate": "Fri, 18 Dec 2026 20:56:56 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuY29ja3JvYWNobGFicy5jb20lMkZibG9nJTJGc291cmNlLWNvZGUtcHJvdGVjdGlvbiUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LmNvY2tyb2FjaGxhYnMuY29tJTJGYmxvZyUyRnNvdXJjZS1jb2RlLXByb3RlY3Rpb24lMkYlN0NOZXclMjB2ZXJzaW9ucyUyMG9mJTIwQ29ja3JvYWNoREIlMjBhcmUlMjBnb2luZyUyMHRvJTIwYmUlMjBjbG9zZWQlMjBzb3VyY2UlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk1NzEyMyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDE4JTIwRGVjJTIwMjAyNiUyMDIwJTNBNTAlM0EyNiUyMCUyQjAwMDA",
+      "title": "New versions of CockroachDB are going to be closed source",
+      "pubDate": "Fri, 18 Dec 2026 20:50:26 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZib25nby5jYXQlMkYlN0NodHRwcyUzQSUyRiUyRmJvbmdvLmNhdCUyRiU3Q0JvbmdvJTIwQ2F0JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NTY2NDclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAxOCUyMERlYyUyMDIwMjYlMjAyMCUzQTA2JTNBNDklMjAlMkIwMDAw",
+      "title": "Bongo Cat",
+      "pubDate": "Fri, 18 Dec 2026 20:06:49 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGVjNzciUyRmNob25rLmNwcCU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRlYzc3IlMkZjaG9uay5jcHAlN0NTaG93JTIwSE4lM0ElMjAxMDcuOSUyMHRvayUyRnMlMjBvbiUyMG9uZSUyMFJUWCUyMDMwOTAlMjB3aXRoJTIwTWlzdHJhbCUyMDUlMjBOYW5vJTIwKDk1QiklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk1NjUzMCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDE4JTIwRGVjJTIwMjAyNiUyMDE5JTNBNTclM0ExOCUyMCUyQjAwMDA",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "pubDate": "Fri, 18 Dec 2026 19:57:18 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
     }
   ]
