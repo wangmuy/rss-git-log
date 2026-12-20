@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-20",
     "newestItemDate": "2026-12-20",
-    "itemCount": 14,
-    "generatedAt": "2026-12-20T14:39:50.355Z"
+    "itemCount": 25,
+    "generatedAt": "2026-12-20T20:11:04.043Z"
   },
   "items": [
     {
@@ -90,6 +90,72 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZjb2xpbmhhY2tzLmNvbSUyRmVzc2F5cyUyRnR5cGVzY3JpcHQtY29udGVudC1tYXBwZXJzJTdDaHR0cHMlM0ElMkYlMkZjb2xpbmhhY2tzLmNvbSUyRmVzc2F5cyUyRnR5cGVzY3JpcHQtY29udGVudC1tYXBwZXJzJTdDVHlwZVNjcmlwdCdzJTIwbmV3JTIwQ29udGVudCUyME1hcHBlciUyMEFQSSUyMGlzJTIwYSUyMGJpZyUyMGRlYWwlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk3NDQ1NCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDIwJTIwRGVjJTIwMjAyNiUyMDA3JTNBNDglM0E0OSUyMCUyQjAwMDA",
       "title": "TypeScript's new Content Mapper API is a big deal",
       "pubDate": "Sun, 20 Dec 2026 07:48:49 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZwYXVsLmtvZWNrLmRldiUyRndyaXRldXBzJTJGZ2VtaW5pLWNoYXQtdGl0bGVzJTdDaHR0cHMlM0ElMkYlMkZwYXVsLmtvZWNrLmRldiUyRndyaXRldXBzJTJGZ2VtaW5pLWNoYXQtdGl0bGVzJTdDSSUyMEdvdCUyMGElMjBMaXZlJTIwRmVlZCUyMG9mJTIwRXZlcnlvbmUncyUyMEdlbWluaSUyMENoYXQlMjBUaXRsZXMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk4MDg2NyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDIwJTIwRGVjJTIwMjAyNiUyMDE5JTNBNTIlM0EwNSUyMCUyQjAwMDA",
+      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "pubDate": "Sun, 20 Dec 2026 19:52:05 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGZGVlcHNlZWstYWklMkYzZnMlN0NodHRwcyUzQSUyRiUyRmdpdGh1Yi5jb20lMkZkZWVwc2Vlay1haSUyRjNmcyU3QzNGUyUzQSUyMEhpZ2glMjBQZXJmb3JtYW5jZSUyMERpc3RyaWJ1dGVkJTIwRmlsZXN5c3RlbSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTc5ODk3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjAlMjBEZWMlMjAyMDI2JTIwMTglM0EyMiUzQTU2JTIwJTJCMDAwMA",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "pubDate": "Sun, 20 Dec 2026 18:22:56 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLnlvc3Nhcmlhbi5uZXQlMkYyMDI2JTJGMTIlMkYyMCUyRmEtMTcteWVhci1vbGQtbWFjb3MtYnVnJTdDaHR0cHMlM0ElMkYlMkZibG9nLnlvc3Nhcmlhbi5uZXQlMkYyMDI2JTJGMTIlMkYyMCUyRmEtMTcteWVhci1vbGQtbWFjb3MtYnVnJTdDQSUyMDE3JTIweWVhciUyMG9sZCUyMG1hY09TJTIwYnVnJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5Nzk3NTAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyMCUyMERlYyUyMDIwMjYlMjAxOCUzQTExJTNBMTYlMjAlMkIwMDAw",
+      "title": "A 17 year old macOS bug",
+      "pubDate": "Sun, 20 Dec 2026 18:11:16 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZsdXhpci5vcmclMkYlN0NodHRwcyUzQSUyRiUyRmx1eGlyLm9yZyUyRiU3Q0x1eGlyJTNBJTIwT3Blbi1zb3VyY2UlMkMlMjBGdWxsLXRleHQlMkMlMjB2ZWN0b3IlMjBhbmQlMjBmYWNldGVkJTIwc2VhcmNoJTIwd2l0aCUyMGFuYWx5dGljcyUyMGVuZ2luZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTc5NTM4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjAlMjBEZWMlMjAyMDI2JTIwMTclM0E1NCUzQTI0JTIwJTJCMDAwMA",
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "pubDate": "Sun, 20 Dec 2026 17:54:24 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZsb2RlcnVubmVyMjA5OS50ZWNocGlxdWUuY29tJTdDaHR0cHMlM0ElMkYlMkZsb2RlcnVubmVyMjA5OS50ZWNocGlxdWUuY29tJTJGJTdDTG9kZSUyMFJ1bm5lciUyMDIwOTklMjAobm93JTIwd2l0aCUyMG9ubGluZSUyMHZzJTJGY29vcCUyMHBsYXkpJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NzkzNzQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyMCUyMERlYyUyMDIwMjYlMjAxNyUzQTQxJTNBNDMlMjAlMkIwMDAw",
+      "title": "Lode Runner 2099 (now with online vs/coop play)",
+      "pubDate": "Sun, 20 Dec 2026 17:41:43 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cua3VtYy5lZHUlMkZhYm91dCUyRm5ld3MlMkZuZXdzLWFyY2hpdmUlMkZibHVlYmVycmllcy1icmFpbi1oZWFsdGguaHRtbCU3Q2h0dHBzJTNBJTJGJTJGd3d3Lmt1bWMuZWR1JTJGYWJvdXQlMkZuZXdzJTJGbmV3cy1hcmNoaXZlJTJGYmx1ZWJlcnJpZXMtYnJhaW4taGVhbHRoLmh0bWwlN0NFYXRpbmclMjBibHVlYmVycmllcyUyMGluY3JlYXNlcyUyMGJsb29kJTIwZmxvdyUyMHRvJTIwYnJhaW4lMjByZWdpb25zJTIwbGlua2VkJTIwdG8lMjBjb2duaXRpb24lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk3ODgwMCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDIwJTIwRGVjJTIwMjAyNiUyMDE2JTNBNTclM0E1MCUyMCUyQjAwMDA",
+      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "pubDate": "Sun, 20 Dec 2026 16:57:50 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnZW9ob3QuZ2l0aHViLmlvJTJGJTJGYmxvZyUyRmpla3lsbCUyRnVwZGF0ZSUyRjIwMjYlMkYxMiUyRjIwJTJGaXRzLWFscmVhZHktdG9vLWxhdGUuaHRtbCU3Q2h0dHBzJTNBJTJGJTJGZ2VvaG90LmdpdGh1Yi5pbyUyRiUyRmJsb2clMkZqZWt5bGwlMkZ1cGRhdGUlMkYyMDI2JTJGMTIlMkYyMCUyRml0cy1hbHJlYWR5LXRvby1sYXRlLmh0bWwlN0NJdCdzJTIwYWxyZWFkeSUyMHRvbyUyMGxhdGUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk3ODYyNyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDIwJTIwRGVjJTIwMjAyNiUyMDE2JTNBNDElM0EwMCUyMCUyQjAwMDA",
+      "title": "It's already too late",
+      "pubDate": "Sun, 20 Dec 2026 16:41:00 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cudWFiLmVkdSUyRm1lZGljaW5lJTJGY2lubCUyRmltYWdlcyUyRktGcmlzdG9uX0ZyZWVFbmVyZ3lfQnJhaW5UaGVvcnkucGRmJTdDaHR0cHMlM0ElMkYlMkZ3d3cudWFiLmVkdSUyRm1lZGljaW5lJTJGY2lubCUyRmltYWdlcyUyRktGcmlzdG9uX0ZyZWVFbmVyZ3lfQnJhaW5UaGVvcnkucGRmJTdDVGhlJTIwZnJlZS1lbmVyZ3klMjBwcmluY2lwbGUlM0ElMjBhJTIwdW5pZmllZCUyMGJyYWluJTIwdGhlb3J5JTNGJTIwKDIwMTApJTIwJTVCcGRmJTVEJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5Nzc4MzAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyMCUyMERlYyUyMDIwMjYlMjAxNSUzQTIzJTNBNDQlMjAlMkIwMDAw",
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "pubDate": "Sun, 20 Dec 2026 15:23:44 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTc3NjI3JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTc3NjI3JTdDQXNrJTIwSE4lM0ElMjBXaGF0JTIwYXJlJTIweW91ciUyMHByZWRpY3Rpb25zJTIwZm9yJTIwMjAyNyUzRiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTc3NjI3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjAlMjBEZWMlMjAyMDI2JTIwMTUlM0EwNiUzQTAxJTIwJTJCMDAwMA",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "pubDate": "Sun, 20 Dec 2026 15:06:01 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGaGl0eHVlbGlhbmclMkZjYW5jZWwtd2l0aG91dC1wYWluJTdDaHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGaGl0eHVlbGlhbmclMkZjYW5jZWwtd2l0aG91dC1wYWluJTdDU2hvdyUyMEhOJTNBJTIwT3BlbiUyMGxpc3QlMjBvZiUyMDUxJTIwZGlyZWN0JTIwY2FuY2VsbGF0aW9uJTIwbGlua3MlMjBhbmQlMjByZWZ1bmQlMjBkaXNwdXRlJTIwc2NyaXB0cyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTc3Mzc3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjAlMjBEZWMlMjAyMDI2JTIwMTQlM0E0MCUzQTE1JTIwJTJCMDAwMA",
+      "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+      "pubDate": "Sun, 20 Dec 2026 14:40:15 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTc3MTM1JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTc3MTM1JTdDQXNrJTIwSE4lM0ElMjBGdXR1cmUlMjBvZiUyMEFJJTNGJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NzcxMzUlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyMCUyMERlYyUyMDIwMjYlMjAxNCUzQTEyJTNBMzglMjAlMkIwMDAw",
+      "title": "Ask HN: Future of AI?",
+      "pubDate": "Sun, 20 Dec 2026 14:12:38 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
     }
   ]

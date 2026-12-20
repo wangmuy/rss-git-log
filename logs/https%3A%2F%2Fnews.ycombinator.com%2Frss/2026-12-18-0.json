@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-18",
     "newestItemDate": "2026-12-18",
-    "itemCount": 52,
-    "generatedAt": "2026-12-20T14:39:50.355Z"
+    "itemCount": 54,
+    "generatedAt": "2026-12-20T20:11:04.044Z"
   },
   "items": [
     {
@@ -318,6 +318,18 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuZGNhdWxmaWVsZC5jb20lMkZtZW1vcmlzYXRpb24tY2hhdGdwdCU3Q2h0dHBzJTNBJTJGJTJGd3d3LmRjYXVsZmllbGQuY29tJTJGbWVtb3Jpc2F0aW9uLWNoYXRncHQlN0NXZSUyMFN0aWxsJTIwTmVlZCUyMHRvJTIwTWVtb3Jpc2UlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk0NTI1NyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDE4JTIwRGVjJTIwMjAyNiUyMDAwJTNBMzElM0EwMCUyMCUyQjAwMDA",
       "title": "We Still Need to Memorise",
       "pubDate": "Fri, 18 Dec 2026 00:31:00 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzZWJhc3RpYW5yYXNjaGthLmNvbSUyRmJsb2clMkYyMDI2JTJGbWlzdHJhbC01LWFyY2hpdGVjdHVyZS1ub3Rlcy5odG1sJTdDaHR0cHMlM0ElMkYlMkZzZWJhc3RpYW5yYXNjaGthLmNvbSUyRmJsb2clMkYyMDI2JTJGbWlzdHJhbC01LWFyY2hpdGVjdHVyZS1ub3Rlcy5odG1sJTdDTWlzdHJhbCUyMDUlMjBBcmNoaXRlY3R1cmUlMjBOb3RlcyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTUyMjc2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMTglMjBEZWMlMjAyMDI2JTIwMTQlM0E1MSUzQTI0JTIwJTJCMDAwMA",
+      "title": "Mistral 5 Architecture Notes",
+      "pubDate": "Fri, 18 Dec 2026 14:51:24 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuc2NpZW5jZS5vcmclMkZjb250ZW50JTJGYmxvZy1wb3N0JTJGd2FzLWl0LXBpY2Fzc28tcy13b3JrLWl0LXlvdXJzJTdDaHR0cHMlM0ElMkYlMkZ3d3cuc2NpZW5jZS5vcmclMkZjb250ZW50JTJGYmxvZy1wb3N0JTJGd2FzLWl0LXBpY2Fzc28tcy13b3JrLWl0LXlvdXJzJTdDV2FzJTIwSXQlMjBQaWNhc3NvJ3MlMjBXb3JrJTNGJTIwSXMlMjBJdCUyMFlvdXJzJTNGJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NDU5OTglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAxOCUyMERlYyUyMDIwMjYlMjAwMiUzQTA1JTNBMzAlMjAlMkIwMDAw",
+      "title": "Was It Picasso's Work? Is It Yours?",
+      "pubDate": "Fri, 18 Dec 2026 02:05:30 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
     }
   ]
