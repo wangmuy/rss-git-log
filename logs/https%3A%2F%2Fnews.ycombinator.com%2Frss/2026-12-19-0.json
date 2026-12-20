@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-19",
     "newestItemDate": "2026-12-19",
-    "itemCount": 25,
-    "generatedAt": "2026-12-19T19:54:00.317Z"
+    "itemCount": 35,
+    "generatedAt": "2026-12-20T05:17:31.193Z"
   },
   "items": [
     {
@@ -156,6 +156,66 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ0YWRhaW1hLmJlYXJibG9nLmRldiUyRmJ1eS1idXktYnV5LWNvbnN1bWUtY29uc3VtZS1jb25zdW1lJTJGJTdDaHR0cHMlM0ElMkYlMkZ0YWRhaW1hLmJlYXJibG9nLmRldiUyRmJ1eS1idXktYnV5LWNvbnN1bWUtY29uc3VtZS1jb25zdW1lJTJGJTdDVGhlJTIwd2FzdGVmdWxuZXNzJTIwb2YlMjB0ZWNoJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NjQ3ODQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTYXQlMkMlMjAxOSUyMERlYyUyMDIwMjYlMjAxMyUzQTMwJTNBMDIlMjAlMkIwMDAw",
       "title": "The wastefulness of tech",
       "pubDate": "Sat, 19 Dec 2026 13:30:02 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-19-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZsdWthc3NjaHdhYi5tZSUyRmJsb2clMkZnZW4lMkZkb250LXBheS1jbGF1ZGUtYXBpLXJhdGVzLmh0bWwlN0NodHRwcyUzQSUyRiUyRmx1a2Fzc2Nod2FiLm1lJTJGYmxvZyUyRmdlbiUyRmRvbnQtcGF5LWNsYXVkZS1hcGktcmF0ZXMuaHRtbCU3Q0Rvbid0JTIwcGF5JTIwQ2xhdWRlJTIwQVBJJTIwcmF0ZXMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk3MTExMiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1NhdCUyQyUyMDE5JTIwRGVjJTIwMjAyNiUyMDIyJTNBNDclM0EwNyUyMCUyQjAwMDA",
+      "title": "Don't pay Claude API rates",
+      "pubDate": "Sat, 19 Dec 2026 22:47:07 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-19-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzc2h1LnNoJTJGJTdDaHR0cHMlM0ElMkYlMkZzc2h1LnNoJTJGJTdDU1NIdXNoJTIwJUUyJTgwJTkzJTIwYSUyMHBvbGljeS1hd2FyZSUyMFNTSCUyMGFnZW50JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NzA5MTklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTYXQlMkMlMjAxOSUyMERlYyUyMDIwMjYlMjAyMiUzQTI3JTNBNTclMjAlMkIwMDAw",
+      "title": "SSHush – a policy-aware SSH agent",
+      "pubDate": "Sat, 19 Dec 2026 22:27:57 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-19-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZyZXNpZGVudC5uZ28lMkZsYWIlMkZ3cml0ZXVwcyUyRnNpZ25hbHMtb2YtY29udGFjdC13aGF0LXNpZ25hbC1kZXNrdG9wLWtlZXBzLWFmdGVyLXlvdS1kZWxldGUtYS1jaGF0JTJGJTdDaHR0cHMlM0ElMkYlMkZyZXNpZGVudC5uZ28lMkZsYWIlMkZ3cml0ZXVwcyUyRnNpZ25hbHMtb2YtY29udGFjdC13aGF0LXNpZ25hbC1kZXNrdG9wLWtlZXBzLWFmdGVyLXlvdS1kZWxldGUtYS1jaGF0JTJGJTdDU2lnbmFsJTIwRGVza3RvcCUyMFJldGFpbnMlMjBDb250YWN0JTIwSW5mbyUyMEFmdGVyJTIwWW91JTIwRGVsZXRlJTIwYSUyMENoYXQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk2OTk5OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1NhdCUyQyUyMDE5JTIwRGVjJTIwMjAyNiUyMDIwJTNBNDklM0E0NSUyMCUyQjAwMDA",
+      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+      "pubDate": "Sat, 19 Dec 2026 20:49:45 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-19-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZlbi5hcmEuY2F0JTJGc3VuZGF5JTJGbWF0ZW8tZmxvcmV6LXRoZS1uaW5ldHkteWVhci1vbGQtaW52ZW50b3Itd2hvLWhhcy1nb25lLXZpcmFsLXdpdGgtYW4teC1yYXktYW5kLXNjYWxwZWxfMTMwXzU5MzU1MTAuaHRtbCU3Q2h0dHBzJTNBJTJGJTJGZW4uYXJhLmNhdCUyRnN1bmRheSUyRm1hdGVvLWZsb3Jlei10aGUtbmluZXR5LXllYXItb2xkLWludmVudG9yLXdoby1oYXMtZ29uZS12aXJhbC13aXRoLWFuLXgtcmF5LWFuZC1zY2FscGVsXzEzMF81OTM1NTEwLmh0bWwlN0NNYXRlbyUyMEZsJUMzJUIzcmV6JTJDJTIwOTAteWVhci1vbGQlMjBpbnZlbnRvciUyMGNyZWF0aW5nJTIwcGFpbnRpbmdzJTIwd2l0aCUyMFgtcmF5JTIwYW5kJTIwYSUyMHNjYWxwZWwlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk2OTQ2MiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1NhdCUyQyUyMDE5JTIwRGVjJTIwMjAyNiUyMDIwJTNBMDIlM0EwMSUyMCUyQjAwMDA",
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "pubDate": "Sat, 19 Dec 2026 20:02:01 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-19-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTY4OTAxJTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTY4OTAxJTdDVGVsbCUyMEhOJTNBJTIwTGlua2VkSW4lMjBpcyUyMHJlc29ydGluZyUyMHRvJTIwZnJhdWQlMjB0byUyMHNlbGwlMjBwcmVtaXVtJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5Njg5MDElMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTYXQlMkMlMjAxOSUyMERlYyUyMDIwMjYlMjAxOSUzQTE4JTNBMjElMjAlMkIwMDAw",
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "pubDate": "Sat, 19 Dec 2026 19:18:21 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-19-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTY4MzUzJTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTY4MzUzJTdDVGVsbCUyMEhOJTNBJTIwT3B1cyUyMDUuNSUyMHJlZnVzZXMlMjB0byUyMHdvcmslMjBvbiUyMGFueSUyMCVFMiU4MCU5Q2Jpb2xvZ3ktYWRqYWNlbnQlRTIlODAlOUQlMjBjb2RlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NjgzNTMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTYXQlMkMlMjAxOSUyMERlYyUyMDIwMjYlMjAxOCUzQTI5JTNBMzAlMjAlMkIwMDAw",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "pubDate": "Sat, 19 Dec 2026 18:29:30 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-19-0.json"
+    },
+    {
+      "itemId": "aHR0cCUzQSUyRiUyRnd3dy5yaWdodG8uY29tJTJGMjAyNiUyRjEyJTJGbmF2YWpvLWNoaXAtd2VhdmluZy1sbTEwMC5odG1sJTdDaHR0cCUzQSUyRiUyRnd3dy5yaWdodG8uY29tJTJGMjAyNiUyRjEyJTJGbmF2YWpvLWNoaXAtd2VhdmluZy1sbTEwMC5odG1sJTdDQnJpbGxpYW50JTIwY29tcHV0ZXIlMjBjaGlwJTIwRGluJUMzJUE5JTIwd2VhdmluZyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTY3OTc3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU2F0JTJDJTIwMTklMjBEZWMlMjAyMDI2JTIwMTclM0E1OCUzQTA2JTIwJTJCMDAwMA",
+      "title": "Brilliant computer chip Diné weaving",
+      "pubDate": "Sat, 19 Dec 2026 17:58:06 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-19-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtaXR4ZWxhLmNvbSUyRnByb2plY3RzJTJGcHJlY2lzaW9uX2Nsb2NrX3hsJTdDaHR0cHMlM0ElMkYlMkZtaXR4ZWxhLmNvbSUyRnByb2plY3RzJTJGcHJlY2lzaW9uX2Nsb2NrX3hsJTdDUHJlY2lzaW9uJTIwQ2xvY2slMjBYTCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTY3NDE1JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU2F0JTJDJTIwMTklMjBEZWMlMjAyMDI2JTIwMTclM0ExNSUzQTI2JTIwJTJCMDAwMA",
+      "title": "Precision Clock XL",
+      "pubDate": "Sat, 19 Dec 2026 17:15:26 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-19-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZxdWluLmZ5aSUyRnBvc3RzJTJGd2hhdC1jb2RlLWxvb2tzLWxpa2UuaHRtbCU3Q2h0dHBzJTNBJTJGJTJGcXVpbi5meWklMkZwb3N0cyUyRndoYXQtY29kZS1sb29rcy1saWtlLmh0bWwlN0NXaGF0JTIwY29kZSUyMGxvb2tzJTIwbGlrZSUyMHdoZW4lMjB5b3UncmUlMjBibGluZCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTY1MTEwJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU2F0JTJDJTIwMTklMjBEZWMlMjAyMDI2JTIwMTQlM0ExMCUzQTA1JTIwJTJCMDAwMA",
+      "title": "What code looks like when you're blind",
+      "pubDate": "Sat, 19 Dec 2026 14:10:05 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-19-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cudGhlZ3VhcmRpYW4uY29tJTJGc2NpZW5jZSUyRjIwMjYlMkZkZWMlMkYxOCUyRndvbWFuLWhpYmVybmF0aW9uLXN5bmRyb21lLXdpbnRlciU3Q2h0dHBzJTNBJTJGJTJGd3d3LnRoZWd1YXJkaWFuLmNvbSUyRnNjaWVuY2UlMkYyMDI2JTJGZGVjJTJGMTglMkZ3b21hbi1oaWJlcm5hdGlvbi1zeW5kcm9tZS13aW50ZXIlN0NXb21hbiUyMGV4cGVyaWVuY2VkJTIwJ2hpYmVybmF0aW9uLWxpa2UnJTIwc3RhdGUlMjBpbiUyMHdpbnRlciUyMGZvciUyMG1vcmUlMjB0aGFuJTIwMzAlMjB5ZWFycyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTYxMTY2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU2F0JTJDJTIwMTklMjBEZWMlMjAyMDI2JTIwMDMlM0E0OCUzQTM1JTIwJTJCMDAwMA",
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "pubDate": "Sat, 19 Dec 2026 03:48:35 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-19-0.json"
     }
   ]

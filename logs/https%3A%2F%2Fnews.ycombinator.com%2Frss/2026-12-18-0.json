@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-18",
     "newestItemDate": "2026-12-18",
-    "itemCount": 42,
-    "generatedAt": "2026-12-19T19:54:00.317Z"
+    "itemCount": 48,
+    "generatedAt": "2026-12-20T05:17:31.193Z"
   },
   "items": [
     {
@@ -258,6 +258,42 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGZHJjb2RlJTJGbGlzcGVyYXRpLTEwMDAtZGl5JTdDaHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGZHJjb2RlJTJGbGlzcGVyYXRpLTEwMDAtZGl5JTdDTGlzcGVyYXRpJTIwMTAwMCUyMERJWSUyMGhhbmRoZWxkJTIwY29tcHV0ZXIlMjAoMjAyMSklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk1MjQyOSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDE4JTIwRGVjJTIwMjAyNiUyMDE1JTNBMDUlM0EyMyUyMCUyQjAwMDA",
       "title": "Lisperati 1000 DIY handheld computer (2021)",
       "pubDate": "Fri, 18 Dec 2026 15:05:23 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZwb3N0Y2FyZHMub2x1cC5tZSUyRndpbmR3YXJkLXBvaW50JTdDaHR0cHMlM0ElMkYlMkZwb3N0Y2FyZHMub2x1cC5tZSUyRndpbmR3YXJkLXBvaW50JTdDRGlnaXRhbCUyMFdhdGVyY29sb3JzJTIwUG9zdGNhcmRzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NTgxNjUlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAxOCUyMERlYyUyMDIwMjYlMjAyMiUzQTE5JTNBNDElMjAlMkIwMDAw",
+      "title": "Digital Watercolors Postcards",
+      "pubDate": "Fri, 18 Dec 2026 22:19:41 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuZGlzY292ZXJtYWdhemluZS5jb20lMkZtaXNzcGVsbGluZy1vbi1hLTEtMDAwLXllYXItb2xkLXN3b3JkLXN1Z2dlc3RzLXRoYXQtZXZlbi12aWtpbmdzLWhhZC1kZXNpZ25lci1rbm9ja29mZnMtNTAxMzMlN0NodHRwcyUzQSUyRiUyRnd3dy5kaXNjb3Zlcm1hZ2F6aW5lLmNvbSUyRm1pc3NwZWxsaW5nLW9uLWEtMS0wMDAteWVhci1vbGQtc3dvcmQtc3VnZ2VzdHMtdGhhdC1ldmVuLXZpa2luZ3MtaGFkLWRlc2lnbmVyLWtub2Nrb2Zmcy01MDEzMyU3Q01pc3NwZWxsaW5nJTIwb24lMjAxay1ZZWFyLU9sZCUyMFN3b3JkJTIwU3VnZ2VzdHMlMjBFdmVuJTIwVmlraW5ncyUyMEhhZCUyMERlc2lnbmVyJTIwS25vY2tvZmZzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NTgxMDAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAxOCUyMERlYyUyMDIwMjYlMjAyMiUzQTE1JTNBMjQlMjAlMkIwMDAw",
+      "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
+      "pubDate": "Fri, 18 Dec 2026 22:15:24 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZiY2tvbWl4LnN1YnN0YWNrLmNvbSUyRnAlMkZ3aGF0LXdlcmUtdGhlLXNxdWlua2llcyU3Q2h0dHBzJTNBJTJGJTJGYmNrb21peC5zdWJzdGFjay5jb20lMkZwJTJGd2hhdC13ZXJlLXRoZS1zcXVpbmtpZXMlN0NXaGF0JTIwV2VyZSUyMHRoZSUyMFNxdWlua2llcyUzRiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTU1NjkzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMTglMjBEZWMlMjAyMDI2JTIwMTglM0E1MiUzQTM3JTIwJTJCMDAwMA",
+      "title": "What Were the Squinkies?",
+      "pubDate": "Fri, 18 Dec 2026 18:52:37 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3ZWlyZGdsb29wLm9yZyUyRmJsb2clMkZpLXRoaW5rLWNpdHktd2lraXMtY291bGQtbWFrZS10aGUtaW50ZXJuZXQta2luZGEtZnVuLWFnYWluJTdDaHR0cHMlM0ElMkYlMkZ3ZWlyZGdsb29wLm9yZyUyRmJsb2clMkZpLXRoaW5rLWNpdHktd2lraXMtY291bGQtbWFrZS10aGUtaW50ZXJuZXQta2luZGEtZnVuLWFnYWluJTdDQ2l0eSUyMFdpa2lzJTIwY291bGQlMjBtYWtlJTIwdGhlJTIwaW50ZXJuZXQlMjBraW5kYSUyMGZ1biUyMGFnYWluJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NTU2MTMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAxOCUyMERlYyUyMDIwMjYlMjAxOCUzQTQ3JTNBMTAlMjAlMkIwMDAw",
+      "title": "City Wikis could make the internet kinda fun again",
+      "pubDate": "Fri, 18 Dec 2026 18:47:10 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZpZGxld29yZHMuY29tJTJGMjAyNiUyRjEyJTJGbm90ZXNfZnJvbV9hdG9wX3RoZV9haV9zdW1taXQuaHRtJTdDaHR0cHMlM0ElMkYlMkZpZGxld29yZHMuY29tJTJGMjAyNiUyRjEyJTJGbm90ZXNfZnJvbV9hdG9wX3RoZV9haV9zdW1taXQuaHRtJTdDTm90ZXMlMjBmcm9tJTIwYXRvcCUyMHRoZSUyMEEuSS4lMjBzdW1taXQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk1MTQ2OSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDE4JTIwRGVjJTIwMjAyNiUyMDEzJTNBNTIlM0EzOSUyMCUyQjAwMDA",
+      "title": "Notes from atop the A.I. summit",
+      "pubDate": "Fri, 18 Dec 2026 13:52:39 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGbWFyY29hcm1lbnQlMkZmbGFtZSU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRm1hcmNvYXJtZW50JTJGZmxhbWUlN0NGTEFNRSUzQSUyME1vZGlmaWVkJTIwTEFNRSUyME1QMyUyMGVuY29kZXIlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk0NTg2OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDE4JTIwRGVjJTIwMjAyNiUyMDAxJTNBNDclM0E0NSUyMCUyQjAwMDA",
+      "title": "FLAME: Modified LAME MP3 encoder",
+      "pubDate": "Fri, 18 Dec 2026 01:47:45 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
     }
   ]

@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-16",
     "newestItemDate": "2026-12-16",
-    "itemCount": 59,
-    "generatedAt": "2026-12-19T19:54:00.318Z"
+    "itemCount": 62,
+    "generatedAt": "2026-12-20T05:17:31.193Z"
   },
   "items": [
     {
@@ -360,6 +360,24 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGVW1iZXJhQVBQJTJGVU1CRVJBJTJGdHJlZSUyRm1haW4lMkZyZXNlYXJjaCUyRmNhbGwtcGF1c2UtbGVhayU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRlVtYmVyYUFQUCUyRlVNQkVSQSUyRnRyZWUlMkZtYWluJTJGcmVzZWFyY2glMkZjYWxsLXBhdXNlLWxlYWslN0NFbmNyeXB0ZWQlMjBXZWJSVEMlMjBjYWxscyUyMGNhbiUyMHN0aWxsJTIwcmV2ZWFsJTIwd2hlbiUyMHlvdSUyMGFyZSUyMHNwZWFraW5nJTIwKFJGQyUyMDY0NjQpJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MTY5OTElMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAxNiUyMERlYyUyMDIwMjYlMjAwOSUzQTMzJTNBMjklMjAlMkIwMDAw",
       "title": "Encrypted WebRTC calls can still reveal when you are speaking (RFC 6464)",
       "pubDate": "Wed, 16 Dec 2026 09:33:29 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZwb2ludGVyc2dvbmV3aWxkLmNvbSUyRjIwMjYtMTItMTUtZmFzdC1zb2Z0d2FyZS1yZW5kZXJlZC0zZC1ncmFwaGljcy1pbi1hbi1pbnRlcnByZXRlZC1sYW5ndWFnZSUyRiU3Q2h0dHBzJTNBJTJGJTJGcG9pbnRlcnNnb25ld2lsZC5jb20lMkYyMDI2LTEyLTE1LWZhc3Qtc29mdHdhcmUtcmVuZGVyZWQtM2QtZ3JhcGhpY3MtaW4tYW4taW50ZXJwcmV0ZWQtbGFuZ3VhZ2UlMkYlN0NGYXN0JTIwU29mdHdhcmUlMjBSZW5kZXJlZCUyMDNEJTIwR3JhcGhpY3MlMjBpbiUyMGFuJTIwSW50ZXJwcmV0ZWQlMjBMYW5ndWFnZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTIzMDI3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMTYlMjBEZWMlMjAyMDI2JTIwMTclM0E0NiUzQTMxJTIwJTJCMDAwMA",
+      "title": "Fast Software Rendered 3D Graphics in an Interpreted Language",
+      "pubDate": "Wed, 16 Dec 2026 17:46:31 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cueW91dHViZS5jb20lMkZ3YXRjaCUzRnYlM0RPOVhSSWd3RGJNdyU3Q2h0dHBzJTNBJTJGJTJGd3d3LnlvdXR1YmUuY29tJTJGd2F0Y2glM0Z2JTNETzlYUklnd0RiTXclN0NFdmFuJTIwQ3phcGxpY2tpJTNBJTIwRHJhZ2dpbmclMjBTUUwlMjBpbnRvJTIwdGhlJTIwJzkwcyUyMCU1QnZpZGVvJTVEJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MTg3NDIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAxNiUyMERlYyUyMDIwMjYlMjAxMiUzQTQwJTNBMTMlMjAlMkIwMDAw",
+      "title": "Evan Czaplicki: Dragging SQL into the '90s [video]",
+      "pubDate": "Wed, 16 Dec 2026 12:40:13 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuc3RyYWl0c3RpbWVzLmNvbSUyRm11bHRpbWVkaWElMkZncmFwaGljcyUyRjIwMjYlMkYxMiUyRmhvdy1hZGhkLWZlZWxzJTJGaW5kZXguaHRtbCU3Q2h0dHBzJTNBJTJGJTJGd3d3LnN0cmFpdHN0aW1lcy5jb20lMkZtdWx0aW1lZGlhJTJGZ3JhcGhpY3MlMkYyMDI2JTJGMTIlMkZob3ctYWRoZC1mZWVscyUyRmluZGV4Lmh0bWwlN0NBREhEJTIwU2ltdWxhdG9yJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5MTgxNzglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAxNiUyMERlYyUyMDIwMjYlMjAxMSUzQTQ2JTNBMDklMjAlMkIwMDAw",
+      "title": "ADHD Simulator",
+      "pubDate": "Wed, 16 Dec 2026 11:46:09 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-16-0.json"
     }
   ]
