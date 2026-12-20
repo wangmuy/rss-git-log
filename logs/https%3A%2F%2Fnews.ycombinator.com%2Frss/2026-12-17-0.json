@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-17",
     "newestItemDate": "2026-12-17",
-    "itemCount": 51,
-    "generatedAt": "2026-12-20T05:17:31.193Z"
+    "itemCount": 54,
+    "generatedAt": "2026-12-20T14:39:50.355Z"
   },
   "items": [
     {
@@ -312,6 +312,24 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZvcmF6aW9zY2ljb2xvbmUuaXQlMkZwb3N0cyUyRjIwMjYtMTItMTQtc29ueS1yZW1vdGUtcmVmaXQlMkYlN0NodHRwcyUzQSUyRiUyRm9yYXppb3NjaWNvbG9uZS5pdCUyRnBvc3RzJTJGMjAyNi0xMi0xNC1zb255LXJlbW90ZS1yZWZpdCUyRiU3Q0klMjBSZXZlcnNlLUVuZ2luZWVyZWQlMjBNeSUyMFRWJTIwUmVtb3RlJTIwSnVzdCUyMHRvJTIwQ2hhbmdlJTIwdGhlJTIwQ29sb3IlMjBvZiUyMGFuJTIwUkdCJTIwTGFtcCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTMyODAzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMTclMjBEZWMlMjAyMDI2JTIwMDglM0E0MiUzQTA1JTIwJTJCMDAwMA",
       "title": "I Reverse-Engineered My TV Remote Just to Change the Color of an RGB Lamp",
       "pubDate": "Thu, 17 Dec 2026 08:42:05 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtaWdodHljYW1lcmEuY29tJTJGcHJvJTdDaHR0cHMlM0ElMkYlMkZtaWdodHljYW1lcmEuY29tJTJGcHJvJTdDU2hvdyUyMEhOJTNBJTIwVGlueSUyMENhbWVyYSUyMHdpdGglMjBMaWRhciUyMGFuZCUyMFNMQU0lMjBmb3IlMjBkcm9uZXMlMjBhbmQlMjByb2JvdHMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDkzOTQwNCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDE3JTIwRGVjJTIwMjAyNiUyMDE3JTNBNDElM0E0MCUyMCUyQjAwMDA",
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "pubDate": "Thu, 17 Dec 2026 17:41:40 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3aW5kaWdvcHJvZHVjdGlvbnMuaXRjaC5pbyUyRnJvbWUtcmlzZS1hbmQtZmFsbCU3Q2h0dHBzJTNBJTJGJTJGd2luZGlnb3Byb2R1Y3Rpb25zLml0Y2guaW8lMkZyb21lLXJpc2UtYW5kLWZhbGwlN0NSb21lJTNBJTIwUmlzZSUyMGFuZCUyMEZhbGwlMjAlRTIlODAlOTMlMjBBJTIwbmV3JTIwQzY0JTIwc3RyYXRlZ3klMjBnYW1lJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5Mzc2OTclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAxNyUyMERlYyUyMDIwMjYlMjAxNSUzQTUxJTNBMTclMjAlMkIwMDAw",
+      "title": "Rome: Rise and Fall – A new C64 strategy game",
+      "pubDate": "Thu, 17 Dec 2026 15:51:17 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTI5NjI4JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTI5NjI4JTdDVGhlJTIwcmVjb25zdHJ1Y3RlZCUyMFNpbXVsYSUyMDE5ODYlMjBzdGFuZGFyZCUyMGlzJTIwbm93JTIwYXZhaWxhYmxlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5Mjk2MjglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAxNyUyMERlYyUyMDIwMjYlMjAwMiUzQTE1JTNBNTIlMjAlMkIwMDAw",
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "pubDate": "Thu, 17 Dec 2026 02:15:52 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-17-0.json"
     }
   ]

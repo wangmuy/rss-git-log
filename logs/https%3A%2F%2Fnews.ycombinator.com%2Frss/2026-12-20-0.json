@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-20",
     "newestItemDate": "2026-12-20",
-    "itemCount": 5,
-    "generatedAt": "2026-12-20T05:17:31.193Z"
+    "itemCount": 14,
+    "generatedAt": "2026-12-20T14:39:50.355Z"
   },
   "items": [
     {
@@ -36,6 +36,60 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYWxwaGF4aXYub3JnJTJGYWJzJTJGMjYxMi5iaXJjaC1hbmQtc3dpbm5lcnRvbi1keWVyLXJhbmstY29uamVjdHVyZSU3Q2h0dHBzJTNBJTJGJTJGd3d3LmFscGhheGl2Lm9yZyUyRmFicyUyRjI2MTIuYmlyY2gtYW5kLXN3aW5uZXJ0b24tZHllci1yYW5rLWNvbmplY3R1cmUlN0NUaGUlMjByYW5rJTIwY29uamVjdHVyZSUyMG9mJTIwQmlyY2glMjBhbmQlMjBTd2lubmVydG9uLUR5ZXIlMjBmb3IlMjBlbGxpcHRpYyUyMGN1cnZlcyUyMG92ZXIlMjBRJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NzIyMDglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyMCUyMERlYyUyMDIwMjYlMjAwMCUzQTU5JTNBMTUlMjAlMkIwMDAw",
       "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
       "pubDate": "Sun, 20 Dec 2026 00:59:15 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZza2lsbGZyb2cuaW8lMkZhcnRpY2xlcyUyRndoYXQtcmxoZi1hbmQtaHVtYW4taW4tdGhlLWxvb3AtbWVhbiU3Q2h0dHBzJTNBJTJGJTJGc2tpbGxmcm9nLmlvJTJGYXJ0aWNsZXMlMkZ3aGF0LXJsaGYtYW5kLWh1bWFuLWluLXRoZS1sb29wLW1lYW4lN0NXaGF0JTIwUkxIRiUyMGFuZCUyMGh1bWFuJTIwaW4lMjB0aGUlMjBsb29wJTIwbWVhbiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTc2Njk0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjAlMjBEZWMlMjAyMDI2JTIwMTMlM0EyNyUzQTQyJTIwJTJCMDAwMA",
+      "title": "What RLHF and human in the loop mean",
+      "pubDate": "Sun, 20 Dec 2026 13:27:42 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGTEVYVUdFJTJGcm9ib3RpYyU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRkxFWFVHRSUyRnJvYm90aWMlN0NCbG9jayUyMEFudGhyb3BpYyUyMHRyYWZmaWMlMjBmcm9tJTIweW91ciUyMHdlYnNpdGVzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NzYyNTUlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyMCUyMERlYyUyMDIwMjYlMjAxMiUzQTM3JTNBMjMlMjAlMkIwMDAw",
+      "title": "Block Anthropic traffic from your websites",
+      "pubDate": "Sun, 20 Dec 2026 12:37:23 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZsZW1teS5tbCUyRnBpY3RycyUyRmltYWdlJTJGNjJiMDY2ZTctZDNiNC00M2MwLWI4YTItYjRiNGY2ZDVmZTJmLmpwZWclN0NodHRwcyUzQSUyRiUyRmxlbW15Lm1sJTJGcGljdHJzJTJGaW1hZ2UlMkY2MmIwNjZlNy1kM2I0LTQzYzAtYjhhMi1iNGI0ZjZkNWZlMmYuanBlZyU3Q0Nsb3VkZmxhcmUlMjBibG9ja3MlMjB1c2VycyUyMHdobyUyMHRyeSUyMHRvJTIwYXZvaWQlMjBiZWluZyUyMGZpbmdlcnByaW50ZWQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk3NTYzNSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDIwJTIwRGVjJTIwMjAyNiUyMDExJTNBMTMlM0ExNSUyMCUyQjAwMDA",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "pubDate": "Sun, 20 Dec 2026 11:13:15 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhcG5ld3MuY29tJTJGYXJ0aWNsZSUyRmZvcmV2ZXItY2hlbWljYWxzLWludmVzdGlnYXRpb24tNDY0NWM4Y2E1YTUyZWE4MjQxOWEwYTM2MDEwMjczODglN0NodHRwcyUzQSUyRiUyRmFwbmV3cy5jb20lMkZhcnRpY2xlJTJGZm9yZXZlci1jaGVtaWNhbHMtaW52ZXN0aWdhdGlvbi00NjQ1YzhjYTVhNTJlYTgyNDE5YTBhMzYwMTAyNzM4OCU3Q1VTJTIwZm91bmQlMjBmb3JldmVyJTIwY2hlbWljYWxzJTJDJTIwc2V3YWdlJTIwc2x1ZGdlJTIwaW4lMjBtaWxrJTJDJTIwYmVlZiUzQiUyMGRvd25wbGF5ZWQlMjByaXNrJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NzU0NTclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyMCUyMERlYyUyMDIwMjYlMjAxMCUzQTQ0JTNBMTElMjAlMkIwMDAw",
+      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "pubDate": "Sun, 20 Dec 2026 10:44:11 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZmYWhycGxhbi5ldmVudHMuY2NjLmRlJTJGY29uZ3Jlc3MlMkYyMDI2JTJGZmFocnBsYW4lMkYlN0NodHRwcyUzQSUyRiUyRmZhaHJwbGFuLmV2ZW50cy5jY2MuZGUlMkZjb25ncmVzcyUyRjIwMjYlMkZmYWhycGxhbiUyRiU3QzQwQzMlMjAlRTIlODAlOTMlMjBTY2hlZHVsZSUyMENhbGVuZGFyJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NzUyOTMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyMCUyMERlYyUyMDIwMjYlMjAxMCUzQTIwJTNBMDAlMjAlMkIwMDAw",
+      "title": "40C3 – Schedule Calendar",
+      "pubDate": "Sun, 20 Dec 2026 10:20:00 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYW5kcm9pZGF1dGhvcml0eS5jb20lMkZnb29nbGUtc2VhcmNoLWFjY291bnQtY29tbWVudC0zNzQ3NjYxJTJGJTdDaHR0cHMlM0ElMkYlMkZ3d3cuYW5kcm9pZGF1dGhvcml0eS5jb20lMkZnb29nbGUtc2VhcmNoLWFjY291bnQtY29tbWVudC0zNzQ3NjYxJTJGJTdDR29vZ2xlJTIwY29uZmlybXMlMjBzaWduLWluJTIwcmVxdWlyZW1lbnQlMjBmb3IlMjBleHRlbnNpdmUlMjBzZWFyY2glMjByZXN1bHRzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NzUyODklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyMCUyMERlYyUyMDIwMjYlMjAxMCUzQTE5JTNBNDIlMjAlMkIwMDAw",
+      "title": "Google confirms sign-in requirement for extensive search results",
+      "pubDate": "Sun, 20 Dec 2026 10:19:42 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTc1MTMxJTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTc1MTMxJTdDU2hvdyUyMEhOJTNBJTIwQSUyMHdlYiUyMGJyb3dzZXIlMjBmb3IlMjBnb2luZyUyMGRvd24lMjByYWJiaXQlMjBob2xlcyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTc1MTMxJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjAlMjBEZWMlMjAyMDI2JTIwMDklM0E1MCUzQTA2JTIwJTJCMDAwMA",
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "pubDate": "Sun, 20 Dec 2026 09:50:06 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZwdWJsaWNzZW1pbmFyLm9yZyUyRjIwMjYlMkYxMiUyRmFyY2hpdmVzLWluLXRoZS1hZ2Utb2YtYWklMkYlN0NodHRwcyUzQSUyRiUyRnB1YmxpY3NlbWluYXIub3JnJTJGMjAyNiUyRjEyJTJGYXJjaGl2ZXMtaW4tdGhlLWFnZS1vZi1haSUyRiU3Q0NhbiUyMEFyY2hpdmVzJTIwUmVtYWluJTIwT3BlbiUyMGluJTIwdGhlJTIwQWdlJTIwb2YlMjBBSSUzRiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTc0NDY1JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjAlMjBEZWMlMjAyMDI2JTIwMDclM0E1MSUzQTQ2JTIwJTJCMDAwMA",
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "pubDate": "Sun, 20 Dec 2026 07:51:46 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjb2xpbmhhY2tzLmNvbSUyRmVzc2F5cyUyRnR5cGVzY3JpcHQtY29udGVudC1tYXBwZXJzJTdDaHR0cHMlM0ElMkYlMkZjb2xpbmhhY2tzLmNvbSUyRmVzc2F5cyUyRnR5cGVzY3JpcHQtY29udGVudC1tYXBwZXJzJTdDVHlwZVNjcmlwdCdzJTIwbmV3JTIwQ29udGVudCUyME1hcHBlciUyMEFQSSUyMGlzJTIwYSUyMGJpZyUyMGRlYWwlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk3NDQ1NCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDIwJTIwRGVjJTIwMjAyNiUyMDA3JTNBNDglM0E0OSUyMCUyQjAwMDA",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "pubDate": "Sun, 20 Dec 2026 07:48:49 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
     }
   ]

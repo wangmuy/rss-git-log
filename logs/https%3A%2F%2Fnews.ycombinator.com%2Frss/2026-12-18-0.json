@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-18",
     "newestItemDate": "2026-12-18",
-    "itemCount": 48,
-    "generatedAt": "2026-12-20T05:17:31.193Z"
+    "itemCount": 52,
+    "generatedAt": "2026-12-20T14:39:50.355Z"
   },
   "items": [
     {
@@ -294,6 +294,30 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGbWFyY29hcm1lbnQlMkZmbGFtZSU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRm1hcmNvYXJtZW50JTJGZmxhbWUlN0NGTEFNRSUzQSUyME1vZGlmaWVkJTIwTEFNRSUyME1QMyUyMGVuY29kZXIlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk0NTg2OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDE4JTIwRGVjJTIwMjAyNiUyMDAxJTNBNDclM0E0NSUyMCUyQjAwMDA",
       "title": "FLAME: Modified LAME MP3 encoder",
       "pubDate": "Fri, 18 Dec 2026 01:47:45 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmFuZXcuc29jaWFsJTJGYW5ub3VuY2luZy1sb2dpbi13aXRoLWJyaWRneSUyRiU3Q2h0dHBzJTNBJTJGJTJGYmxvZy5hbmV3LnNvY2lhbCUyRmFubm91bmNpbmctbG9naW4td2l0aC1icmlkZ3klMkYlN0NBbm5vdW5jaW5nJTNBJTIwTG9naW4lMjB3aXRoJTIwQnJpZGd5JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NTQ3ODMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAxOCUyMERlYyUyMDIwMjYlMjAxNyUzQTQ3JTNBNDclMjAlMkIwMDAw",
+      "title": "Announcing: Login with Bridgy",
+      "pubDate": "Fri, 18 Dec 2026 17:47:47 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGam9yZGFuZnVsJTJGc3VwZXJnaWYlN0NodHRwcyUzQSUyRiUyRmdpdGh1Yi5jb20lMkZqb3JkYW5mdWwlMkZzdXBlcmdpZiU3Q1Nob3clMjBITiUzQSUyMFN1cGVyZ2lmJTIwJUUyJTgwJTkzJTIwUmV0aGlua2luZyUyMEdJRiUyMGNvbXByZXNzaW9uJTIwMzglMjB5ZWFycyUyMGxhdGVyJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NTA5OTclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAxOCUyMERlYyUyMDIwMjYlMjAxMyUzQTEzJTNBNDAlMjAlMkIwMDAw",
+      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+      "pubDate": "Fri, 18 Dec 2026 13:13:40 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZlbi53aWtpcGVkaWEub3JnJTJGd2lraSUyRkdyZWF0X1N0YWxhY3BpcGVfT3JnYW4lN0NodHRwcyUzQSUyRiUyRmVuLndpa2lwZWRpYS5vcmclMkZ3aWtpJTJGR3JlYXRfU3RhbGFjcGlwZV9PcmdhbiU3Q0dyZWF0JTIwU3RhbGFjcGlwZSUyME9yZ2FuJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NTAxMjglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAxOCUyMERlYyUyMDIwMjYlMjAxMSUzQTQ2JTNBMzUlMjAlMkIwMDAw",
+      "title": "Great Stalacpipe Organ",
+      "pubDate": "Fri, 18 Dec 2026 11:46:35 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuZGNhdWxmaWVsZC5jb20lMkZtZW1vcmlzYXRpb24tY2hhdGdwdCU3Q2h0dHBzJTNBJTJGJTJGd3d3LmRjYXVsZmllbGQuY29tJTJGbWVtb3Jpc2F0aW9uLWNoYXRncHQlN0NXZSUyMFN0aWxsJTIwTmVlZCUyMHRvJTIwTWVtb3Jpc2UlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk0NTI1NyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDE4JTIwRGVjJTIwMjAyNiUyMDAwJTNBMzElM0EwMCUyMCUyQjAwMDA",
+      "title": "We Still Need to Memorise",
+      "pubDate": "Fri, 18 Dec 2026 00:31:00 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
     }
   ]
