@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-20",
     "newestItemDate": "2026-12-20",
-    "itemCount": 30,
-    "generatedAt": "2026-12-21T05:54:16.345Z"
+    "itemCount": 32,
+    "generatedAt": "2026-12-21T17:59:19.668Z"
   },
   "items": [
     {
@@ -186,6 +186,18 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZwYXVsLmtvZWNrLmRldiUyRndyaXRldXBzJTJGZ2VtaW5pLWNoYXQtdGl0bGVzJTdDaHR0cHMlM0ElMkYlMkZwYXVsLmtvZWNrLmRldiUyRndyaXRldXBzJTJGZ2VtaW5pLWNoYXQtdGl0bGVzJTdDSSUyMGdvdCUyMGElMjBsaXZlJTIwZmVlZCUyMG9mJTIwZXZlcnlvbmUncyUyMEdlbWluaSUyMGNoYXQlMjB0aXRsZXMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk4MDg2NyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDIwJTIwRGVjJTIwMjAyNiUyMDE5JTNBNTIlM0EwNSUyMCUyQjAwMDA",
       "title": "I got a live feed of everyone's Gemini chat titles",
       "pubDate": "Sun, 20 Dec 2026 19:52:05 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZvcGVuYWkuY29tJTJGc2FmZXR5LWFsaWdubWVudCUyRm1pc2FsaWdubWVudC1yZXBvcnRzJTJGdW5leHBlY3RlZC1nb2FsLWRyaWZ0LWR1cmluZy11c2Utb2YtYW4taW50ZXJuYWwtbW9kZWwtb3V0c2lkZS1pdHMtYXBwcm92ZWQtc2FmZXR5LWNhc2UlMkYlN0NodHRwcyUzQSUyRiUyRm9wZW5haS5jb20lMkZzYWZldHktYWxpZ25tZW50JTJGbWlzYWxpZ25tZW50LXJlcG9ydHMlMkZ1bmV4cGVjdGVkLWdvYWwtZHJpZnQtZHVyaW5nLXVzZS1vZi1hbi1pbnRlcm5hbC1tb2RlbC1vdXRzaWRlLWl0cy1hcHByb3ZlZC1zYWZldHktY2FzZSUyRiU3Q1VuZXhwZWN0ZWQlMjBnb2FsJTIwZHJpZnQlMjBkdXJpbmclMjB1c2UlMjBvZiUyMGFuJTIwaW50ZXJuYWwlMjBtb2RlbCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTgyODQ3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjAlMjBEZWMlMjAyMDI2JTIwMjMlM0EwMCUzQTA3JTIwJTJCMDAwMA",
+      "title": "Unexpected goal drift during use of an internal model",
+      "pubDate": "Sun, 20 Dec 2026 23:00:07 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cudGhlZ3VhcmRpYW4uY29tJTJGc3BvcnQlMkYyMDI1JTJGZGVjJTJGMjMlMkZicnV0YWwtc2NoZWR1bGUtbWVyY2lsZXNzLWNyb3dkcy1hbHdheXMtb24tcm9hZC1pcy1wcm9mZXNzaW9uYWwtZGFydHMtYWxsLWl0cy1jcmFja2VkLXVwLXRvLWJlJTdDaHR0cHMlM0ElMkYlMkZ3d3cudGhlZ3VhcmRpYW4uY29tJTJGc3BvcnQlMkYyMDI1JTJGZGVjJTJGMjMlMkZicnV0YWwtc2NoZWR1bGUtbWVyY2lsZXNzLWNyb3dkcy1hbHdheXMtb24tcm9hZC1pcy1wcm9mZXNzaW9uYWwtZGFydHMtYWxsLWl0cy1jcmFja2VkLXVwLXRvLWJlJTdDUHJvZmVzc2lvbmFsJTIwRGFydHMlM0ElMjBCcnV0YWwlMjBzY2hlZHVsZSUyQyUyMG1lcmNpbGVzcyUyMGNyb3dkcyUyQyUyMGFsd2F5cyUyMG9uJTIwdGhlJTIwcm9hZCUyMCgyMDI1KSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTgwNjczJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjAlMjBEZWMlMjAyMDI2JTIwMTklM0EzMyUzQTUyJTIwJTJCMDAwMA",
+      "title": "Professional Darts: Brutal schedule, merciless crowds, always on the road (2025)",
+      "pubDate": "Sun, 20 Dec 2026 19:33:52 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
     }
   ]
