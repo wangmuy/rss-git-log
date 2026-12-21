@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-18",
     "newestItemDate": "2026-12-18",
-    "itemCount": 54,
-    "generatedAt": "2026-12-20T20:11:04.044Z"
+    "itemCount": 59,
+    "generatedAt": "2026-12-21T05:54:16.346Z"
   },
   "items": [
     {
@@ -330,6 +330,36 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuc2NpZW5jZS5vcmclMkZjb250ZW50JTJGYmxvZy1wb3N0JTJGd2FzLWl0LXBpY2Fzc28tcy13b3JrLWl0LXlvdXJzJTdDaHR0cHMlM0ElMkYlMkZ3d3cuc2NpZW5jZS5vcmclMkZjb250ZW50JTJGYmxvZy1wb3N0JTJGd2FzLWl0LXBpY2Fzc28tcy13b3JrLWl0LXlvdXJzJTdDV2FzJTIwSXQlMjBQaWNhc3NvJ3MlMjBXb3JrJTNGJTIwSXMlMjBJdCUyMFlvdXJzJTNGJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NDU5OTglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAxOCUyMERlYyUyMDIwMjYlMjAwMiUzQTA1JTNBMzAlMjAlMkIwMDAw",
       "title": "Was It Picasso's Work? Is It Yours?",
       "pubDate": "Fri, 18 Dec 2026 02:05:30 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZwYXBlcnBpbGUuY29tJTJGYmxvZyUyRnJpc2UtYW5kLWZhbGwtaGFsbHVjaW5hdGlvbnMlMkYlN0NodHRwcyUzQSUyRiUyRnBhcGVycGlsZS5jb20lMkZibG9nJTJGcmlzZS1hbmQtZmFsbC1oYWxsdWNpbmF0aW9ucyUyRiU3Q1RoZSUyMHJpc2UlMjBhbmQlMjBmYWxsJTIwb2YlMjBoYWxsdWNpbmF0ZWQlMjBjaXRhdGlvbnMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk1MTU3MSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDE4JTIwRGVjJTIwMjAyNiUyMDE0JTNBMDAlM0EzOCUyMCUyQjAwMDA",
+      "title": "The rise and fall of hallucinated citations",
+      "pubDate": "Fri, 18 Dec 2026 14:00:38 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cueGx3aW5ncy5vcmclMkZibG9nJTJGaXQtdG9vay1tZS0xMy15ZWFycy10by1idWlsZC1hLXZiYS1zdWNjZXNzb3IlN0NodHRwcyUzQSUyRiUyRnd3dy54bHdpbmdzLm9yZyUyRmJsb2clMkZpdC10b29rLW1lLTEzLXllYXJzLXRvLWJ1aWxkLWEtdmJhLXN1Y2Nlc3NvciU3Q0l0JTIwdG9vayUyMG1lJTIwMTMlMjB5ZWFycyUyMHRvJTIwYnVpbGQlMjBhJTIwc3VjY2Vzc29yJTIwdG8lMjBFeGNlbCUyMFZCQSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTUwOTU2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMTglMjBEZWMlMjAyMDI2JTIwMTMlM0EwOSUzQTQxJTIwJTJCMDAwMA",
+      "title": "It took me 13 years to build a successor to Excel VBA",
+      "pubDate": "Fri, 18 Dec 2026 13:09:41 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnYWxpbGVpLmNvbSUyRnJlc2VhcmNoJTJGd2hvLXNwZWNzLXRoZS1wcm92ZXJzJTJGJTdDaHR0cHMlM0ElMkYlMkZnYWxpbGVpLmNvbSUyRnJlc2VhcmNoJTJGd2hvLXNwZWNzLXRoZS1wcm92ZXJzJTJGJTdDUm9jcTRBbGwlM0ElMjBBJTIwY2VydGlmaWVkJTIwa2VybmVsJTIwZm9yJTIwTGVhbiUyMGFuZCUyMFJvY3ElN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk1MDMxNiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDE4JTIwRGVjJTIwMjAyNiUyMDEyJTNBMDglM0EyMiUyMCUyQjAwMDA",
+      "title": "Rocq4All: A certified kernel for Lean and Rocq",
+      "pubDate": "Fri, 18 Dec 2026 12:08:22 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtYWdnaWVhcHBsZXRvbi5jb20lMkZ1bnJlYXNvbmFibGUtdGltZXMlN0NodHRwcyUzQSUyRiUyRm1hZ2dpZWFwcGxldG9uLmNvbSUyRnVucmVhc29uYWJsZS10aW1lcyU3Q1NwZWN1bGF0aXZlJTIwRGVzaWduJTIwaW4lMjBVbnJlYXNvbmFibGUlMjBUaW1lcyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTQ5MDczJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMTglMjBEZWMlMjAyMDI2JTIwMDklM0EzNyUzQTQ5JTIwJTJCMDAwMA",
+      "title": "Speculative Design in Unreasonable Times",
+      "pubDate": "Fri, 18 Dec 2026 09:37:49 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtcGFyay5naXRodWIuaW8lMkZwcm9ncmFtbWluZyUyRjIwMjYlMkYxMSUyRjMwJTJGcGF0dGVybi1tYXRjaGluZy1mb3ItY3BwMjklMkYlN0NodHRwcyUzQSUyRiUyRm1wYXJrLmdpdGh1Yi5pbyUyRnByb2dyYW1taW5nJTJGMjAyNiUyRjExJTJGMzAlMkZwYXR0ZXJuLW1hdGNoaW5nLWZvci1jcHAyOSUyRiU3Q1BhdHRlcm4lMjBNYXRjaGluZyUyMGZvciUyMEMlMkIlMkIyOSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTQ4NjcyJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMTglMjBEZWMlMjAyMDI2JTIwMDglM0E0OCUzQTAzJTIwJTJCMDAwMA",
+      "title": "Pattern Matching for C++29",
+      "pubDate": "Fri, 18 Dec 2026 08:48:03 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-18-0.json"
     }
   ]

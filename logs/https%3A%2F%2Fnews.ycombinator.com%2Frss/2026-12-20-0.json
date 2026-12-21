@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-20",
     "newestItemDate": "2026-12-20",
-    "itemCount": 25,
-    "generatedAt": "2026-12-20T20:11:04.043Z"
+    "itemCount": 30,
+    "generatedAt": "2026-12-21T05:54:16.345Z"
   },
   "items": [
     {
@@ -156,6 +156,36 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTc3MTM1JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTc3MTM1JTdDQXNrJTIwSE4lM0ElMjBGdXR1cmUlMjBvZiUyMEFJJTNGJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NzcxMzUlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyMCUyMERlYyUyMDIwMjYlMjAxNCUzQTEyJTNBMzglMjAlMkIwMDAw",
       "title": "Ask HN: Future of AI?",
       "pubDate": "Sun, 20 Dec 2026 14:12:38 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ2ZXJuZS5zaCUyRmdvb2RieWUtYW50aHJvcGljJTJGJTdDaHR0cHMlM0ElMkYlMkZ2ZXJuZS5zaCUyRmdvb2RieWUtYW50aHJvcGljJTJGJTdDR29vZGJ5ZSUyQyUyMEFudGhyb3BpYyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTgzMjA3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjAlMjBEZWMlMjAyMDI2JTIwMjMlM0E1MCUzQTM2JTIwJTJCMDAwMA",
+      "title": "Goodbye, Anthropic",
+      "pubDate": "Sun, 20 Dec 2026 23:50:36 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cucGV0ZXJ2aWplaC5jb20lMkZwcm9qZWN0cyUyRmhhY2tzLWFuZC1vdXRhZ2VzJTdDaHR0cHMlM0ElMkYlMkZ3d3cucGV0ZXJ2aWplaC5jb20lMkZwcm9qZWN0cyUyRmhhY2tzLWFuZC1vdXRhZ2VzJTdDSGFja3MlMjB3ZW50JTIwZXhwb25lbnRpYWwlMjBpbiUyMDIwMjYlMjAlRTIlODAlOTMlMjBDVkVzJTIwaGl0JTIwYSUyMDMyeCUyMHBhY2UlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk4Mjk5NCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDIwJTIwRGVjJTIwMjAyNiUyMDIzJTNBMTglM0EzNyUyMCUyQjAwMDA",
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "pubDate": "Sun, 20 Dec 2026 23:18:37 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhcnhpdi5vcmclMkZhYnMlMkYyNjExLjM0OTIzJTdDaHR0cHMlM0ElMkYlMkZhcnhpdi5vcmclMkZhYnMlMkYyNjExLjM0OTIzJTdDTWl4dHVyZS1vZi1Mb29wcyUyMFRyYW5zZm9ybWVyJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5ODI2NDYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyMCUyMERlYyUyMDIwMjYlMjAyMiUzQTM3JTNBMDMlMjAlMkIwMDAw",
+      "title": "Mixture-of-Loops Transformer",
+      "pubDate": "Sun, 20 Dec 2026 22:37:03 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGd29qZmlsJTJGaXNraWVya2ElN0NodHRwcyUzQSUyRiUyRmdpdGh1Yi5jb20lMkZ3b2pmaWwlMkZpc2tpZXJrYSU3Q0lza2llcmthJTIwJUUyJTgwJTkzJTIwcHJvZ3JhbW1pbmclMjBsYW5ndWFnZSUyMGZvciUyMHN5bnRoZXRpYyUyMGRhdGElMjBnZW5lcmF0aW9uJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5ODE1NjIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyMCUyMERlYyUyMDIwMjYlMjAyMCUzQTUzJTNBMTElMjAlMkIwMDAw",
+      "title": "Iskierka – programming language for synthetic data generation",
+      "pubDate": "Sun, 20 Dec 2026 20:53:11 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZwYXVsLmtvZWNrLmRldiUyRndyaXRldXBzJTJGZ2VtaW5pLWNoYXQtdGl0bGVzJTdDaHR0cHMlM0ElMkYlMkZwYXVsLmtvZWNrLmRldiUyRndyaXRldXBzJTJGZ2VtaW5pLWNoYXQtdGl0bGVzJTdDSSUyMGdvdCUyMGElMjBsaXZlJTIwZmVlZCUyMG9mJTIwZXZlcnlvbmUncyUyMEdlbWluaSUyMGNoYXQlMjB0aXRsZXMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk4MDg2NyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDIwJTIwRGVjJTIwMjAyNiUyMDE5JTNBNTIlM0EwNSUyMCUyQjAwMDA",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "pubDate": "Sun, 20 Dec 2026 19:52:05 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
     }
   ]
