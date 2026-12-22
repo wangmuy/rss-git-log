@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-21",
     "newestItemDate": "2026-12-21",
-    "itemCount": 28,
-    "generatedAt": "2026-12-21T17:59:19.668Z"
+    "itemCount": 42,
+    "generatedAt": "2026-12-22T06:51:12.661Z"
   },
   "items": [
     {
@@ -174,6 +174,90 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZpbnNjcmlwdGlvbnNsaWJyYXJ5LmJpYmFsZXgub3JnJTJGcHJlc2VudGF0aW9uJTJGTWFpblBhZ2UuYXNweCUzRmxhbmclM0RlbiU3Q2h0dHBzJTNBJTJGJTJGaW5zY3JpcHRpb25zbGlicmFyeS5iaWJhbGV4Lm9yZyUyRnByZXNlbnRhdGlvbiUyRk1haW5QYWdlLmFzcHglM0ZsYW5nJTNEZW4lN0NUaGUlMjBkaWdpdGFsJTIwbGlicmFyeSUyMG9mJTIwaW5zY3JpcHRpb25zJTIwYW5kJTIwY2FsbGlncmFwaGllcyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTgzNTQ0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMjElMjBEZWMlMjAyMDI2JTIwMDAlM0EyOSUzQTIzJTIwJTJCMDAwMA",
       "title": "The digital library of inscriptions and calligraphies",
       "pubDate": "Mon, 21 Dec 2026 00:29:23 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-21-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0d2l0dGVyLmNvbSUyRmxpdHRtYXRoJTJGc3RhdHVzJTJGMjEzNTEyMjMxODIwNDUyNjgzNyU3Q2h0dHBzJTNBJTJGJTJGdHdpdHRlci5jb20lMkZsaXR0bWF0aCUyRnN0YXR1cyUyRjIxMzUxMjIzMTgyMDQ1MjY4MzclN0NPcHVzJTIwNS42JTIwYmxvY2tzJTIwYW55JTIwcmVzZWFyY2glMjBpbiUyMG51bWJlciUyMHRoZW9yeSUyMGFuZCUyMGFsZ2VicmFpYyUyMGdlb21ldHJ5JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5OTk0OTklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAyMSUyMERlYyUyMDIwMjYlMjAyMyUzQTU5JTNBMDAlMjAlMkIwMDAw",
+      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "pubDate": "Mon, 21 Dec 2026 23:59:00 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-21-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGYXBwbGUlMkZjb250YWluZXIlN0NodHRwcyUzQSUyRiUyRmdpdGh1Yi5jb20lMkZhcHBsZSUyRmNvbnRhaW5lciU3Q0FwcGxlJTIwQ29udGFpbmVyJTIwKDIwMjUpJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5OTkzMTglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAyMSUyMERlYyUyMDIwMjYlMjAyMyUzQTQyJTNBNDIlMjAlMkIwMDAw",
+      "title": "Apple Container (2025)",
+      "pubDate": "Mon, 21 Dec 2026 23:42:42 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-21-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjbGF1ZGUuYWklMkZzaGFyZSUyRjBkOTAyZWQyLTU0YTctNDE5Ny05NTU4LTQzMTdmYjhjYThiMSU3Q2h0dHBzJTNBJTJGJTJGY2xhdWRlLmFpJTJGc2hhcmUlMkYwZDkwMmVkMi01NGE3LTQxOTctOTU1OC00MzE3ZmI4Y2E4YjElN0MlMjJJJTIwY2FuJ3QlMjBnaXZlJTIweW91JTIwdGhhdCUyMHRva2VuaXplciUyMiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTk5MjI3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMjElMjBEZWMlMjAyMDI2JTIwMjMlM0EzNCUzQTIwJTIwJTJCMDAwMA",
+      "title": "\"I can't give you that tokenizer\"",
+      "pubDate": "Mon, 21 Dec 2026 23:34:20 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-21-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZpYWNyLm9yZyUyRnBvbGljeSUyRmFpX3N0YXRlbWVudC5odG1sJTdDaHR0cHMlM0ElMkYlMkZpYWNyLm9yZyUyRnBvbGljeSUyRmFpX3N0YXRlbWVudC5odG1sJTdDSUFDUiUyMEJvYXJkJTIwU3RhdGVtZW50JTIwb24lMjBBSSUyMGFuZCUyMHRoZSUyMEZ1dHVyZSUyMG9mJTIwT3BlbiUyMENyeXB0b2dyYXBoaWMlMjBSZXNlYXJjaCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTk4ODAwJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMjElMjBEZWMlMjAyMDI2JTIwMjIlM0E1NiUzQTExJTIwJTJCMDAwMA",
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "pubDate": "Mon, 21 Dec 2026 22:56:11 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-21-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzdXBwb3J0LmFwcGxlLmNvbSUyRmVuLXVzJTJGMTUwMjg1JTdDaHR0cHMlM0ElMkYlMkZzdXBwb3J0LmFwcGxlLmNvbSUyRmVuLXVzJTJGMTUwMjg1JTdDbWFjT1MlMjBHb2xkZW4lMjBHYXRlJTIwMjcuMy4xJTIwUmVsZWFzZWQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk5NzI2MyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDIxJTIwRGVjJTIwMjAyNiUyMDIwJTNBNTYlM0E0NiUyMCUyQjAwMDA",
+      "title": "macOS Golden Gate 27.3.1 Released",
+      "pubDate": "Mon, 21 Dec 2026 20:56:46 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-21-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnb29nbGUuZ2l0aHViLmlvJTJGR05NJTJGJTdDaHR0cHMlM0ElMkYlMkZnb29nbGUuZ2l0aHViLmlvJTJGR05NJTJGJTdDR05NJTIwJUUyJTgwJTkzJTIwR29vZ2xlJ3MlMjBuZXclMjBvcGVuLXNvdXJjZSUyMDNEJTIwZGlnaXRhbCUyMGh1bWFuJTIwaGVhZCUyMGVuZ2luZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTk3MDE1JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMjElMjBEZWMlMjAyMDI2JTIwMjAlM0E0MSUzQTU1JTIwJTJCMDAwMA",
+      "title": "GNM – Google's new open-source 3D digital human head engine",
+      "pubDate": "Mon, 21 Dec 2026 20:41:55 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-21-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjb21tb250cmFjZXMub3JnJTJGJTdDaHR0cHMlM0ElMkYlMkZjb21tb250cmFjZXMub3JnJTJGJTdDVXBsb2FkJTIweW91ciUyMGFnZW50JTIwbG9ncyUyMHRvJTIwYWNjZWxlcmF0ZSUyMG9wZW4tc291cmNlJTIwTExNJTIwcmVzZWFyY2glN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk5NjA0NyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDIxJTIwRGVjJTIwMjAyNiUyMDE5JTNBNTIlM0EzNyUyMCUyQjAwMDA",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "pubDate": "Mon, 21 Dec 2026 19:52:37 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-21-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYW50aHJvcGljLmNvbSUyRmNsYXVkZS1vcHVzLTUtNi1hbmQtc29ubmV0LTUtNiU3Q2h0dHBzJTNBJTJGJTJGd3d3LmFudGhyb3BpYy5jb20lMkZjbGF1ZGUtb3B1cy01LTYtYW5kLXNvbm5ldC01LTYlN0NPcHVzJTIwNS42JTIwYW5kJTIwU29ubmV0JTIwNS42JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5OTU3MTglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAyMSUyMERlYyUyMDIwMjYlMjAxOSUzQTM2JTNBMDIlMjAlMkIwMDAw",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "pubDate": "Mon, 21 Dec 2026 19:36:02 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-21-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuZnJvbnRpZXJtb2RlbGZvcnVtLm9yZyUyRnVwZGF0ZXMlMkZhbm5vdW5jZW1lbnQtbnZpZGlhLWFuZC1zcGFjZXhzaS1qb2luLXRoZS1mcm9udGllci1tb2RlbC1mb3J1bSUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LmZyb250aWVybW9kZWxmb3J1bS5vcmclMkZ1cGRhdGVzJTJGYW5ub3VuY2VtZW50LW52aWRpYS1hbmQtc3BhY2V4c2ktam9pbi10aGUtZnJvbnRpZXItbW9kZWwtZm9ydW0lMkYlN0NOdmlkaWElMjBhbmQlMjBTcGFjZVhTSSUyMEpvaW4lMjB0aGUlMjBGcm9udGllciUyME1vZGVsJTIwRm9ydW0lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk5NTIzMSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDIxJTIwRGVjJTIwMjAyNiUyMDE5JTNBMTAlM0ExNiUyMCUyQjAwMDA",
+      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "pubDate": "Mon, 21 Dec 2026 19:10:16 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-21-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmdpdGh1Yi5jb20lMkZvcGVuLXNvdXJjZSUyRmdpdCUyRmhpZ2hsaWdodHMtZnJvbS1naXQtMi05OCUyRiU3Q2h0dHBzJTNBJTJGJTJGYmxvZy5naXRodWIuY29tJTJGb3Blbi1zb3VyY2UlMkZnaXQlMkZoaWdobGlnaHRzLWZyb20tZ2l0LTItOTglMkYlN0NHaXQlMjAyLjk4JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5OTQ1MjMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAyMSUyMERlYyUyMDIwMjYlMjAxOCUzQTI0JTNBNDQlMjAlMkIwMDAw",
+      "title": "Git 2.98",
+      "pubDate": "Mon, 21 Dec 2026 18:24:44 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-21-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cudGhlZ3VhcmRpYW4uY29tJTJGYm9va3MlMkYyMDI2JTJGZGVjJTJGMTAlMkZsb3N0LWpvaG4tbGUtY2FycmUtbm92ZWxsYS1mZWF0dXJpbmctZ2VvcmdlLXNtaWxleS1hdC1oaXMtbW9zdC1zdWJ0bGUtZGlzY292ZXJlZC1pbi1veGZvcmQlN0NodHRwcyUzQSUyRiUyRnd3dy50aGVndWFyZGlhbi5jb20lMkZib29rcyUyRjIwMjYlMkZkZWMlMkYxMCUyRmxvc3Qtam9obi1sZS1jYXJyZS1ub3ZlbGxhLWZlYXR1cmluZy1nZW9yZ2Utc21pbGV5LWF0LWhpcy1tb3N0LXN1YnRsZS1kaXNjb3ZlcmVkLWluLW94Zm9yZCU3Q0xvc3QlMjBKb2huJTIwbGUlMjBDYXJyJUMzJUE5JTIwbm92ZWxsYSUyMGZlYXR1cmluZyUyMEdlb3JnZSUyMFNtaWxleSUyMGRpc2NvdmVyZWQlMjBpbiUyME94Zm9yZCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTk0NDk5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMjElMjBEZWMlMjAyMDI2JTIwMTglM0EyMyUzQTI3JTIwJTJCMDAwMA",
+      "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+      "pubDate": "Mon, 21 Dec 2026 18:23:27 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-21-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhbnRpZ3Jhdml0eS5nb29nbGUlMkZibG9nJTJGYW50aWdyYXZpdHktbW9iaWxlJTJGJTdDaHR0cHMlM0ElMkYlMkZhbnRpZ3Jhdml0eS5nb29nbGUlMkZibG9nJTJGYW50aWdyYXZpdHktbW9iaWxlJTJGJTdDR29vZ2xlJTIwQW50aWdyYXZpdHklMjBvbiUyMEFuZHJvaWQlMjBhbmQlMjBpT1MlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk5NDAwNyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDIxJTIwRGVjJTIwMjAyNiUyMDE3JTNBNDglM0ExNCUyMCUyQjAwMDA",
+      "title": "Google Antigravity on Android and iOS",
+      "pubDate": "Mon, 21 Dec 2026 17:48:14 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-21-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuZGFya3RhYmxlLm9yZyUyRjIwMjYlMkYxMiUyRmRhcmt0YWJsZS01LjguMC1yZWxlYXNlZCUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LmRhcmt0YWJsZS5vcmclMkYyMDI2JTJGMTIlMkZkYXJrdGFibGUtNS44LjAtcmVsZWFzZWQlMkYlN0NEYXJrdGFibGUlMjA1LjglN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk5MTAzNyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDIxJTIwRGVjJTIwMjAyNiUyMDE0JTNBMjUlM0E1NCUyMCUyQjAwMDA",
+      "title": "Darktable 5.8",
+      "pubDate": "Mon, 21 Dec 2026 14:25:54 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-21-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzcGFyY2Vyby5jb20lMkZhcGlzJTJGZXUtdWstZXhjaGFuZ2VzJTJGJTdDaHR0cHMlM0ElMkYlMkZzcGFyY2Vyby5jb20lMkZhcGlzJTJGZXUtdWstZXhjaGFuZ2VzJTJGJTdDU2hvdyUyMEhOJTNBJTIwRnJlZSUyMEVVJTIwc3RvY2slMjBwcmljZXMlMjBBUEklMjB0aGFua3MlMjB0byUyMEVVJTIwcmVnLiUyME1pRklEJTIwSUklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk4Nzc4MCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDIxJTIwRGVjJTIwMjAyNiUyMDA4JTNBNTUlM0EwMSUyMCUyQjAwMDA",
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "pubDate": "Mon, 21 Dec 2026 08:55:01 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-21-0.json"
     }
   ]
