@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-20",
     "newestItemDate": "2026-12-20",
-    "itemCount": 36,
-    "generatedAt": "2026-12-22T15:58:04.820Z"
+    "itemCount": 38,
+    "generatedAt": "2026-12-22T21:33:30.557Z"
   },
   "items": [
     {
@@ -221,6 +221,18 @@
     {
       "itemId": "aHR0cHMlM0ElMkYlMkZyYWlsc2F0c2NhbGUuY29tJTJGMjAyNi0xMi0xOS1ydWJ5LTQtMS1pcy10aGUtbW9zdC1tZW1vcnktZWZmaWNpZW50LXZlcnNpb24tb2YtcnVieSUyRiU3Q2h0dHBzJTNBJTJGJTJGcmFpbHNhdHNjYWxlLmNvbSUyRjIwMjYtMTItMTktcnVieS00LTEtaXMtdGhlLW1vc3QtbWVtb3J5LWVmZmljaWVudC12ZXJzaW9uLW9mLXJ1YnklMkYlN0NSdWJ5JTIwNC4xJTIwSXMlMjB0aGUlMjBNb3N0JTIwTWVtb3J5JTIwRWZmaWNpZW50JTIwVmVyc2lvbiUyMG9mJTIwUnVieSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTc1NDU5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjAlMjBEZWMlMjAyMDI2JTIwMTAlM0E0NCUzQTMwJTIwJTJCMDAwMA",
       "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
+      "pubDate": "Sun, 20 Dec 2026 10:44:30 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtYWdhemluZS5hdGF2aXN0LmNvbSUyRjIwMjYlMkZmaW5kZXJzLWtlZXBlcnMtc3RlYW1ib2F0LWFyYWJpYSU3Q2h0dHBzJTNBJTJGJTJGbWFnYXppbmUuYXRhdmlzdC5jb20lMkYyMDI2JTJGZmluZGVycy1rZWVwZXJzLXN0ZWFtYm9hdC1hcmFiaWElN0NGaW5kZXJzJTIwS2VlcGVycyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTc3OTQ3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjAlMjBEZWMlMjAyMDI2JTIwMTUlM0EzMiUzQTM4JTIwJTJCMDAwMA",
+      "title": "Finders Keepers",
+      "pubDate": "Sun, 20 Dec 2026 15:32:38 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZyYWlsc2F0c2NhbGUuY29tJTJGMjAyNi0xMi0xOS1ydWJ5LTQtMS1pcy10aGUtbW9zdC1tZW1vcnktZWZmaWNpZW50LXZlcnNpb24tb2YtcnVieSUyRiU3Q2h0dHBzJTNBJTJGJTJGcmFpbHNhdHNjYWxlLmNvbSUyRjIwMjYtMTItMTktcnVieS00LTEtaXMtdGhlLW1vc3QtbWVtb3J5LWVmZmljaWVudC12ZXJzaW9uLW9mLXJ1YnklMkYlN0NSdWJ5JTIwNC4xJTIwaXMlMjB0aGUlMjBtb3N0JTIwbWVtb3J5JTIwZWZmaWNpZW50JTIwdmVyc2lvbiUyMG9mJTIwUnVieSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTc1NDU5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjAlMjBEZWMlMjAyMDI2JTIwMTAlM0E0NCUzQTMwJTIwJTJCMDAwMA",
+      "title": "Ruby 4.1 is the most memory efficient version of Ruby",
       "pubDate": "Sun, 20 Dec 2026 10:44:30 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
     }
