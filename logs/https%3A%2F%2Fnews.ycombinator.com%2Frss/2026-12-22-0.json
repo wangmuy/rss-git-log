@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-22",
     "newestItemDate": "2026-12-22",
-    "itemCount": 8,
-    "generatedAt": "2026-12-22T06:51:12.660Z"
+    "itemCount": 24,
+    "generatedAt": "2026-12-22T15:58:04.819Z"
   },
   "items": [
     {
@@ -54,6 +54,102 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZzaW1vbndpbGxpc29uLm5ldCUyRjIwMjYlMkZEZWMlMkYyMSUyRmNsYXVkZS01LTYlMkYlN0NodHRwcyUzQSUyRiUyRnNpbW9ud2lsbGlzb24ubmV0JTJGMjAyNiUyRkRlYyUyRjIxJTJGY2xhdWRlLTUtNiUyRiU3Q0NsYXVkZSUyMDUuNiUyMFNvbm5ldCUyMGFuZCUyME9wdXMlMkMlMjBwcm92aWRlZCUyMEFudGhyb3BpYyUyMHdpbGwlMjBsZXQlMjB0aGVtJTIwd29yayUyMGZvciUyMHlvdSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTk5NjM0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjIlMjBEZWMlMjAyMDI2JTIwMDAlM0EwOSUzQTM5JTIwJTJCMDAwMA",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
       "pubDate": "Tue, 22 Dec 2026 00:09:39 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cudGhlZ3VhcmRpYW4uY29tJTJGdGVjaG5vbG9neSUyRjIwMjYlMkZkZWMlMkYyMiUyRmhvc3BpdGFscy1haS1udXJzZXMtY29uY2VybnMlN0NodHRwcyUzQSUyRiUyRnd3dy50aGVndWFyZGlhbi5jb20lMkZ0ZWNobm9sb2d5JTJGMjAyNiUyRmRlYyUyRjIyJTJGaG9zcGl0YWxzLWFpLW51cnNlcy1jb25jZXJucyU3Q1VTJTIwaG9zcGl0YWxzJTIwYXJlJTIwcHVzaGluZyUyMEFJLiUyME51cnNlcyUyMHNheSUyMGl0JTIwbWFrZXMlMjBldmVyeXRoaW5nJTIwd29yc2UlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTAwODE4NyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDIyJTIwRGVjJTIwMjAyNiUyMDE1JTNBMzMlM0EyMiUyMCUyQjAwMDA",
+      "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+      "pubDate": "Tue, 22 Dec 2026 15:33:22 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuaW50ZWNob3Blbi5jb20lMkZjaGFwdGVycyUyRjEyNDE3NjQlN0NodHRwcyUzQSUyRiUyRnd3dy5pbnRlY2hvcGVuLmNvbSUyRmNoYXB0ZXJzJTJGMTI0MTc2NCU3Q0VuZG9tZXRyaW9zaXMlM0ElMjBBJTIwQ2FuY2VyLUxpa2UlMjBQaGVub21lbm9uJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwMDY5MTElMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyMiUyMERlYyUyMDIwMjYlMjAxNCUzQTA4JTNBMjUlMjAlMkIwMDAw",
+      "title": "Endometriosis: A Cancer-Like Phenomenon",
+      "pubDate": "Tue, 22 Dec 2026 14:08:25 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhcG9sbG8ucm9rYXMuZGV2JTJGJTdDaHR0cHMlM0ElMkYlMkZhcG9sbG8ucm9rYXMuZGV2JTJGJTdDU2hvdyUyMEhOJTNBJTIwRW5kbGVzcyUyMGZvY3VzJTIwbXVzaWMlMjBtaXhlZCUyMHdpdGglMjB2b2ljZXMlMjBmcm9tJTIwQXBvbGxvJTIwMTElMjBNaXNzaW9uJTIwQ29udHJvbCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDA2ODk4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjIlMjBEZWMlMjAyMDI2JTIwMTQlM0EwNyUzQTM0JTIwJTJCMDAwMA",
+      "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+      "pubDate": "Tue, 22 Dec 2026 14:07:34 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhdXJvcmFzaWxpY29uLm9yZyUyRiU3Q2h0dHBzJTNBJTJGJTJGYXVyb3Jhc2lsaWNvbi5vcmclMkYlN0NMaW51eCUyMG9uJTIwQXBwbGUlMjBTaWxpY29uJTIwTTEtTTYlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTAwNjQ4NiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDIyJTIwRGVjJTIwMjAyNiUyMDEzJTNBMzglM0EyNiUyMCUyQjAwMDA",
+      "title": "Linux on Apple Silicon M1-M6",
+      "pubDate": "Tue, 22 Dec 2026 13:38:26 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZsd24ubmV0JTJGQXJ0aWNsZXMlMkYxMTE1NjM0JTJGJTdDaHR0cHMlM0ElMkYlMkZsd24ubmV0JTJGQXJ0aWNsZXMlMkYxMTE1NjM0JTJGJTdDT3BlbldydCUyMDI1LjEyLjclMjBmaXhlcyUyMGNyaXRpY2FsJTIwdnVsbmVyYWJpbGl0eSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDA2NDY3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjIlMjBEZWMlMjAyMDI2JTIwMTMlM0EzNyUzQTA1JTIwJTJCMDAwMA",
+      "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+      "pubDate": "Tue, 22 Dec 2026 13:37:05 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cudmFscy5haSUyRnJlc2VhcmNoJTJGaGFuZC1idWlsdC1sYW5ndWFnZS1tb2RlbCU3Q2h0dHBzJTNBJTJGJTJGd3d3LnZhbHMuYWklMkZyZXNlYXJjaCUyRmhhbmQtYnVpbHQtbGFuZ3VhZ2UtbW9kZWwlN0NBJTIwTGFuZ3VhZ2UlMjBNb2RlbCUyMEJ1aWx0JTIwYnklMjBIYW5kJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwMDUyODclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyMiUyMERlYyUyMDIwMjYlMjAxMSUzQTUwJTNBMzMlMjAlMkIwMDAw",
+      "title": "A Language Model Built by Hand",
+      "pubDate": "Tue, 22 Dec 2026 11:50:33 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkZXZlbG9wZXIuYm9zY2gtaG9tZWNvbWZvcnRncm91cC5jb20lMkYlN0NodHRwcyUzQSUyRiUyRmRldmVsb3Blci5ib3NjaC1ob21lY29tZm9ydGdyb3VwLmNvbSUyRiU3Q0Jvc2NoJTIwbGF1bmNoZXMlMjBvZmZpY2lhbCUyMGhlYXQlMjBwdW1wJTIwQVBJcyUyMGZvciUyMGxvY2FsJTIwYW5kJTIwcmVtb3RlJTIwYWNjZXNzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwMDUxNTclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyMiUyMERlYyUyMDIwMjYlMjAxMSUzQTM2JTNBMDYlMjAlMkIwMDAw",
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "pubDate": "Tue, 22 Dec 2026 11:36:06 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ4bGlpLnNwYWNlJTJGZW5nJTJGbGl0dGxlLWdpZnQtaW5ib3hjdGwlMkYlN0NodHRwcyUzQSUyRiUyRnhsaWkuc3BhY2UlMkZlbmclMkZsaXR0bGUtZ2lmdC1pbmJveGN0bCUyRiU3Q0ElMjBMaXR0bGUlMjBHaWZ0JTNBJTIwSW5ib3hjdGwlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTAwNDUwNyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDIyJTIwRGVjJTIwMjAyNiUyMDEwJTNBMjclM0EzMyUyMCUyQjAwMDA",
+      "title": "A Little Gift: Inboxctl",
+      "pubDate": "Tue, 22 Dec 2026 10:27:33 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDA0MTUyJTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDA0MTUyJTdDQXN0cmElMjBSZWZ1c2VzJTIwdG8lMjBXcml0ZSUyMENvZGUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTAwNDE1MiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDIyJTIwRGVjJTIwMjAyNiUyMDA5JTNBNDYlM0EyNiUyMCUyQjAwMDA",
+      "title": "Astra Refuses to Write Code",
+      "pubDate": "Tue, 22 Dec 2026 09:46:26 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDA0MDQ0JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDA0MDQ0JTdDQXNrJTIwSE4lM0ElMjBBbnklMjB3YXklMjB3ZSUyMGNvdWxkJTIwaGF2ZSUyMGFuJTIwYWRkaXRpb25hbCUyQyUyMG5vbi1BSSUyMGZyb250cGFnZSUzRiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDA0MDQ0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjIlMjBEZWMlMjAyMDI2JTIwMDklM0EzNiUzQTE0JTIwJTJCMDAwMA",
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "pubDate": "Tue, 22 Dec 2026 09:36:14 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDAyOTgzJTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDAyOTgzJTdDSSdtJTIwY2FuY2VsaW5nJTIwbXklMjBBbnRocm9waWMlMjBNYXglMjBzdWJzY3JpcHRpb24lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTAwMjk4MyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDIyJTIwRGVjJTIwMjAyNiUyMDA3JTNBMzQlM0EzOCUyMCUyQjAwMDA",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "pubDate": "Tue, 22 Dec 2026 07:34:38 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuem90ZXJvLm9yZyUyRmJsb2clMkZ6b3Rlcm8tMTElMkYlN0NodHRwcyUzQSUyRiUyRnd3dy56b3Rlcm8ub3JnJTJGYmxvZyUyRnpvdGVyby0xMSUyRiU3Q1pvdGVybyUyMDExJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwMDI5NzAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyMiUyMERlYyUyMDIwMjYlMjAwNyUzQTMyJTNBNTglMjAlMkIwMDAw",
+      "title": "Zotero 11",
+      "pubDate": "Tue, 22 Dec 2026 07:32:58 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDAyODk2JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDAyODk2JTdDQXNrJTIwSE4lM0ElMjBXaGVyZSUyMGRpZCUyMHlvdSUyMG1vdmUlMjB0byUyMGZyb20lMjBDbGF1ZGUlMjBDb2RlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwMDI4OTYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyMiUyMERlYyUyMDIwMjYlMjAwNyUzQTIxJTNBMjglMjAlMkIwMDAw",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "pubDate": "Tue, 22 Dec 2026 07:21:28 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuY29tZW50ci5jb20lMkZhaW1sJTJGMDFNQUU1MlpWSFc3ODFQMDU5QjhKQzNCMjclN0NodHRwcyUzQSUyRiUyRnd3dy5jb21lbnRyLmNvbSUyRmFpbWwlMkYwMU1BRTUyWlZIVzc4MVAwNTlCOEpDM0IyNyU3Q0NsYXVkZSUyMHdvbid0JTIwZmluaXNoJTIwYW4lMjBYU1MlMjBhdWRpdCUyMG9uJTIwbXklMjBvd24lMjB3ZWJzaXRlJTIwd2l0aG91dCUyMCVFMiU4MCU5Q0RlZmVuc2UlMjBBY2Nlc3MlRTIlODAlOUQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTAwMjQ0MiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDIyJTIwRGVjJTIwMjAyNiUyMDA2JTNBMDUlM0ExNCUyMCUyQjAwMDA",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "pubDate": "Tue, 22 Dec 2026 06:05:14 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuY29sb3JhZG8uZWR1JTJGdG9kYXklMkYyMDI2JTJGMDQlMkYwNiUyRnNpbXBsZS1zaG90LXNob3dzLXByb21pc2UtcmV2ZXJzZS1vc3Rlb2FydGhyaXRpcy13aXRoaW4td2Vla3MlN0NodHRwcyUzQSUyRiUyRnd3dy5jb2xvcmFkby5lZHUlMkZ0b2RheSUyRjIwMjYlMkYwNCUyRjA2JTJGc2ltcGxlLXNob3Qtc2hvd3MtcHJvbWlzZS1yZXZlcnNlLW9zdGVvYXJ0aHJpdGlzLXdpdGhpbi13ZWVrcyU3Q0ElMjBzaW1wbGUlMjBzaG90JTIwc2hvd3MlMjBwcm9taXNlJTIwdG8lMjByZXZlcnNlJTIwb3N0ZW9hcnRocml0aXMlMjB3aXRoaW4lMjB3ZWVrcyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDAyMzIxJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjIlMjBEZWMlMjAyMDI2JTIwMDUlM0E0OCUzQTM1JTIwJTJCMDAwMA",
+      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+      "pubDate": "Tue, 22 Dec 2026 05:48:35 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYmVhdXRpZnVscHVibGljZGF0YS5jb20lMkZwbGFjZXMtcmVuYW1lZCUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LmJlYXV0aWZ1bHB1YmxpY2RhdGEuY29tJTJGcGxhY2VzLXJlbmFtZWQlMkYlN0NBJTIwbWFwJTIwb2YlMjBhbG1vc3QlMjA0MGslMjBwbGFjZXMlMjBpbiUyMHRoZSUyMFVTJTIwdGhhdCUyMGhhdmUlMjBiZWVuJTIwcmVuYW1lZCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDAxMDExJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjIlMjBEZWMlMjAyMDI2JTIwMDIlM0EzOSUzQTQ1JTIwJTJCMDAwMA",
+      "title": "A map of almost 40k places in the US that have been renamed",
+      "pubDate": "Tue, 22 Dec 2026 02:39:45 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
     }
   ]

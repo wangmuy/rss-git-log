@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-20",
     "newestItemDate": "2026-12-20",
-    "itemCount": 34,
-    "generatedAt": "2026-12-22T06:51:12.661Z"
+    "itemCount": 36,
+    "generatedAt": "2026-12-22T15:58:04.820Z"
   },
   "items": [
     {
@@ -210,6 +210,18 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ0aGVqcHN0ZXIub3JnLnVrJTJGYmxvZyUyRmJsb2ctMjAyNi0xMi0xNiUyRiU3Q2h0dHBzJTNBJTJGJTJGdGhlanBzdGVyLm9yZy51ayUyRmJsb2clMkZibG9nLTIwMjYtMTItMTYlMkYlN0NBbiUyMFVubmVjY2Vzc2FyeSUyME51bWJlciUyMG9mJTIwQWxwaGFzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5ODE2OTMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyMCUyMERlYyUyMDIwMjYlMjAyMSUzQTA0JTNBMTYlMjAlMkIwMDAw",
       "title": "An Unneccessary Number of Alphas",
       "pubDate": "Sun, 20 Dec 2026 21:04:16 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhbXBpeGEuY29tJTJGYmxvZyUyRjI2LTQzNS1udW1iZXJzLWhvdy1zbWFsbC1hLW5ldXJhbC12b2ljZS1jYW4tZ2V0JTJGJTdDaHR0cHMlM0ElMkYlMkZhbXBpeGEuY29tJTJGYmxvZyUyRjI2LTQzNS1udW1iZXJzLWhvdy1zbWFsbC1hLW5ldXJhbC12b2ljZS1jYW4tZ2V0JTJGJTdDMjYlMkM0MzUlMjBudW1iZXJzJTNBJTIwaG93JTIwc21hbGwlMjBhJTIwbmV1cmFsJTIwVFRTJTIwY2FuJTIwZ2V0JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5ODI3NTQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyMCUyMERlYyUyMDIwMjYlMjAyMiUzQTQ5JTNBMTMlMjAlMkIwMDAw",
+      "title": "26,435 numbers: how small a neural TTS can get",
+      "pubDate": "Sun, 20 Dec 2026 22:49:13 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZyYWlsc2F0c2NhbGUuY29tJTJGMjAyNi0xMi0xOS1ydWJ5LTQtMS1pcy10aGUtbW9zdC1tZW1vcnktZWZmaWNpZW50LXZlcnNpb24tb2YtcnVieSUyRiU3Q2h0dHBzJTNBJTJGJTJGcmFpbHNhdHNjYWxlLmNvbSUyRjIwMjYtMTItMTktcnVieS00LTEtaXMtdGhlLW1vc3QtbWVtb3J5LWVmZmljaWVudC12ZXJzaW9uLW9mLXJ1YnklMkYlN0NSdWJ5JTIwNC4xJTIwSXMlMjB0aGUlMjBNb3N0JTIwTWVtb3J5JTIwRWZmaWNpZW50JTIwVmVyc2lvbiUyMG9mJTIwUnVieSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTc1NDU5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjAlMjBEZWMlMjAyMDI2JTIwMTAlM0E0NCUzQTMwJTIwJTJCMDAwMA",
+      "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
+      "pubDate": "Sun, 20 Dec 2026 10:44:30 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-20-0.json"
     }
   ]

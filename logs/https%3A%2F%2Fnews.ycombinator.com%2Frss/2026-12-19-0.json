@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-19",
     "newestItemDate": "2026-12-19",
-    "itemCount": 42,
-    "generatedAt": "2026-12-22T06:51:12.661Z"
+    "itemCount": 43,
+    "generatedAt": "2026-12-22T15:58:04.820Z"
   },
   "items": [
     {
@@ -258,6 +258,12 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZhbmRvbmxhYnMuY29tJTJGZXZhbHMlMkZ2ZW5kaW5nLWJlbmNoLTMlN0NodHRwcyUzQSUyRiUyRmFuZG9ubGFicy5jb20lMkZldmFscyUyRnZlbmRpbmctYmVuY2gtMyU3Q1ZlbmRpbmctQmVuY2glMjAzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NjA0ODglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTYXQlMkMlMjAxOSUyMERlYyUyMDIwMjYlMjAwMiUzQTA3JTNBNTclMjAlMkIwMDAw",
       "title": "Vending-Bench 3",
       "pubDate": "Sat, 19 Dec 2026 02:07:57 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-19-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtYXN0ZXJzLmJlc3Bva2UtZGlzY292ZXJ5LmNvbSUyRmludGVydmlld3MlMkZ0aGUtc3dvcmQtcG9saXNoZXItd2hvLWNob29zZXMtbm90LXRvLWZpbmlzaCU3Q2h0dHBzJTNBJTJGJTJGbWFzdGVycy5iZXNwb2tlLWRpc2NvdmVyeS5jb20lMkZpbnRlcnZpZXdzJTJGdGhlLXN3b3JkLXBvbGlzaGVyLXdoby1jaG9vc2VzLW5vdC10by1maW5pc2glN0NUaGUlMjBTd29yZCUyMFBvbGlzaGVyJTIwV2hvJTIwQ2hvb3NlcyUyME5vdCUyMHRvJTIwRmluaXNoJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTA5NzAwODglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTYXQlMkMlMjAxOSUyMERlYyUyMDIwMjYlMjAyMCUzQTU4JTNBMzElMjAlMkIwMDAw",
+      "title": "The Sword Polisher Who Chooses Not to Finish",
+      "pubDate": "Sat, 19 Dec 2026 20:58:31 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-19-0.json"
     }
   ]
