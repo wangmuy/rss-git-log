@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-23",
     "newestItemDate": "2026-12-23",
-    "itemCount": 37,
-    "generatedAt": "2026-12-23T15:52:19.575Z"
+    "itemCount": 51,
+    "generatedAt": "2026-12-23T21:23:54.081Z"
   },
   "items": [
     {
@@ -228,6 +228,90 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZwbGF0Zm9ybS5raW1pLmFpJTJGZG9jcyUyRmd1aWRlJTJGa2ltaS1rMy0yLWZsYXNoLXF1aWNrc3RhcnQlN0NodHRwcyUzQSUyRiUyRnBsYXRmb3JtLmtpbWkuYWklMkZkb2NzJTJGZ3VpZGUlMkZraW1pLWszLTItZmxhc2gtcXVpY2tzdGFydCU3Q01vb25zaG90JTIwS2ltaSUyMDMuMiUyMEZsYXNoJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwMTkxNzYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAyMyUyMERlYyUyMDIwMjYlMjAwNiUzQTI3JTNBMzQlMjAlMkIwMDAw",
       "title": "Moonshot Kimi 3.2 Flash",
       "pubDate": "Wed, 23 Dec 2026 06:27:34 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDI4NzA0JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDI4NzA0JTdDQXNrJTIwSE4lM0ElMjBCb29rcyUyMHdoZXJlJTIwb25lJTIwcGFnZSUyMGhvbGRzJTIwd2hhdCUyMHRvb2slMjB5b3UlMjB5ZWFycyUyMHRvJTIwbGVhcm4lM0YlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTAyODcwNCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDIzJTIwRGVjJTIwMjAyNiUyMDIwJTNBNDklM0ExOCUyMCUyQjAwMDA",
+      "title": "Ask HN: Books where one page holds what took you years to learn?",
+      "pubDate": "Wed, 23 Dec 2026 20:49:18 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZoZXhhZ29ubWF0aC5vcmclMkYyNjEyLjA2Mjk4djElN0NodHRwcyUzQSUyRiUyRmhleGFnb25tYXRoLm9yZyUyRjI2MTIuMDYyOTh2MSU3Q0ludGVnZXIlMjBGYWN0b3JpemF0aW9uJTIwUmVkdWNlcyUyMHRvJTIwRmluZGluZyUyME5hc2glMjBFcXVpbGlicml1bSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDI4NjYxJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMjMlMjBEZWMlMjAyMDI2JTIwMjAlM0E0NSUzQTM1JTIwJTJCMDAwMA",
+      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+      "pubDate": "Wed, 23 Dec 2026 20:45:35 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cucGVycGxleGl0eS5haSUyRmh1YiUyRmJsb2clMkZpbnRyb2R1Y2luZy1wZXJwbGV4aXR5LWZvci1lbmdpbmVlcmluZyU3Q2h0dHBzJTNBJTJGJTJGd3d3LnBlcnBsZXhpdHkuYWklMkZodWIlMkZibG9nJTJGaW50cm9kdWNpbmctcGVycGxleGl0eS1mb3ItZW5naW5lZXJpbmclN0NQZXJwbGV4aXR5JTIwZm9yJTIwRW5naW5lZXJpbmclN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTAyODYyMCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDIzJTIwRGVjJTIwMjAyNiUyMDIwJTNBNDElM0E1MyUyMCUyQjAwMDA",
+      "title": "Perplexity for Engineering",
+      "pubDate": "Wed, 23 Dec 2026 20:41:53 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cCUzQSUyRiUyRnd3dy5yaWdodG8uY29tJTJGMjAyMSUyRjEyJTJGcmV2ZXJzZS1lbmdpbmVlcmluZy10aW55LTE5ODBzLWNoaXAuaHRtbCU3Q2h0dHAlM0ElMkYlMkZ3d3cucmlnaHRvLmNvbSUyRjIwMjElMkYxMiUyRnJldmVyc2UtZW5naW5lZXJpbmctdGlueS0xOTgwcy1jaGlwLmh0bWwlN0NSZXZlcnNlLWVuZ2luZWVyaW5nJTIwYSUyMHRpbnklMjAxOTgwcyUyMGNoaXAlMjB0aGF0JTIwcGxheXMlMjBDaHJpc3RtYXMlMjB0dW5lcyUyMCgyMDIxKSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDI4MTU0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMjMlMjBEZWMlMjAyMDI2JTIwMjAlM0EwMiUzQTExJTIwJTJCMDAwMA",
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "pubDate": "Wed, 23 Dec 2026 20:02:11 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZlMmIuZGV2JTJGcmVzb3VyY2VzJTJGZmlyZWNyYWNrZXItdnMtZ3Zpc29yLWZvci1haS1hZ2VudC1zYW5kYm94ZXMlN0NodHRwcyUzQSUyRiUyRmUyYi5kZXYlMkZyZXNvdXJjZXMlMkZmaXJlY3JhY2tlci12cy1ndmlzb3ItZm9yLWFpLWFnZW50LXNhbmRib3hlcyU3Q0ZpcmVjcmFja2VyJTIwdnMuJTIwR1Zpc29yJTIwZm9yJTIwQUklMjBBZ2VudCUyMFNhbmRib3hlcyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDI4MDgzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMjMlMjBEZWMlMjAyMDI2JTIwMTklM0E1NiUzQTI1JTIwJTJCMDAwMA",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "pubDate": "Wed, 23 Dec 2026 19:56:25 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDI3NzA3JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDI3NzA3JTdDVGVsbCUyMEhOJTNBJTIwT3BlbkFJJTIwaXMlMjBuZXJmaW5nJTIwdGhlaXIlMjBtb2RlbHMlMjB0b28lMkMlMjBldmVuJTIwd2l0aCUyMERheWJyZWFrJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwMjc3MDclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAyMyUyMERlYyUyMDIwMjYlMjAxOSUzQTI2JTNBMjElMjAlMkIwMDAw",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "pubDate": "Wed, 23 Dec 2026 19:26:21 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZsb25nbm93Lm9yZyUyRmlkZWFzJTJGZGlnaXRhbC1tb25hc3RpY2lzbS1iZW5lZGljdC1qb2huLWxhc3QlMkYlN0NodHRwcyUzQSUyRiUyRmxvbmdub3cub3JnJTJGaWRlYXMlMkZkaWdpdGFsLW1vbmFzdGljaXNtLWJlbmVkaWN0LWpvaG4tbGFzdCUyRiU3Q1RoZSUyMFRlY2hub2JlbmVkaWN0aW5lJTIwV2F5JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwMjc2NTAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAyMyUyMERlYyUyMDIwMjYlMjAxOSUzQTIxJTNBMzAlMjAlMkIwMDAw",
+      "title": "The Technobenedictine Way",
+      "pubDate": "Wed, 23 Dec 2026 19:21:30 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZxdWluLmZ5aSUyRnBvc3RzJTJGc2t5bWFsbC5odG1sJTdDaHR0cHMlM0ElMkYlMkZxdWluLmZ5aSUyRnBvc3RzJTJGc2t5bWFsbC5odG1sJTdDV2hhdCUyMGhhcHBlbmVkJTIwdG8lMjBTa3lNYWxsJ3MlMjBJUCUyMGFkZHJlc3NlcyUzRiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDI2NDg4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMjMlMjBEZWMlMjAyMDI2JTIwMTclM0E1OCUzQTM5JTIwJTJCMDAwMA",
+      "title": "What happened to SkyMall's IP addresses?",
+      "pubDate": "Wed, 23 Dec 2026 17:58:39 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYWRyaWFua3JlYnMuY2glMkZobi1sYWItc2VudGltZW50JTJGJTdDaHR0cHMlM0ElMkYlMkZ3d3cuYWRyaWFua3JlYnMuY2glMkZobi1sYWItc2VudGltZW50JTJGJTdDU2hvdyUyMEhOJTNBJTIwVHJhY2tpbmclMjBITiUyMHNlbnRpbWVudCUyMG9uJTIwQUklMjBsYWJzJTIwYW5kJTIwdGhlaXIlMjBtb2RlbHMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTAyNjMzMiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDIzJTIwRGVjJTIwMjAyNiUyMDE3JTNBNDYlM0E1MCUyMCUyQjAwMDA",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "pubDate": "Wed, 23 Dec 2026 17:46:50 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYmFzZXRlbi5jbyUyRmJsb2clMkZpbmZlcmVuY2UtZW5naW5lZXJpbmctZm9yLWRlY2lzaW9uLW1vZGVscyUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LmJhc2V0ZW4uY28lMkZibG9nJTJGaW5mZXJlbmNlLWVuZ2luZWVyaW5nLWZvci1kZWNpc2lvbi1tb2RlbHMlMkYlN0NJbmZlcmVuY2UlMjBlbmdpbmVlcmluZyUyMGZvciUyMGRlY2lzaW9uJTIwbW9kZWxzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwMjU5MDQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAyMyUyMERlYyUyMDIwMjYlMjAxNyUzQTE1JTNBMTUlMjAlMkIwMDAw",
+      "title": "Inference engineering for decision models",
+      "pubDate": "Wed, 23 Dec 2026 17:15:15 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZlaWVpby5nYW1lcyUyRnNoZWxsdmV0aWNhJTJGJTdDaHR0cHMlM0ElMkYlMkZlaWVpby5nYW1lcyUyRnNoZWxsdmV0aWNhJTJGJTdDU2hlbGx2ZXRpY2ElN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTAyNTg4NSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDIzJTIwRGVjJTIwMjAyNiUyMDE3JTNBMTMlM0E0OCUyMCUyQjAwMDA",
+      "title": "Shellvetica",
+      "pubDate": "Wed, 23 Dec 2026 17:13:48 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cudmVjdG9yd2FyZS5jb20lMkZibG9nJTJGYmVhdGluZy1jdWRhLXdpdGgtb3JkaW5hcnktcnVzdCUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LnZlY3RvcndhcmUuY29tJTJGYmxvZyUyRmJlYXRpbmctY3VkYS13aXRoLW9yZGluYXJ5LXJ1c3QlMkYlN0NCZWF0aW5nJTIwb3B0aW1pemVkJTIwQ1VEQSUyMHdpdGglMjBvcmRpbmFyeSUyMFJ1c3QlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTAyNTI2MCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDIzJTIwRGVjJTIwMjAyNiUyMDE2JTNBMjklM0EyMCUyMCUyQjAwMDA",
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "pubDate": "Wed, 23 Dec 2026 16:29:20 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuY29uc3RydWN0aW9uLXBoeXNpY3MuY29tJTJGcCUyRmlzLXRlY2hub2xvZ2ljYWwtc3RhZ25hdGlvbi1iZWhpbmQlN0NodHRwcyUzQSUyRiUyRnd3dy5jb25zdHJ1Y3Rpb24tcGh5c2ljcy5jb20lMkZwJTJGaXMtdGVjaG5vbG9naWNhbC1zdGFnbmF0aW9uLWJlaGluZCU3Q0lzJTIwdGVjaG5vbG9naWNhbCUyMHN0YWduYXRpb24lMjBiZWhpbmQlMjBjb25zdHJ1Y3Rpb24ncyUyMHBvb3IlMjBwcm9kdWN0aXZpdHklM0YlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTAyMzg3MSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDIzJTIwRGVjJTIwMjAyNiUyMDE0JTNBNTIlM0EyOCUyMCUyQjAwMDA",
+      "title": "Is technological stagnation behind construction's poor productivity?",
+      "pubDate": "Wed, 23 Dec 2026 14:52:28 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ5bGUuZmklMkZhJTJGNzQtMjAyNjM4OTMlN0NodHRwcyUzQSUyRiUyRnlsZS5maSUyRmElMkY3NC0yMDI2Mzg5MyU3Q0FpciUyMEZvcmNlJTIwc2hvb3RzJTIwZG93biUyMHByb2JhYmxlJTIwZHJvbmUlMjBzdXNwZWN0ZWQlMjBvZiUyMHZpb2xhdGluZyUyMEZpbm5pc2glMjBhaXJzcGFjZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDIzMTUzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMjMlMjBEZWMlMjAyMDI2JTIwMTQlM0EwMCUzQTE5JTIwJTJCMDAwMA",
+      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "pubDate": "Wed, 23 Dec 2026 14:00:19 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
     }
   ]
