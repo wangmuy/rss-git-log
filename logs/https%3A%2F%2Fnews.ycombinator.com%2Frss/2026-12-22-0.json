@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-22",
     "newestItemDate": "2026-12-22",
-    "itemCount": 50,
-    "generatedAt": "2026-12-23T06:14:57.260Z"
+    "itemCount": 52,
+    "generatedAt": "2026-12-23T15:52:19.575Z"
   },
   "items": [
     {
@@ -306,6 +306,18 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGYW5vbWFseWNvJTJGYmxvb2QlN0NodHRwcyUzQSUyRiUyRmdpdGh1Yi5jb20lMkZhbm9tYWx5Y28lMkZibG9vZCU3Q1RoZSUyMEJsb29kJTIwcHJvZ3JhbW1pbmclMjBsYW5ndWFnZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDEzMDE1JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjIlMjBEZWMlMjAyMDI2JTIwMjAlM0EzNyUzQTM1JTIwJTJCMDAwMA",
       "title": "The Blood programming language",
       "pubDate": "Tue, 22 Dec 2026 20:37:35 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ4b3J2b2lkLmNvbSUyRmdhbG9pc19maWVsZHNfZm9yX2dyZWF0X2dvb2RfMDAuaHRtbCU3Q2h0dHBzJTNBJTJGJTJGeG9ydm9pZC5jb20lMkZnYWxvaXNfZmllbGRzX2Zvcl9ncmVhdF9nb29kXzAwLmh0bWwlN0NMZWFybiUyMFlvdSUyMEdhbG9pcyUyMEZpZWxkcyUyMGZvciUyMEdyZWF0JTIwR29vZCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDAyMDU5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjIlMjBEZWMlMjAyMDI2JTIwMDUlM0ExMCUzQTQ3JTIwJTJCMDAwMA",
+      "title": "Learn You Galois Fields for Great Good",
+      "pubDate": "Tue, 22 Dec 2026 05:10:47 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhYXJ0YWthLm1lJTJGY3VybC5odG1sJTdDaHR0cHMlM0ElMkYlMkZhYXJ0YWthLm1lJTJGY3VybC5odG1sJTdDQyUyMEFwcHJlY2lhdGlvbiUzQSUyMEN1cmwlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTAwMTIxNSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDIyJTIwRGVjJTIwMjAyNiUyMDAzJTNBMDUlM0EzMyUyMCUyQjAwMDA",
+      "title": "C Appreciation: Curl",
+      "pubDate": "Tue, 22 Dec 2026 03:05:33 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
     }
   ]
