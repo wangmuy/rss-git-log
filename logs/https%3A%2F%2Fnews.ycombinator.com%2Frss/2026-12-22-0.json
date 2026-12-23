@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-22",
     "newestItemDate": "2026-12-22",
-    "itemCount": 45,
-    "generatedAt": "2026-12-22T21:33:30.557Z"
+    "itemCount": 50,
+    "generatedAt": "2026-12-23T06:14:57.260Z"
   },
   "items": [
     {
@@ -276,6 +276,36 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZiaWtlbnljLm5ldGxpZnkuYXBwJTJGJTdDaHR0cHMlM0ElMkYlMkZiaWtlbnljLm5ldGxpZnkuYXBwJTJGJTdDQmlrZSUyMEFyb3VuZCUyME5ZQyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDAwNTU5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjIlMjBEZWMlMjAyMDI2JTIwMDElM0E0OCUzQTMwJTIwJTJCMDAwMA",
       "title": "Bike Around NYC",
       "pubDate": "Tue, 22 Dec 2026 01:48:30 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0ZWxsdmlvbGV0LmNvbSUyRiU3Q2h0dHBzJTNBJTJGJTJGdGVsbHZpb2xldC5jb20lMkYlN0NWaW9sZXRPUyUzQSUyMFNtYXJ0cGhvbmUlMjBvcGVyYXRpbmclMjBzeXN0ZW0lMjBidWlsdCUyMG9uJTIwdGhlJTIwc2VMNCUyMG1pY3Jva2VybmVsJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwMTUxOTclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyMiUyMERlYyUyMDIwMjYlMjAyMiUzQTQ4JTNBMjQlMjAlMkIwMDAw",
+      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "pubDate": "Tue, 22 Dec 2026 22:48:24 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzb2NpYWwuYW5veGlub24uZGUlMkYlNDBDb2RlYmVyZyUyRjExNzgzMTUwODg5MTQ3OTczMCU3Q2h0dHBzJTNBJTJGJTJGc29jaWFsLmFub3hpbm9uLmRlJTJGJTQwQ29kZWJlcmclMkYxMTc4MzE1MDg4OTE0Nzk3MzAlN0NGb3JnZWpvJTIwc291cmNlJTIwcmVwb3NpdG9yeSUyMGNvbXByb21pc2VkJTIwYnklMjBkaXNncnVudGxlZCUyMGNvbnRyaWJ1dG9yJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwMTUwMjIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyMiUyMERlYyUyMDIwMjYlMjAyMiUzQTM2JTNBMDglMjAlMkIwMDAw",
+      "title": "Forgejo source repository compromised by disgruntled contributor",
+      "pubDate": "Tue, 22 Dec 2026 22:36:08 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtaXN0cmFsLmFpJTJGcHJpY2luZyUyRiU3Q2h0dHBzJTNBJTJGJTJGbWlzdHJhbC5haSUyRnByaWNpbmclMkYlN0NNaXN0cmFsJTIwbGF1bmNoaW5nJTIwbmV3JTIwTWF4LVRpZXIlM0ElMjAlMjQxLjhrJTIwaW4lMjBWaWJlJTIwdXNhZ2UlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTAxNDQ3OSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDIyJTIwRGVjJTIwMjAyNiUyMDIyJTNBMDIlM0EzMyUyMCUyQjAwMDA",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "pubDate": "Tue, 22 Dec 2026 22:02:33 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzaG9wLmJvb3guY29tJTJGcHJvZHVjdHMlMkZwaWNjbyU3Q2h0dHBzJTNBJTJGJTJGc2hvcC5ib294LmNvbSUyRnByb2R1Y3RzJTJGcGljY28lN0NCT09YJTIwUGljY28lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTAxNDA2OSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDIyJTIwRGVjJTIwMjAyNiUyMDIxJTNBMzclM0EwNCUyMCUyQjAwMDA",
+      "title": "BOOX Picco",
+      "pubDate": "Tue, 22 Dec 2026 21:37:04 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGYW5vbWFseWNvJTJGYmxvb2QlN0NodHRwcyUzQSUyRiUyRmdpdGh1Yi5jb20lMkZhbm9tYWx5Y28lMkZibG9vZCU3Q1RoZSUyMEJsb29kJTIwcHJvZ3JhbW1pbmclMjBsYW5ndWFnZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDEzMDE1JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjIlMjBEZWMlMjAyMDI2JTIwMjAlM0EzNyUzQTM1JTIwJTJCMDAwMA",
+      "title": "The Blood programming language",
+      "pubDate": "Tue, 22 Dec 2026 20:37:35 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
     }
   ]

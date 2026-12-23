@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-21",
     "newestItemDate": "2026-12-21",
-    "itemCount": 46,
-    "generatedAt": "2026-12-22T21:33:30.557Z"
+    "itemCount": 49,
+    "generatedAt": "2026-12-23T06:14:57.260Z"
   },
   "items": [
     {
@@ -282,6 +282,24 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ3Z250di5jb20lMkZuZXdzJTJGY292ZXItc3RvcnklMkZjaGljYWdvcy1sYXN0LW1hbnVhbGx5LW9wZXJhdGVkLXB1YmxpYy1lbGV2YXRvcnMtcmV0aXJlLWFmdGVyLW1vcmUtdGhhbi1hLWNlbnR1cnklMkYlN0NodHRwcyUzQSUyRiUyRndnbnR2LmNvbSUyRm5ld3MlMkZjb3Zlci1zdG9yeSUyRmNoaWNhZ29zLWxhc3QtbWFudWFsbHktb3BlcmF0ZWQtcHVibGljLWVsZXZhdG9ycy1yZXRpcmUtYWZ0ZXItbW9yZS10aGFuLWEtY2VudHVyeSUyRiU3Q0NoaWNhZ28ncyUyMGxhc3QlMjBtYW51YWwlMjBwdWJsaWMlMjBlbGV2YXRvcnMlMjByZXRpcmUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MDk4MzgxOSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDIxJTIwRGVjJTIwMjAyNiUyMDAxJTNBMDAlM0EzOSUyMCUyQjAwMDA",
       "title": "Chicago's last manual public elevators retire",
       "pubDate": "Mon, 21 Dec 2026 01:00:39 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-21-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXh0anMub3JnJTJGZG9jcyUyRmFwcCUyRmFwaS1yZWZlcmVuY2UlMkZmaWxlLWNvbnZlbnRpb25zJTJGcm91dGUtZ28lN0NodHRwcyUzQSUyRiUyRm5leHRqcy5vcmclMkZkb2NzJTJGYXBwJTJGYXBpLXJlZmVyZW5jZSUyRmZpbGUtY29udmVudGlvbnMlMkZyb3V0ZS1nbyU3Q05leHQuanMlMjBub3clMjBzdXBwb3J0cyUyMEdvJTIwcm91dGUlMjBoYW5kbGVycyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTkxOTQ1JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMjElMjBEZWMlMjAyMDI2JTIwMTUlM0EyNiUzQTUxJTIwJTJCMDAwMA",
+      "title": "Next.js now supports Go route handlers",
+      "pubDate": "Mon, 21 Dec 2026 15:26:51 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-21-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGcmRhdW0lMkZyZWt1cnNpdiU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRnJkYXVtJTJGcmVrdXJzaXYlN0NBJTIwcmVjb25zdHJ1Y3Rpb24lMjBvZiUyMHRoZSUyMDE5ODBzJTIwJTIyUmVrdXJzaXYlMjIlMjBvYmplY3Qtb3JpZW50ZWQlMjBjb21wdXRlciUyQyUyMGluJTIwRlBHQSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTkxNzgzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMjElMjBEZWMlMjAyMDI2JTIwMTUlM0ExNyUzQTUwJTIwJTJCMDAwMA",
+      "title": "A reconstruction of the 1980s \"Rekursiv\" object-oriented computer, in FPGA",
+      "pubDate": "Mon, 21 Dec 2026 15:17:50 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-21-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ1dGNjLnV0b3JvbnRvLmNhJTJGfmNrcyUyRnNwYWNlJTJGYmxvZyUyRnN5c2FkbWluJTJGU3RhYmxlVmVyc2lvbnNMaWtlbHlOb01vcmUlN0NodHRwcyUzQSUyRiUyRnV0Y2MudXRvcm9udG8uY2ElMkZ+Y2tzJTJGc3BhY2UlMkZibG9nJTJGc3lzYWRtaW4lMkZTdGFibGVWZXJzaW9uc0xpa2VseU5vTW9yZSU3Q1dlJ3JlJTIwcHJvYmFibHklMjBsb29raW5nJTIwYXQlMjB0aGUlMjBlbmQlMjBvZiUyMHJ1bm5pbmclMjAlMjJzdGFibGUlMjB2ZXJzaW9ucyUyMiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTg0ODc5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMjElMjBEZWMlMjAyMDI2JTIwMDMlM0EwNSUzQTAyJTIwJTJCMDAwMA",
+      "title": "We're probably looking at the end of running \"stable versions\"",
+      "pubDate": "Mon, 21 Dec 2026 03:05:02 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-21-0.json"
     }
   ]
