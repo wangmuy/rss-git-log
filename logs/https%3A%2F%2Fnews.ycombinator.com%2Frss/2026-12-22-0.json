@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-22",
     "newestItemDate": "2026-12-22",
-    "itemCount": 60,
-    "generatedAt": "2026-12-24T06:23:09.770Z"
+    "itemCount": 62,
+    "generatedAt": "2026-12-24T15:46:08.433Z"
   },
   "items": [
     {
@@ -366,6 +366,18 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZib3Jpc2NoZXJueS5jb20lMkZhaSUyRjIwMjYlMkYxMiUyRjIxJTJGc29mdHdhcmUtc2luZ3VsYXJpdHkuaHRtbCU3Q2h0dHBzJTNBJTJGJTJGYm9yaXNjaGVybnkuY29tJTJGYWklMkYyMDI2JTJGMTIlMkYyMSUyRnNvZnR3YXJlLXNpbmd1bGFyaXR5Lmh0bWwlN0NXZSUyMGFyZSUyMGVudGVyaW5nJTIwdGhlJTIwc29mdHdhcmUlMjBzaW5ndWxhcml0eSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTk5NzY5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjIlMjBEZWMlMjAyMDI2JTIwMDAlM0EyMiUzQTQ0JTIwJTJCMDAwMA",
       "title": "We are entering the software singularity",
       "pubDate": "Tue, 22 Dec 2026 00:22:44 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZmZWRlbWFnbmFuaS5naXRodWIuaW8lMkZsbG0lMkYyMDI2JTJGMTIlMkYwNyUyRnVnbHktYnV0LWZhc3QtZG90LXByb2R1Y3QuaHRtbCU3Q2h0dHBzJTNBJTJGJTJGZmVkZW1hZ25hbmkuZ2l0aHViLmlvJTJGbGxtJTJGMjAyNiUyRjEyJTJGMDclMkZ1Z2x5LWJ1dC1mYXN0LWRvdC1wcm9kdWN0Lmh0bWwlN0NVZ2x5JTIwKEJ1dCUyMEZhc3QpJTIwRG90JTIwUHJvZHVjdCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDE0Mzk0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjIlMjBEZWMlMjAyMDI2JTIwMjElM0E1NyUzQTQzJTIwJTJCMDAwMA",
+      "title": "Ugly (But Fast) Dot Product",
+      "pubDate": "Tue, 22 Dec 2026 21:57:43 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0aGlua2luZ21hY2hpbmVzLmFpJTJGbmV3cyUyRmlua2xpbmctaW50ZXJhY3Rpb24lMkYlN0NodHRwcyUzQSUyRiUyRnRoaW5raW5nbWFjaGluZXMuYWklMkZuZXdzJTJGaW5rbGluZy1pbnRlcmFjdGlvbiUyRiU3Q05ldyUyMElua2xpbmclMjBJbnRlcmFjdGlvbiUyME1vZGVsJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwMTE0NzclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyMiUyMERlYyUyMDIwMjYlMjAxOSUzQTAzJTNBNTYlMjAlMkIwMDAw",
+      "title": "New Inkling Interaction Model",
+      "pubDate": "Tue, 22 Dec 2026 19:03:56 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
     }
   ]

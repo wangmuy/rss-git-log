@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-23",
     "newestItemDate": "2026-12-23",
-    "itemCount": 62,
-    "generatedAt": "2026-12-24T06:23:09.770Z"
+    "itemCount": 65,
+    "generatedAt": "2026-12-24T15:46:08.433Z"
   },
   "items": [
     {
@@ -378,6 +378,24 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZwYXVsaXJpc2guZ2l0aHViLmlvJTJGY2hyb21hdHlwZSUyRiU3Q2h0dHBzJTNBJTJGJTJGcGF1bGlyaXNoLmdpdGh1Yi5pbyUyRmNocm9tYXR5cGUlMkYlN0NDaHJvbWFUeXBlJTNBJTIwU3ludGF4JTIwSGlnaGxpZ2h0aW5nJTIwQmFrZWQlMjBpbnRvJTIwdGhlJTIwRm9udCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDE2Mzg0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMjMlMjBEZWMlMjAyMDI2JTIwMDAlM0EyNSUzQTQ0JTIwJTJCMDAwMA",
       "title": "ChromaType: Syntax Highlighting Baked into the Font",
       "pubDate": "Wed, 23 Dec 2026 00:25:44 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuaG90Y2Fycy5jb20lMkZwb250aWFjLW1hZGUtanVzdC03Mi1sYXN0LWdyZWF0LW11c2NsZS1jYXIlMkYlN0NodHRwcyUzQSUyRiUyRnd3dy5ob3RjYXJzLmNvbSUyRnBvbnRpYWMtbWFkZS1qdXN0LTcyLWxhc3QtZ3JlYXQtbXVzY2xlLWNhciUyRiU3Q1BvbnRpYWMlMjBNYWRlJTIwSnVzdCUyMDcyJTIwb2YlMjB0aGUlMjBMYXN0JTIwR3JlYXQlMjBNdXNjbGUlMjBDYXIlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTAyMjUwOSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDIzJTIwRGVjJTIwMjAyNiUyMDEzJTNBMDMlM0EzNiUyMCUyQjAwMDA",
+      "title": "Pontiac Made Just 72 of the Last Great Muscle Car",
+      "pubDate": "Wed, 23 Dec 2026 13:03:36 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cud2lyZWQuY29tJTJGc3RvcnklMkZmb3JtZXItc3R1ZGVudC10cmlja2VkLW1lLWZvci1uZXcteW9yay10aW1lcy1zdG9yeS1hYm91dC1haSUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LndpcmVkLmNvbSUyRnN0b3J5JTJGZm9ybWVyLXN0dWRlbnQtdHJpY2tlZC1tZS1mb3ItbmV3LXlvcmstdGltZXMtc3RvcnktYWJvdXQtYWklMkYlN0NBJTIwRm9ybWVyJTIwU3R1ZGVudCUyMFRyaWNrZWQlMjBNZSUyMGZvciUyMGElMjBOWVQlMjBTdG9yeSUyMEFib3V0JTIwQUkuJTIwSGUlMjBNaXNzZWQlMjB0aGUlMjBQb2ludCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDIyMjA0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMjMlMjBEZWMlMjAyMDI2JTIwMTIlM0EzNSUzQTA5JTIwJTJCMDAwMA",
+      "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+      "pubDate": "Wed, 23 Dec 2026 12:35:09 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjb21tdW5pdHlzYW5zLmNvbSUyRiU3Q2h0dHBzJTNBJTJGJTJGY29tbXVuaXR5c2Fucy5jb20lMkYlN0NDb21tdW5pdHklMjBTYW5zJTNBJTIwYW4lMjBhdmVyYWdlJTIwb2YlMjBjcm93ZHNvdXJjZWQlMjBoYW5kd3JpdGluZyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDE2OTU4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMjMlMjBEZWMlMjAyMDI2JTIwMDElM0EyNSUzQTIxJTIwJTJCMDAwMA",
+      "title": "Community Sans: an average of crowdsourced handwriting",
+      "pubDate": "Wed, 23 Dec 2026 01:25:21 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
     }
   ]
