@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-23",
     "newestItemDate": "2026-12-23",
-    "itemCount": 51,
-    "generatedAt": "2026-12-23T21:23:54.081Z"
+    "itemCount": 62,
+    "generatedAt": "2026-12-24T06:23:09.770Z"
   },
   "items": [
     {
@@ -312,6 +312,72 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ5bGUuZmklMkZhJTJGNzQtMjAyNjM4OTMlN0NodHRwcyUzQSUyRiUyRnlsZS5maSUyRmElMkY3NC0yMDI2Mzg5MyU3Q0FpciUyMEZvcmNlJTIwc2hvb3RzJTIwZG93biUyMHByb2JhYmxlJTIwZHJvbmUlMjBzdXNwZWN0ZWQlMjBvZiUyMHZpb2xhdGluZyUyMEZpbm5pc2glMjBhaXJzcGFjZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDIzMTUzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMjMlMjBEZWMlMjAyMDI2JTIwMTQlM0EwMCUzQTE5JTIwJTJCMDAwMA",
       "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
       "pubDate": "Wed, 23 Dec 2026 14:00:19 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtaWNqbS5jb20lMkZibG9nJTJGb3B1cy01LjYtbW9zdC1jb25kZXNjZW5kaW5nJTJGJTdDaHR0cHMlM0ElMkYlMkZtaWNqbS5jb20lMkZibG9nJTJGb3B1cy01LjYtbW9zdC1jb25kZXNjZW5kaW5nJTJGJTdDT3B1cyUyMDUuNiUyMHBhc3NlcyUyME9wdXMlMjA1LjUlMjBhcyUyMG1vc3QlMjBjb25kZXNjZW5kaW5nJTIwbW9kZWwlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTAzMDg3MyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDIzJTIwRGVjJTIwMjAyNiUyMDIzJTNBNTMlM0EzMiUyMCUyQjAwMDA",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "pubDate": "Wed, 23 Dec 2026 23:53:32 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkZXZpbi5haSUyRmJsb2clMkZuZW9uLXZzLW9wdXMlN0NodHRwcyUzQSUyRiUyRmRldmluLmFpJTJGYmxvZyUyRm5lb24tdnMtb3B1cyU3Q05lb24lMjB2cy4lMjBPcHVzJTNBJTIwd2UlMjBtZWFzdXJlZCUyMHdoYXQlMjBiZW5jaG1hcmtzJTIwY2FuJ3QlMjB0ZWxsJTIweW91JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwMzA4NTElMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAyMyUyMERlYyUyMDIwMjYlMjAyMyUzQTUxJTNBMDclMjAlMkIwMDAw",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "pubDate": "Wed, 23 Dec 2026 23:51:07 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZidW1iZXJzaG9vdHNvZnQud29yZHByZXNzLmNvbSUyRjIwMjYlMkYxMiUyRjE5JTJGZG9zZW1iZXItMjAyNi1zdXBlci12Z2EtYW5kLXRoZS1lZGdlLW9mLXllc3RlcmRheSUyRiU3Q2h0dHBzJTNBJTJGJTJGYnVtYmVyc2hvb3Rzb2Z0LndvcmRwcmVzcy5jb20lMkYyMDI2JTJGMTIlMkYxOSUyRmRvc2VtYmVyLTIwMjYtc3VwZXItdmdhLWFuZC10aGUtZWRnZS1vZi15ZXN0ZXJkYXklMkYlN0NET1NlbWJlciUyMDIwMjYlM0ElMjBTdXBlciUyMFZHQSUyMGFuZCUyMHRoZSUyMEVkZ2UlMjBvZiUyMFllc3RlcmRheSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDMwNTYxJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMjMlMjBEZWMlMjAyMDI2JTIwMjMlM0EyMiUzQTE3JTIwJTJCMDAwMA",
+      "title": "DOSember 2026: Super VGA and the Edge of Yesterday",
+      "pubDate": "Wed, 23 Dec 2026 23:22:17 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZsaXRob3dhci5jb20lMkZzdGFuZC13aXRoLWFzbWwlMkYlN0NodHRwcyUzQSUyRiUyRmxpdGhvd2FyLmNvbSUyRnN0YW5kLXdpdGgtYXNtbCUyRiU3Q0klMjBTdGFuZCUyMHdpdGglMjBBU01MJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwMzA0NDYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAyMyUyMERlYyUyMDIwMjYlMjAyMyUzQTEwJTNBMTAlMjAlMkIwMDAw",
+      "title": "I Stand with ASML",
+      "pubDate": "Wed, 23 Dec 2026 23:10:10 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZydW5iZXlvbmRyZWFsaXR5LmNvbSUyRiU3Q2h0dHBzJTNBJTJGJTJGcnVuYmV5b25kcmVhbGl0eS5jb20lMkYlN0NPbm8tU2VuZGFpJTIwTW9kZWwlMjA3JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwMzAzOTIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAyMyUyMERlYyUyMDIwMjYlMjAyMyUzQTA2JTNBMDYlMjAlMkIwMDAw",
+      "title": "Ono-Sendai Model 7",
+      "pubDate": "Wed, 23 Dec 2026 23:06:06 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZwaW9uLmx5JTJGYmxvZyUyRnRoZS10cmFnZWR5LW9mLXdlYnJ0YyUyRiU3Q2h0dHBzJTNBJTJGJTJGcGlvbi5seSUyRmJsb2clMkZ0aGUtdHJhZ2VkeS1vZi13ZWJydGMlMkYlN0NUaGUlMjBUcmFnZWR5JTIwb2YlMjBXZWJSVEMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTAyOTY4MCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDIzJTIwRGVjJTIwMjAyNiUyMDIyJTNBMTIlM0EyMiUyMCUyQjAwMDA",
+      "title": "The Tragedy of WebRTC",
+      "pubDate": "Wed, 23 Dec 2026 22:12:22 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZqYW1hbmV0d29yay5jb20lMkZqb3VybmFscyUyRmphbWElMkZmdWxsYXJ0aWNsZSUyRjI4NTg2MjMlM0ZndWVzdEFjY2Vzc0tleSUzRDlhMGE5YmQzLTk1NWQtNDRlYy1iZGI1LTMwMDY4OGVlNDczZSU3Q2h0dHBzJTNBJTJGJTJGamFtYW5ldHdvcmsuY29tJTJGam91cm5hbHMlMkZqYW1hJTJGZnVsbGFydGljbGUlMkYyODU4NjIzJTNGZ3Vlc3RBY2Nlc3NLZXklM0Q5YTBhOWJkMy05NTVkLTQ0ZWMtYmRiNS0zMDA2ODhlZTQ3M2UlN0NERUElMjBSdWxlJTIwUGVybWFuZW50bHklMjBBbGxvd3MlMjBDb250cm9sbGVkJTIwU3Vic3RhbmNlJTIwUHJlc2NyaWJpbmclMjB2aWElMjBUZWxlaGVhbHRoJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwMjkwMjglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAyMyUyMERlYyUyMDIwMjYlMjAyMSUzQTE4JTNBMTUlMjAlMkIwMDAw",
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "pubDate": "Wed, 23 Dec 2026 21:18:15 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuaGlwcG9jcmF0aWNwb3N0LmNvbSUyRmhlYXJ0LWx1bmclMkZleGVyY2lzZS1kb2VzLW5vdC1jYXVzZS1hdHJpYWwtZmlicmlsbGF0aW9uLWluLW1lbiUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LmhpcHBvY3JhdGljcG9zdC5jb20lMkZoZWFydC1sdW5nJTJGZXhlcmNpc2UtZG9lcy1ub3QtY2F1c2UtYXRyaWFsLWZpYnJpbGxhdGlvbi1pbi1tZW4lMkYlN0NFeGVyY2lzZSUyMGRvZXMlMjBub3QlMjBjYXVzZSUyMGF0cmlhbCUyMGZpYnJpbGxhdGlvbiUyMGluJTIwbWVuJTJDJTIwbmV3JTIwcmVzZWFyY2glMjBzdWdnZXN0cyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDI4ODcxJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMjMlMjBEZWMlMjAyMDI2JTIwMjElM0EwNCUzQTQxJTIwJTJCMDAwMA",
+      "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
+      "pubDate": "Wed, 23 Dec 2026 21:04:41 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZwYWdlZG91dC5pbnN0aXR1dGUlMkZkb3dubG9hZCUyRlBhZ2VkT3V0XzAxMC5wZGYlN0NodHRwcyUzQSUyRiUyRnBhZ2Vkb3V0Lmluc3RpdHV0ZSUyRmRvd25sb2FkJTJGUGFnZWRPdXRfMDEwLnBkZiU3Q1BhZ2VkJTIwT3V0JTIwSXNzdWUlMjAlMjMxMCUyMCU1QnBkZiU1RCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDI4NzgwJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMjMlMjBEZWMlMjAyMDI2JTIwMjAlM0E1NyUzQTMwJTIwJTJCMDAwMA",
+      "title": "Paged Out Issue #10 [pdf]",
+      "pubDate": "Wed, 23 Dec 2026 20:57:30 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cub2xlZC1pbmZvLmNvbSUyRm9sZWQtaW5ramV0LXByaW50aW5nJTdDaHR0cHMlM0ElMkYlMkZ3d3cub2xlZC1pbmZvLmNvbSUyRm9sZWQtaW5ramV0LXByaW50aW5nJTdDT0xFRCUyMGluayUyMGpldCUyMHByaW50aW5nJTNBJTIwaW50cm9kdWN0aW9uJTIwYW5kJTIwbWFya2V0JTIwc3RhdHVzJTIwKDIwMjUpJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwMTY2NTYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAyMyUyMERlYyUyMDIwMjYlMjAwMCUzQTUwJTNBMDAlMjAlMkIwMDAw",
+      "title": "OLED ink jet printing: introduction and market status (2025)",
+      "pubDate": "Wed, 23 Dec 2026 00:50:00 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZwYXVsaXJpc2guZ2l0aHViLmlvJTJGY2hyb21hdHlwZSUyRiU3Q2h0dHBzJTNBJTJGJTJGcGF1bGlyaXNoLmdpdGh1Yi5pbyUyRmNocm9tYXR5cGUlMkYlN0NDaHJvbWFUeXBlJTNBJTIwU3ludGF4JTIwSGlnaGxpZ2h0aW5nJTIwQmFrZWQlMjBpbnRvJTIwdGhlJTIwRm9udCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDE2Mzg0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMjMlMjBEZWMlMjAyMDI2JTIwMDAlM0EyNSUzQTQ0JTIwJTJCMDAwMA",
+      "title": "ChromaType: Syntax Highlighting Baked into the Font",
+      "pubDate": "Wed, 23 Dec 2026 00:25:44 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
     }
   ]

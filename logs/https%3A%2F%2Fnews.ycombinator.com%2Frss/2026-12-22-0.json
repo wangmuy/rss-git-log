@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-22",
     "newestItemDate": "2026-12-22",
-    "itemCount": 56,
-    "generatedAt": "2026-12-23T21:23:54.081Z"
+    "itemCount": 60,
+    "generatedAt": "2026-12-24T06:23:09.770Z"
   },
   "items": [
     {
@@ -342,6 +342,30 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZwZGlmZmxleS5kZXYlMkZibG9nJTJGcnVzdF90b2tpb192c19zdGRfbXV0ZXglN0NodHRwcyUzQSUyRiUyRnBkaWZmbGV5LmRldiUyRmJsb2clMkZydXN0X3Rva2lvX3ZzX3N0ZF9tdXRleCU3Q1J1c3QlMjBUb2tpbyUyME11dGV4JTIwdnMuJTIwU3RkJTIwTXV0ZXglN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTAwMjI0MiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDIyJTIwRGVjJTIwMjAyNiUyMDA1JTNBMzclM0ExMyUyMCUyQjAwMDA",
       "title": "Rust Tokio Mutex vs. Std Mutex",
       "pubDate": "Tue, 22 Dec 2026 05:37:13 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZmdXRoYXJrLWxhbmcub3JnJTJGYmxvZyUyRjIwMjYtMTItMjItdW5mbGF0dGVuLWFuZC1vdmVyZmxvdy5odG1sJTdDaHR0cHMlM0ElMkYlMkZmdXRoYXJrLWxhbmcub3JnJTJGYmxvZyUyRjIwMjYtMTItMjItdW5mbGF0dGVuLWFuZC1vdmVyZmxvdy5odG1sJTdDVW5mbGF0dGVuaW5nJTIwYSUyMHNpbmdsZXRvbiUyMGFycmF5JTIwdG8lMjBvbmUlMjB3aXRoJTIwKDIlNUU2My0xKSU1RTIlMjBlbGVtZW50cyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDEwOTM3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjIlMjBEZWMlMjAyMDI2JTIwMTglM0EyNSUzQTQwJTIwJTJCMDAwMA",
+      "title": "Unflattening a singleton array to one with (2^63-1)^2 elements",
+      "pubDate": "Tue, 22 Dec 2026 18:25:40 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuZmFzdGNvbXBhbnkuY29tJTJGOTE2NDgxODUlMkZwYWxtcGlsb3QtYXBwcyU3Q2h0dHBzJTNBJTJGJTJGd3d3LmZhc3Rjb21wYW55LmNvbSUyRjkxNjQ4MTg1JTJGcGFsbXBpbG90LWFwcHMlN0NUaGUlMjBQYWxtUGlsb3QlMjB3YXMlMjBhJTIwc29mdHdhcmUlMjB3b25kZXJsYW5kJUUyJTgwJTkzbm8lMjBhcHAlMjBzdG9yZSUyMHJlcXVpcmVkJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwMTAyNDclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyMiUyMERlYyUyMDIwMjYlMjAxNyUzQTQwJTNBMDglMjAlMkIwMDAw",
+      "title": "The PalmPilot was a software wonderland–no app store required",
+      "pubDate": "Tue, 22 Dec 2026 17:40:08 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZrYW1tZXJkaWVuZXJiLmdpdGh1Yi5pbyUyRmJsb2clMkYxMi0yMS0yMDI2LWNvbG9yaW5nLWNhbGwtc3RhY2tzJTJGMTItMjEtMjAyNi1jb2xvcmluZy1jYWxsLXN0YWNrcy5odG1sJTdDaHR0cHMlM0ElMkYlMkZrYW1tZXJkaWVuZXJiLmdpdGh1Yi5pbyUyRmJsb2clMkYxMi0yMS0yMDI2LWNvbG9yaW5nLWNhbGwtc3RhY2tzJTJGMTItMjEtMjAyNi1jb2xvcmluZy1jYWxsLXN0YWNrcy5odG1sJTdDQ29sb3JpbmclMjBDYWxsJTIwU3RhY2tzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwMDc1OTYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyMiUyMERlYyUyMDIwMjYlMjAxNCUzQTU3JTNBMjElMjAlMkIwMDAw",
+      "title": "Coloring Call Stacks",
+      "pubDate": "Tue, 22 Dec 2026 14:57:21 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZib3Jpc2NoZXJueS5jb20lMkZhaSUyRjIwMjYlMkYxMiUyRjIxJTJGc29mdHdhcmUtc2luZ3VsYXJpdHkuaHRtbCU3Q2h0dHBzJTNBJTJGJTJGYm9yaXNjaGVybnkuY29tJTJGYWklMkYyMDI2JTJGMTIlMkYyMSUyRnNvZnR3YXJlLXNpbmd1bGFyaXR5Lmh0bWwlN0NXZSUyMGFyZSUyMGVudGVyaW5nJTIwdGhlJTIwc29mdHdhcmUlMjBzaW5ndWxhcml0eSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUwOTk5NzY5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjIlMjBEZWMlMjAyMDI2JTIwMDAlM0EyMiUzQTQ0JTIwJTJCMDAwMA",
+      "title": "We are entering the software singularity",
+      "pubDate": "Tue, 22 Dec 2026 00:22:44 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-22-0.json"
     }
   ]
