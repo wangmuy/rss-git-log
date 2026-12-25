@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-24",
     "newestItemDate": "2026-12-24",
-    "itemCount": 32,
-    "generatedAt": "2026-12-24T21:21:34.480Z"
+    "itemCount": 37,
+    "generatedAt": "2026-12-25T06:25:31.009Z"
   },
   "items": [
     {
@@ -198,6 +198,36 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuc3RhdG5ld3MuY29tJTJGMjAyNiUyRjEyJTJGMjMlMkZtdXNjbGUtc3VyZ2VyeS1wcm9zdGhldGljLWxpbWItZW1ib2RpbWVudC1odWdoLWhlcnItbWl0LWxhYiUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LnN0YXRuZXdzLmNvbSUyRjIwMjYlMkYxMiUyRjIzJTJGbXVzY2xlLXN1cmdlcnktcHJvc3RoZXRpYy1saW1iLWVtYm9kaW1lbnQtaHVnaC1oZXJyLW1pdC1sYWIlMkYlN0NBJTIwc3VyZ2VyeSUyMGNvdWxkJTIwaGVscCUyMHByb3N0aGV0aWNzJTIwZmVlbCUyMGxpa2UlMjBhJTIwbmF0dXJhbCUyMGV4dGVuc2lvbiUyMG9mJTIwdGhlJTIwYm9keSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDMxMDE5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMjQlMjBEZWMlMjAyMDI2JTIwMDAlM0EwOSUzQTUzJTIwJTJCMDAwMA",
       "title": "A surgery could help prosthetics feel like a natural extension of the body",
       "pubDate": "Thu, 24 Dec 2026 00:09:53 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-24-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZyZXdpcmVuZXdzZ3JvdXAuY29tJTJGMjAyNiUyRjEyJTJGMjMlMkZhbWF6b24tcHJlZ25hbnQtd29ya2Vycy1sYXdzdWl0JTJGJTdDaHR0cHMlM0ElMkYlMkZyZXdpcmVuZXdzZ3JvdXAuY29tJTJGMjAyNiUyRjEyJTJGMjMlMkZhbWF6b24tcHJlZ25hbnQtd29ya2Vycy1sYXdzdWl0JTJGJTdDQW1hem9uJTIwTWFrZXMlMjBJdHMlMjBQcmVnbmFudCUyMFdvcmtlcnMlMjBIb2lzdCUyQyUyMEhhdWwlMkMlMjBhbmQlMjBTdHJhaW4lMjBpbiUyMFZpb2xhdGlvbiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDQzMjk2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMjQlMjBEZWMlMjAyMDI2JTIwMjElM0E1OCUzQTQ2JTIwJTJCMDAwMA",
+      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "pubDate": "Thu, 24 Dec 2026 21:58:46 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-24-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjYWxpZi5pbyUyRnJlc2VhcmNoJTJGYWlyZHJvcCU3Q2h0dHBzJTNBJTJGJTJGY2FsaWYuaW8lMkZyZXNlYXJjaCUyRmFpcmRyb3AlN0NBJTIwZnVsbCUyMDAtY2xpY2slMjBBaXJEcm9wJTIwY2hhaW4lMjBmcm9tJTIwYSUyMFRMUyUyMGJ1ZyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDQzMTQ4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMjQlMjBEZWMlMjAyMDI2JTIwMjElM0E0MiUzQTMxJTIwJTJCMDAwMA",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "pubDate": "Thu, 24 Dec 2026 21:42:31 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-24-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cub3BlbndhbGwuY29tJTJGbGlzdHMlMkZvc3Mtc2VjdXJpdHklMkYyMDI2JTJGMTIlMkYyNCUyRjEyJTdDaHR0cHMlM0ElMkYlMkZ3d3cub3BlbndhbGwuY29tJTJGbGlzdHMlMkZvc3Mtc2VjdXJpdHklMkYyMDI2JTJGMTIlMkYyNCUyRjEyJTdDQmFja2Rvb3IlMjBpbiUyMHVwc3RyZWFtJTIwYW5hY3JvbiUyMHNpbmNlJTIwRGVjJTIwMjAyNSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDQxOTI0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMjQlMjBEZWMlMjAyMDI2JTIwMTklM0E0OCUzQTA1JTIwJTJCMDAwMA",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "pubDate": "Thu, 24 Dec 2026 19:48:05 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-24-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLnJldmVyYmVyYXRlLm9yZyUyRjIwMjUlMkYwMSUyRjI3JTJGYW4tb2RlLXRvLWhlYWRlci1maWxlcy5odG1sJTdDaHR0cHMlM0ElMkYlMkZibG9nLnJldmVyYmVyYXRlLm9yZyUyRjIwMjUlMkYwMSUyRjI3JTJGYW4tb2RlLXRvLWhlYWRlci1maWxlcy5odG1sJTdDQW4lMjBPZGUlMjB0byUyMEhlYWRlciUyMEZpbGVzJTIwKDIwMjUpJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwNDEwOTclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAyNCUyMERlYyUyMDIwMjYlMjAxOCUzQTMzJTNBNTclMjAlMkIwMDAw",
+      "title": "An Ode to Header Files (2025)",
+      "pubDate": "Thu, 24 Dec 2026 18:33:57 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-24-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubWFudG9uLm9yZyUyRjIwMjYlMkYxMiUyRjI0JTJGdGhlLWFwcC1zdG9yZS1hbmQtdGhlLmh0bWwlN0NodHRwcyUzQSUyRiUyRnd3dy5tYW50b24ub3JnJTJGMjAyNiUyRjEyJTJGMjQlMkZ0aGUtYXBwLXN0b3JlLWFuZC10aGUuaHRtbCU3Q1RoZSUyMEFwcCUyMFN0b3JlJTIwYW5kJTIwdGhlJTIwZW5kJTIwb2YlMjBzb2Z0d2FyZSUyMHNjYXJjaXR5JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwNDA2ODMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAyNCUyMERlYyUyMDIwMjYlMjAxNyUzQTU2JTNBNTYlMjAlMkIwMDAw",
+      "title": "The App Store and the end of software scarcity",
+      "pubDate": "Thu, 24 Dec 2026 17:56:56 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-24-0.json"
     }
   ]

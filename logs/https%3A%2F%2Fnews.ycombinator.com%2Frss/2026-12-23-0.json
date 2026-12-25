@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-23",
     "newestItemDate": "2026-12-23",
-    "itemCount": 74,
-    "generatedAt": "2026-12-24T21:21:34.480Z"
+    "itemCount": 76,
+    "generatedAt": "2026-12-25T06:25:31.009Z"
   },
   "items": [
     {
@@ -450,6 +450,18 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZtaWtlY2F1bGZpZWxkLnN1YnN0YWNrLmNvbSUyRnAlMkZlaW5zdGVpbi1hbmQtZ29kZWwtcmV2ZXJzZWQlN0NodHRwcyUzQSUyRiUyRm1pa2VjYXVsZmllbGQuc3Vic3RhY2suY29tJTJGcCUyRmVpbnN0ZWluLWFuZC1nb2RlbC1yZXZlcnNlZCU3Q0VpbnN0ZWluJTIwYW5kJTIwRyVDMyVCNmRlbCUyQyUyMFJldmVyc2VkJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwMTg1MTAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAyMyUyMERlYyUyMDIwMjYlMjAwNCUzQTUwJTNBMzYlMjAlMkIwMDAw",
       "title": "Einstein and Gödel, Reversed",
       "pubDate": "Wed, 23 Dec 2026 04:50:36 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cueWFnaXouY28lMkZ2YWxpZGF0aW5nLXV0ZjgtYW5kLXV0ZjE2LXdpdGgtcm9ndWUtdW5pdCU3Q2h0dHBzJTNBJTJGJTJGd3d3LnlhZ2l6LmNvJTJGdmFsaWRhdGluZy11dGY4LWFuZC11dGYxNi13aXRoLXJvZ3VlLXVuaXQlN0NWYWxpZGF0aW5nJTIwVVRGLTglMjBhbmQlMjBVVEYtMTYlMjBhdCUyMFNJTUQlMjBzcGVlZCUyMHdpdGglMjByb2d1ZS11bml0JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwMjQ0MDElMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAyMyUyMERlYyUyMDIwMjYlMjAxNSUzQTI5JTNBNDMlMjAlMkIwMDAw",
+      "title": "Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
+      "pubDate": "Wed, 23 Dec 2026 15:29:43 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cueGRhLWRldmVsb3BlcnMuY29tJTJGc3BlbnQtdGhyZWUtbW9udGhzLWludmVzdGlnYXRpbmctcGFuZ3JhbS1idWlsZGluZy1vd24tYWktZGV0ZWN0b3IlMkYlN0NodHRwcyUzQSUyRiUyRnd3dy54ZGEtZGV2ZWxvcGVycy5jb20lMkZzcGVudC10aHJlZS1tb250aHMtaW52ZXN0aWdhdGluZy1wYW5ncmFtLWJ1aWxkaW5nLW93bi1haS1kZXRlY3RvciUyRiU3Q0klMjBzcGVudCUyMHRocmVlJTIwbW9udGhzJTIwaW52ZXN0aWdhdGluZyUyMFBhbmdyYW0ncyUyMGZhbHNlJTIwcG9zaXRpdmVzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwMjM2NjIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAyMyUyMERlYyUyMDIwMjYlMjAxNCUzQTM5JTNBMTElMjAlMkIwMDAw",
+      "title": "I spent three months investigating Pangram's false positives",
+      "pubDate": "Wed, 23 Dec 2026 14:39:11 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-23-0.json"
     }
   ]
