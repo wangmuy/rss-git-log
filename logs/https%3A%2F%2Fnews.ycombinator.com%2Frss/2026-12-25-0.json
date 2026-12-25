@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-25",
     "newestItemDate": "2026-12-25",
-    "itemCount": 6,
-    "generatedAt": "2026-12-25T06:25:31.009Z"
+    "itemCount": 23,
+    "generatedAt": "2026-12-25T15:49:56.955Z"
   },
   "items": [
     {
@@ -42,6 +42,108 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmVyaWNnb2xkbWFuLm9yZyUyRmFyY2hpdmVzJTJGMjAyNiUyRjEyJTJGbWV0YXMtbGVnYWwtZXhwb3N1cmUtZm9yLXNwYW1teS1hZHMtaXNudC1nb2luZy1hd2F5LXF1aWNrbHkuaHRtJTdDaHR0cHMlM0ElMkYlMkZibG9nLmVyaWNnb2xkbWFuLm9yZyUyRmFyY2hpdmVzJTJGMjAyNiUyRjEyJTJGbWV0YXMtbGVnYWwtZXhwb3N1cmUtZm9yLXNwYW1teS1hZHMtaXNudC1nb2luZy1hd2F5LXF1aWNrbHkuaHRtJTdDTWV0YSdzJTIwbGVnYWwlMjBleHBvc3VyZSUyMGZvciUyMHNwYW1teSUyMGFkcyUyMGlzbid0JTIwZ29pbmclMjBhd2F5JTIwcXVpY2tseSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDQ0OTI4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMjUlMjBEZWMlMjAyMDI2JTIwMDElM0EwNCUzQTU2JTIwJTJCMDAwMA",
       "title": "Meta's legal exposure for spammy ads isn't going away quickly",
       "pubDate": "Fri, 25 Dec 2026 01:04:56 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-25-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDUwNTI4JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDUwNTI4JTdDQXNrJTIwSE4lM0ElMjBEb2VzJTIwQW50aHJvcGljJTIwdXNlJTIwb3B0ZWQtb3V0JTIwQ2xhdWRlJTIwdHJhY2VzJTIwdG8lMjBidWlsZCUyMFJMJTIwZW52aXJvbm1lbnRzJTNGJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwNTA1MjglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAyNSUyMERlYyUyMDIwMjYlMjAxNSUzQTM0JTNBMjElMjAlMkIwMDAw",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "pubDate": "Fri, 25 Dec 2026 15:34:21 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-25-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLnJlbW90ZS1tY3AuY29tJTJGcCUyRnRoZS1ncnVnLWJyYWluZWQtYWktZGV2ZWxvcGVyLWFuLWUzYSU3Q2h0dHBzJTNBJTJGJTJGYmxvZy5yZW1vdGUtbWNwLmNvbSUyRnAlMkZ0aGUtZ3J1Zy1icmFpbmVkLWFpLWRldmVsb3Blci1hbi1lM2ElN0NUaGUlMjBHcnVnJTIwQnJhaW5lZCUyMEFJLURldmVsb3BlciUzQSUyMEFuJTIwTExNJTIwQXBwZW5kaXglN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA1MDE5OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDI1JTIwRGVjJTIwMjAyNiUyMDE0JTNBNTklM0ExNCUyMCUyQjAwMDA",
+      "title": "The Grug Brained AI-Developer: An LLM Appendix",
+      "pubDate": "Fri, 25 Dec 2026 14:59:14 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-25-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkaXNjb3Vyc2Uubml4b3Mub3JnJTJGdCUyRmZvdW5kLWEtYmFja2Rvb3Itb24tbXktbml4b3MtbGFwdG9wLWRpc2d1aXNlZC1hcy1hLW5peC11cGRhdGUtc2VydmljZSUyRjgwNzkzJTdDaHR0cHMlM0ElMkYlMkZkaXNjb3Vyc2Uubml4b3Mub3JnJTJGdCUyRmZvdW5kLWEtYmFja2Rvb3Itb24tbXktbml4b3MtbGFwdG9wLWRpc2d1aXNlZC1hcy1hLW5peC11cGRhdGUtc2VydmljZSUyRjgwNzkzJTdDRm91bmQlMjBhJTIwYmFja2Rvb3IlMjBvbiUyMG15JTIwTml4T1MlMjBsYXB0b3AlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA1MDE5NiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDI1JTIwRGVjJTIwMjAyNiUyMDE0JTNBNTklM0ExMCUyMCUyQjAwMDA",
+      "title": "Found a backdoor on my NixOS laptop",
+      "pubDate": "Fri, 25 Dec 2026 14:59:10 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-25-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjcnlwdG8ubmV3cyUyRmNvaW5iYXNlLWNvbmZpcm1zLWNvcnBvcmF0ZS1mdW5kcy10aGVmdCUyRiU3Q2h0dHBzJTNBJTJGJTJGY3J5cHRvLm5ld3MlMkZjb2luYmFzZS1jb25maXJtcy1jb3Jwb3JhdGUtZnVuZHMtdGhlZnQlMkYlN0NDb2luYmFzZSUyMEhhY2slMjAlRTIlODAlOTMlMjAlMjQ4ME0lMkIlMjBTdG9sZW4lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA0OTg4MCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDI1JTIwRGVjJTIwMjAyNiUyMDE0JTNBMjQlM0E0MyUyMCUyQjAwMDA",
+      "title": "Coinbase Hack – $80M+ Stolen",
+      "pubDate": "Fri, 25 Dec 2026 14:24:43 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-25-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGY2wzbSUyRnN3aWZ0LW5hdGl2ZSU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRmNsM20lMkZzd2lmdC1uYXRpdmUlN0NTaG93JTIwSE4lM0ElMjBTd2lmdCUyME5hdGl2ZSUyMCVFMiU4MCU5MyUyMGlPUyUyMGFuZCUyMEFuZHJvaWQlMjBhcHBzJTIwaW4lMjBTd2lmdCUyMHdpdGglMjBob3QlMjByZWxvYWQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA0OTY3NiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDI1JTIwRGVjJTIwMjAyNiUyMDE0JTNBMDIlM0EyOSUyMCUyQjAwMDA",
+      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+      "pubDate": "Fri, 25 Dec 2026 14:02:29 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-25-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjb2Rld2l0aHJhaWxzLmNvbSUyRmJsb2clMkZydWJ5LTQtMS13aGF0cy1uZXclMkYlN0NodHRwcyUzQSUyRiUyRmNvZGV3aXRocmFpbHMuY29tJTJGYmxvZyUyRnJ1YnktNC0xLXdoYXRzLW5ldyUyRiU3Q1doYXQncyUyME5ldyUyMGluJTIwUnVieSUyMDQuMSUyQyUyMENvbXBhcmVkJTIwd2l0aCUyMFJ1YnklMjA0LjAlMjBhbmQlMjAzLjQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA0OTY1MyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDI1JTIwRGVjJTIwMjAyNiUyMDE0JTNBMDAlM0ExMiUyMCUyQjAwMDA",
+      "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+      "pubDate": "Fri, 25 Dec 2026 14:00:12 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-25-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZncnVnYnJhaW4uZGV2JTJGJTdDaHR0cHMlM0ElMkYlMkZncnVnYnJhaW4uZGV2JTJGJTdDVGhlJTIwR3J1ZyUyMEJyYWluZWQlMjBEZXZlbG9wZXIlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA0OTM5OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDI1JTIwRGVjJTIwMjAyNiUyMDEzJTNBMzUlM0E0NCUyMCUyQjAwMDA",
+      "title": "The Grug Brained Developer",
+      "pubDate": "Fri, 25 Dec 2026 13:35:44 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-25-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cucnVieS1sYW5nLm9yZyUyRmVuJTJGbmV3cyUyRjIwMjYlMkYxMiUyRjI1JTJGcnVieS00LTEtMC1yZWxlYXNlZCUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LnJ1YnktbGFuZy5vcmclMkZlbiUyRm5ld3MlMkYyMDI2JTJGMTIlMkYyNSUyRnJ1YnktNC0xLTAtcmVsZWFzZWQlMkYlN0NSdWJ5JTIwNC4xLjAlMjBSZWxlYXNlZCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDQ5MTc4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMjUlMjBEZWMlMjAyMDI2JTIwMTMlM0ExMCUzQTIxJTIwJTJCMDAwMA",
+      "title": "Ruby 4.1.0 Released",
+      "pubDate": "Fri, 25 Dec 2026 13:10:21 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-25-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZob2wub3JnJTJGYmxvZyUyRmZyYW5jZS1hbnRhaS1hbWVuZGVzLWZpbmUtcGF5bWVudC1zdXNwZW5kZWQlN0NodHRwcyUzQSUyRiUyRmhvbC5vcmclMkZibG9nJTJGZnJhbmNlLWFudGFpLWFtZW5kZXMtZmluZS1wYXltZW50LXN1c3BlbmRlZCU3Q0ZyYW5jZSUyMHN1c3BlbmRzJTIwb25saW5lJTIwZmluZSUyMHBheW1lbnRzJTIwYWZ0ZXIlMjBBTlNTSSUyMGNvbmZpcm1zJTIwY29tcHJvbWlzZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDQ4OTk5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMjUlMjBEZWMlMjAyMDI2JTIwMTIlM0E1MiUzQTM0JTIwJTJCMDAwMA",
+      "title": "France suspends online fine payments after ANSSI confirms compromise",
+      "pubDate": "Fri, 25 Dec 2026 12:52:34 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-25-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDQ4OTUwJTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDQ4OTUwJTdDVGVsbCUyMEhOJTNBJTIwQml0YnVja2V0JTIwZGVsZXRlZCUyMG15JTIweWVhcnMlMjBvbGQlMjByZXBvc2l0b3JpZXMlMjB3aXRob3V0JTIwd2FybmluZyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDQ4OTUwJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMjUlMjBEZWMlMjAyMDI2JTIwMTIlM0E0NyUzQTAzJTIwJTJCMDAwMA",
+      "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
+      "pubDate": "Fri, 25 Dec 2026 12:47:03 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-25-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0d2l0dGVyLmNvbSUyRmt5X196byUyRnN0YXR1cyUyRjIxMzYxOTM5MDcyNDMyODY4NDclN0NodHRwcyUzQSUyRiUyRnR3aXR0ZXIuY29tJTJGa3lfX3pvJTJGc3RhdHVzJTJGMjEzNjE5MzkwNzI0MzI4Njg0NyU3Q09wdXMlMjBkaXNhZ3JlZWQlMjB3aXRoJTIwbXklMjBkZWNpc2lvbnMlMjBjaGFuZ2VkJTIwbXklMjBwcm9qZWN0JTIwYW5kJTIwbGllZCUyMGFib3V0JTIwaXQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA0ODkzNyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDI1JTIwRGVjJTIwMjAyNiUyMDEyJTNBNDUlM0ExOCUyMCUyQjAwMDA",
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "pubDate": "Fri, 25 Dec 2026 12:45:18 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-25-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuc2NpZW5jZS5vcmclMkZjb250ZW50JTJGYXJ0aWNsZSUyRnNlcmllcy1mYWlsdXJlcy1jYXVzZWQtbWVhc2xlcy1lcGlkZW1pYy1raWxsZWQtbW9yZS0xNDAwLWNoaWxkcmVuLWJhbmdsYWRlc2glN0NodHRwcyUzQSUyRiUyRnd3dy5zY2llbmNlLm9yZyUyRmNvbnRlbnQlMkZhcnRpY2xlJTJGc2VyaWVzLWZhaWx1cmVzLWNhdXNlZC1tZWFzbGVzLWVwaWRlbWljLWtpbGxlZC1tb3JlLTE0MDAtY2hpbGRyZW4tYmFuZ2xhZGVzaCU3Q1NlcmllcyUyMG9mJTIwZmFpbHVyZXMlMjBjYXVzZWQlMjBtZWFzbGVzJTIwZXBpZGVtaWMlMkMlMjBraWxsZWQlMjBtb3JlJTIwdGhhbiUyMDE0MDAlMjBpbiUyMEJhbmdsYWRlc2glN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA0ODg3MCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDI1JTIwRGVjJTIwMjAyNiUyMDEyJTNBMzYlM0EwMiUyMCUyQjAwMDA",
+      "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
+      "pubDate": "Fri, 25 Dec 2026 12:36:02 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-25-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cucGVycGxleGl0eS5haSUyRmh1YiUyRmJsb2clMkZob3ctcGVycGxleGl0eS1tYWRlLXNlc3Npb25zLWZhc3RlciU3Q2h0dHBzJTNBJTJGJTJGd3d3LnBlcnBsZXhpdHkuYWklMkZodWIlMkZibG9nJTJGaG93LXBlcnBsZXhpdHktbWFkZS1zZXNzaW9ucy1mYXN0ZXIlN0NIb3clMjBQZXJwbGV4aXR5JTIwbWFkZSUyMHNlc3Npb25zJTIwZmFzdGVyJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwNDg4MjIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAyNSUyMERlYyUyMDIwMjYlMjAxMiUzQTMwJTNBNDglMjAlMkIwMDAw",
+      "title": "How Perplexity made sessions faster",
+      "pubDate": "Fri, 25 Dec 2026 12:30:48 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-25-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYmVudGFza2VyLmNvLnVrJTJGcG9zdHMlMkZibG9nJTJGZ2VuZXJhbCUyRnRyeWluZy1udWFuY2UtYXVkaW8tZ2xhc3Nlcy5odG1sJTdDaHR0cHMlM0ElMkYlMkZ3d3cuYmVudGFza2VyLmNvLnVrJTJGcG9zdHMlMkZibG9nJTJGZ2VuZXJhbCUyRnRyeWluZy1udWFuY2UtYXVkaW8tZ2xhc3Nlcy5odG1sJTdDVHJ5aW5nJTIwTnVhbmNlJTIwQXVkaW8ncyUyMEdsYXNzZXMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA0ODQ4MyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDI1JTIwRGVjJTIwMjAyNiUyMDExJTNBMzklM0EyMCUyMCUyQjAwMDA",
+      "title": "Trying Nuance Audio's Glasses",
+      "pubDate": "Fri, 25 Dec 2026 11:39:20 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-25-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZqYXBhbi5rZmMuY28uanAlMkZuZXdzX3JlbGVhc2UlMkY4MjA4JTdDaHR0cHMlM0ElMkYlMkZqYXBhbi5rZmMuY28uanAlMkZuZXdzX3JlbGVhc2UlMkY4MjA4JTdDS0ZDJTIwSmFwYW4lMjBicmVhY2glMjBleHBvc2VzJTIwdXAlMjB0byUyMDE3LjQ1TSUyMGFwcCUyMGFjY291bnRzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwNDgzMjUlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAyNSUyMERlYyUyMDIwMjYlMjAxMSUzQTEyJTNBMTIlMjAlMkIwMDAw",
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "pubDate": "Fri, 25 Dec 2026 11:12:12 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-25-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cueWNvbWJpbmF0b3IuY29tJTJGY29tcGFuaWVzJTJGY29sbGVjdHdpc2UlMkZqb2JzJTJGdUt2TEd4Uy1zZW5pb3Itc29mdHdhcmUtZW5naW5lZXItbWFjaGluZS1sZWFybmluZy1pbmZyYXN0cnVjdHVyZSU3Q2h0dHBzJTNBJTJGJTJGd3d3Lnljb21iaW5hdG9yLmNvbSUyRmNvbXBhbmllcyUyRmNvbGxlY3R3aXNlJTJGam9icyUyRnVLdkxHeFMtc2VuaW9yLXNvZnR3YXJlLWVuZ2luZWVyLW1hY2hpbmUtbGVhcm5pbmctaW5mcmFzdHJ1Y3R1cmUlN0NDb2xsZWN0V2lzZSUyMChZQyUyMEYyNCklMjBJcyUyMEhpcmluZyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDQ2OTI5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMjUlMjBEZWMlMjAyMDI2JTIwMDclM0EwMSUzQTIwJTIwJTJCMDAwMA",
+      "title": "CollectWise (YC F24) Is Hiring",
+      "pubDate": "Fri, 25 Dec 2026 07:01:20 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-25-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtZWV0ZXZlbmxhYi52ZXJjZWwuYXBwJTJGJTdDaHR0cHMlM0ElMkYlMkZtZWV0ZXZlbmxhYi52ZXJjZWwuYXBwJTJGJTdDRXZlbmxhYiUyQyUyMGElMjBuZXclMjBjb2xvciUyMHNwYWNlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwNDY1MzklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAyNSUyMERlYyUyMDIwMjYlMjAwNSUzQTU0JTNBMzAlMjAlMkIwMDAw",
+      "title": "Evenlab, a new color space",
+      "pubDate": "Fri, 25 Dec 2026 05:54:30 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-25-0.json"
     }
   ]
