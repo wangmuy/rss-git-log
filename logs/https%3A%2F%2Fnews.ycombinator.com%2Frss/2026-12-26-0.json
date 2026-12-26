@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-26",
     "newestItemDate": "2026-12-26",
-    "itemCount": 21,
-    "generatedAt": "2026-12-26T14:58:45.621Z"
+    "itemCount": 38,
+    "generatedAt": "2026-12-26T20:12:09.958Z"
   },
   "items": [
     {
@@ -132,6 +132,108 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuc2NpZW5jZS5vcmclMkZkb2klMkYxMC4xMTI2JTJGc2NpZW5jZS5hZWw2NTU2JTNGcmVmZXJyZXIlM0RodHRwcyUyNTNBJTI1MkYlMjUyRnZpeC5pbmclMjUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LnNjaWVuY2Uub3JnJTJGZG9pJTJGMTAuMTEyNiUyRnNjaWVuY2UuYWVsNjU1NiUzRnJlZmVycmVyJTNEaHR0cHMlMjUzQSUyNTJGJTI1MkZ2aXguaW5nJTI1MkYlN0NBYmFuZG9ubWVudCUyMG9mJTIwc2FmZSUyMG1lZGljYWwlMjBhZHZpY2UlMjBieSUyMExMTXMlMjB1bmRlciUyMHBhdGllbnQlMjByZXNpc3RhbmNlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwNTgwMzElMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTYXQlMkMlMjAyNiUyMERlYyUyMDIwMjYlMjAwNiUzQTIxJTNBMDklMjAlMkIwMDAw",
       "title": "Abandonment of safe medical advice by LLMs under patient resistance",
       "pubDate": "Sat, 26 Dec 2026 06:21:09 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-26-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZiYXJ0a29sZW5kb3dza2kuY29tJTJGd3JpdGluZyUyRmJpb2xvZ3ktaXMtbm90LW1hdGguaHRtbCU3Q2h0dHBzJTNBJTJGJTJGYmFydGtvbGVuZG93c2tpLmNvbSUyRndyaXRpbmclMkZiaW9sb2d5LWlzLW5vdC1tYXRoLmh0bWwlN0NXaHklMjBiaW9sb2d5JTIwd29uJ3QlMjBmYWxsJTIwdG8lMjBBSSUyMHRoZSUyMHdheSUyMG1hdGglMjBkaWQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA2NTczOSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1NhdCUyQyUyMDI2JTIwRGVjJTIwMjAyNiUyMDE5JTNBNDklM0EyOCUyMCUyQjAwMDA",
+      "title": "Why biology won't fall to AI the way math did",
+      "pubDate": "Sat, 26 Dec 2026 19:49:28 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-26-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuc3RlcHNlY3VyaXR5LmlvJTJGYmxvZyUyRnByb3htb3gtY3ZlLTIwMjYtMTU3MzEyLXNwaWNldGVybS1jb25zb2xlLXJvb3QlN0NodHRwcyUzQSUyRiUyRnd3dy5zdGVwc2VjdXJpdHkuaW8lMkZibG9nJTJGcHJveG1veC1jdmUtMjAyNi0xNTczMTItc3BpY2V0ZXJtLWNvbnNvbGUtcm9vdCU3Q1Byb3htb3glMjBWRSUyMGZsYXclMjBsZXRzJTIwY29udGFpbmVyJTIwY29uc29sZSUyMHVzZXJzJTIwcnVuJTIwY29tbWFuZHMlMjBhcyUyMHJvb3QlMjBvbiUyMHRoZSUyMGhvc3QlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA2Mzk1NCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1NhdCUyQyUyMDI2JTIwRGVjJTIwMjAyNiUyMDE3JTNBMzUlM0EzMSUyMCUyQjAwMDA",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "pubDate": "Sat, 26 Dec 2026 17:35:31 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-26-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDYzODEyJTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDYzODEyJTdDQXNrJTIwSE4lM0ElMjBIb3clMjBhcmUlMjB5b3UlMjBob3BpbmclMjB0byUyMGJ1aWxkJTIwYSUyMGJ1c2luZXNzJTIwaW4lMjB0aGUlMjBBSSUyMGVyYSUzRiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDYzODEyJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU2F0JTJDJTIwMjYlMjBEZWMlMjAyMDI2JTIwMTclM0EyMyUzQTU5JTIwJTJCMDAwMA",
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "pubDate": "Sat, 26 Dec 2026 17:23:59 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-26-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cucmFsZmouZGUlMkZibG9nJTJGMjAyNiUyRjEyJTJGMjIlMkZkbnNzZWMuaHRtbCU3Q2h0dHBzJTNBJTJGJTJGd3d3LnJhbGZqLmRlJTJGYmxvZyUyRjIwMjYlMkYxMiUyRjIyJTJGZG5zc2VjLmh0bWwlN0NNeSUyMGJsb2clMjBkb2VzJTIwbm90JTIwaGF2ZSUyMEROU1NFQyUyMGFueSUyMG1vcmUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA2MzMzOCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1NhdCUyQyUyMDI2JTIwRGVjJTIwMjAyNiUyMDE2JTNBNDglM0E0NCUyMCUyQjAwMDA",
+      "title": "My blog does not have DNSSEC any more",
+      "pubDate": "Sat, 26 Dec 2026 16:48:44 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-26-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDYzMjM4JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDYzMjM4JTdDQXNrJTIwSE4lM0ElMjBXaGF0JTIwaXMlMjB3aXRoJTIwdGhlJTIwd2hvbGUlMjBzdG9wJTIwcmVhZGluZyUyMGNvZGUlMjBwb3N0cyUzRiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDYzMjM4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU2F0JTJDJTIwMjYlMjBEZWMlMjAyMDI2JTIwMTYlM0E0MiUzQTE3JTIwJTJCMDAwMA",
+      "title": "Ask HN: What is with the whole stop reading code posts?",
+      "pubDate": "Sat, 26 Dec 2026 16:42:17 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-26-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZlcG9jaC5haSUyRmRhdGEtaW5zaWdodHMlMkZsYXB0b3Atb3Blbi1tb2RlbHMtZWNpLWdhcCU3Q2h0dHBzJTNBJTJGJTJGZXBvY2guYWklMkZkYXRhLWluc2lnaHRzJTJGbGFwdG9wLW9wZW4tbW9kZWxzLWVjaS1nYXAlN0NGcm9udGllciUyMEFJJTIwYXJyaXZlcyUyMGluJTIwbGFwdG9wLXNpemVkJTIwb3BlbiUyMG1vZGVscyUyMGFwcHJveGltYXRlbHklMjAxMSUyMG1vbnRocyUyMGxhdGVyJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwNjI4NzUlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTYXQlMkMlMjAyNiUyMERlYyUyMDIwMjYlMjAxNiUzQTE5JTNBMTklMjAlMkIwMDAw",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "pubDate": "Sat, 26 Dec 2026 16:19:19 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-26-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzdGF0dXMuYmxhY2tib2FyZC5jb20lMkZpbmNpZGVudHMlMkZjMzV5cGRkOGw4enElN0NodHRwcyUzQSUyRiUyRnN0YXR1cy5ibGFja2JvYXJkLmNvbSUyRmluY2lkZW50cyUyRmMzNXlwZGQ4bDh6cSU3Q0dsb2JhbCUyMEJsYWNrYm9hcmQlMjBzZXJ2aWNlJTIwb3V0YWdlJTIwZHVlJTIwdG8lMjBzZWN1cml0eSUyMGluY2lkZW50JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwNjI3MTYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTYXQlMkMlMjAyNiUyMERlYyUyMDIwMjYlMjAxNiUzQTA5JTNBMTYlMjAlMkIwMDAw",
+      "title": "Global Blackboard service outage due to security incident",
+      "pubDate": "Sat, 26 Dec 2026 16:09:16 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-26-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cucmVkZGl0LmNvbSUyRnIlMkZjbGF1ZGUlMkZjb21tZW50cyUyRjF5dHcwZXclMkZ3YXJuaW5nX2lmX3lvdV9oYXZlX2JlZW5fdXNpbmdfb3B1c181Nl9jaGVja195b3VyJTJGJTdDaHR0cHMlM0ElMkYlMkZ3d3cucmVkZGl0LmNvbSUyRnIlMkZjbGF1ZGUlMkZjb21tZW50cyUyRjF5dHcwZXclMkZ3YXJuaW5nX2lmX3lvdV9oYXZlX2JlZW5fdXNpbmdfb3B1c181Nl9jaGVja195b3VyJTJGJTdDSWYlMjB1c2luZyUyME9wdXMlMjA1LjYlMkMlMjBjaGVjayUyMHlvdXIlMjBwcm9qZWN0cyUyMGFuZCUyMHNraWxscyUyMHdpdGglMjBhJTIwZGlmZmVyZW50JTIwcHJvdmlkZXIlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA2MjE2MiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1NhdCUyQyUyMDI2JTIwRGVjJTIwMjAyNiUyMDE1JTNBMzMlM0EwMiUyMCUyQjAwMDA",
+      "title": "If using Opus 5.6, check your projects and skills with a different provider",
+      "pubDate": "Sat, 26 Dec 2026 15:33:02 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-26-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGQ3liZXJUb2Z1ZSUyRlN1cGVyaW50ZWxsaWdlbmNlLTElN0NodHRwcyUzQSUyRiUyRmdpdGh1Yi5jb20lMkZDeWJlclRvZnVlJTJGU3VwZXJpbnRlbGxpZ2VuY2UtMSU3Q1N1cGVyaW50ZWxsaWdlbmNlJTIwMSUzQSUyMDcyLjlNJTIwU09UQSUyMGZyb250aWVyJTIwcmVhc29uaW5nJTIwbGFuZ3VhZ2UlMjBtb2RlbCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDYyMTI1JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU2F0JTJDJTIwMjYlMjBEZWMlMjAyMDI2JTIwMTUlM0EyOSUzQTMwJTIwJTJCMDAwMA",
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "pubDate": "Sat, 26 Dec 2026 15:29:30 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-26-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDYxODgxJTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDYxODgxJTdDVGVsbCUyMEhOJTNBJTIwRXZlcnlvbmUlMjBpcyUyMGJ1aWxkaW5nJTIwc29tZXRoaW5nJTIwYW5kJTIwbm8lMjBvbmUlMjBpcyUyMHVzaW5nJTIwYW55dGhpbmclN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA2MTg4MSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1NhdCUyQyUyMDI2JTIwRGVjJTIwMjAyNiUyMDE1JTNBMTAlM0E0NiUyMCUyQjAwMDA",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "pubDate": "Sat, 26 Dec 2026 15:10:46 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-26-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhYXJvbmZlbGxlci5zdWJzdGFjay5jb20lMkZwJTJGdGhlLWJpdHRlci1sZXNzb24tb2YtYmlvbG9neSU3Q2h0dHBzJTNBJTJGJTJGYWFyb25mZWxsZXIuc3Vic3RhY2suY29tJTJGcCUyRnRoZS1iaXR0ZXItbGVzc29uLW9mLWJpb2xvZ3klN0NUaGUlMjBiaXR0ZXIlMjBsZXNzb24lMjBvZiUyMGJpb2xvZ3klM0ElMjBDb21wdXRlJTIwZG9lc24lRTIlODAlOTl0JTIwYWx3YXlzJTIwd2luJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwNjE2NTclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTYXQlMkMlMjAyNiUyMERlYyUyMDIwMjYlMjAxNCUzQTUxJTNBMzklMjAlMkIwMDAw",
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "pubDate": "Sat, 26 Dec 2026 14:51:39 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-26-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzdGF0dXMuZ2VtLmNvbSU3Q2h0dHBzJTNBJTJGJTJGc3RhdHVzLmdlbS5jb20lMkYlN0NXZSUyMGFyZSUyMGludmVzdGlnYXRpbmclMjBhJTIwc2VjdXJpdHklMjBpbmNpZGVudCUyMGFmZmVjdGluZyUyMHRoZSUyMEdlbSUyMHBsYXRmb3JtJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwNjE0MDIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTYXQlMkMlMjAyNiUyMERlYyUyMDIwMjYlMjAxNCUzQTI4JTNBMDclMjAlMkIwMDAw",
+      "title": "We are investigating a security incident affecting the Gem platform",
+      "pubDate": "Sat, 26 Dec 2026 14:28:07 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-26-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuY25uLmNvbSUyRjIwMjYlMkYxMiUyRjI0JTJGZXVyb3BlJTJGbG9uZG9uLWZhY2lhbC1yZWNvZ25pdGlvbi1jYW1lcmFzLXN1cnZlaWxsYW5jZS1pbnRsLWdiciU3Q2h0dHBzJTNBJTJGJTJGd3d3LmNubi5jb20lMkYyMDI2JTJGMTIlMkYyNCUyRmV1cm9wZSUyRmxvbmRvbi1mYWNpYWwtcmVjb2duaXRpb24tY2FtZXJhcy1zdXJ2ZWlsbGFuY2UtaW50bC1nYnIlN0NMb25kb24ncyUyMGZhY2lhbCUyMHJlY29nbml0aW9uJTIwY2FtZXJhcyUyMGJsdXIlMjB0aGUlMjBsaW5lcyUyMGJldHdlZW4lMjBzZWN1cml0eSUyMGFuZCUyMHByaXZhY3klN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA1OTgwNCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1NhdCUyQyUyMDI2JTIwRGVjJTIwMjAyNiUyMDExJTNBMTAlM0EzMSUyMCUyQjAwMDA",
+      "title": "London's facial recognition cameras blur the lines between security and privacy",
+      "pubDate": "Sat, 26 Dec 2026 11:10:31 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-26-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZlbi53aWtpcGVkaWEub3JnJTJGd2lraSUyRkxvZ2ljX1RoZW9yaXN0JTdDaHR0cHMlM0ElMkYlMkZlbi53aWtpcGVkaWEub3JnJTJGd2lraSUyRkxvZ2ljX1RoZW9yaXN0JTdDTG9naWMlMjBUaGVvcmlzdCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDU5Njg4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU2F0JTJDJTIwMjYlMjBEZWMlMjAyMDI2JTIwMTAlM0E1MiUzQTAzJTIwJTJCMDAwMA",
+      "title": "Logic Theorist",
+      "pubDate": "Sat, 26 Dec 2026 10:52:03 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-26-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtb29ub3R5cGUuanJvc3MuZGV2JTJGJTdDaHR0cHMlM0ElMkYlMkZtb29ub3R5cGUuanJvc3MuZGV2JTJGJTdDTW9vbm90eXBlJTNBJTIwQSUyMGZvbnQlMjB0aGF0JTIwcnVucyUyMEx1YSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDU4Nzc5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU2F0JTJDJTIwMjYlMjBEZWMlMjAyMDI2JTIwMDglM0EyMiUzQTIyJTIwJTJCMDAwMA",
+      "title": "Moonotype: A font that runs Lua",
+      "pubDate": "Sat, 26 Dec 2026 08:22:22 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-26-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhcmNoYWVvbG9neW1hZy5jb20lMkYyMDI2JTJGMTIlMkZwZWJibGUtbW9zYWljLWZvdW5kLWF0LXRoZS1zY2hvb2wtbWllemEtZ3JlZWNlJTJGJTdDaHR0cHMlM0ElMkYlMkZhcmNoYWVvbG9neW1hZy5jb20lMkYyMDI2JTJGMTIlMkZwZWJibGUtbW9zYWljLWZvdW5kLWF0LXRoZS1zY2hvb2wtbWllemEtZ3JlZWNlJTJGJTdDUGViYmxlJTIwbW9zYWljJTIwZm91bmQlMjBhdCUyMHRoZSUyMHNjaG9vbCUyMHdoZXJlJTIwQXJpc3RvdGxlJTIwdGF1Z2h0JTIwQWxleGFuZGVyJTIwdGhlJTIwR3JlYXQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA1Nzk1MiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1NhdCUyQyUyMDI2JTIwRGVjJTIwMjAyNiUyMDA2JTNBMDclM0E0OCUyMCUyQjAwMDA",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "pubDate": "Sat, 26 Dec 2026 06:07:48 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-26-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubWljaGlnYW5tZWRpY2luZS5vcmclMkZoZWFsdGgtbGFiJTJGcGlsbC1kZXNpZ25lZC1yZW1vdmUtcmFkaW9hY3RpdmUtbWV0YWxzLXdlbGwtdG9sZXJhdGVkLWZpcnN0LWh1bWFuLXRyaWFsJTdDaHR0cHMlM0ElMkYlMkZ3d3cubWljaGlnYW5tZWRpY2luZS5vcmclMkZoZWFsdGgtbGFiJTJGcGlsbC1kZXNpZ25lZC1yZW1vdmUtcmFkaW9hY3RpdmUtbWV0YWxzLXdlbGwtdG9sZXJhdGVkLWZpcnN0LWh1bWFuLXRyaWFsJTdDUGlsbCUyMGRlc2lnbmVkJTIwdG8lMjByZW1vdmUlMjByYWRpb2FjdGl2ZSUyMG1ldGFscyUyMHdlbGwlMjB0b2xlcmF0ZWQlMjBpbiUyMGZpcnN0JTIwaHVtYW4lMjB0cmlhbCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDU1NjYzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU2F0JTJDJTIwMjYlMjBEZWMlMjAyMDI2JTIwMDAlM0EzMSUzQTM3JTIwJTJCMDAwMA",
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "pubDate": "Sat, 26 Dec 2026 00:31:37 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-26-0.json"
     }
   ]
