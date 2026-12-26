@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-25",
     "newestItemDate": "2026-12-25",
-    "itemCount": 49,
-    "generatedAt": "2026-12-25T21:22:42.955Z"
+    "itemCount": 53,
+    "generatedAt": "2026-12-26T06:12:47.548Z"
   },
   "items": [
     {
@@ -300,6 +300,30 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ0aGVsaWJyZS5uZXdzJTJGYS1wcm9wb3NhbC1mb3ItYS1uZXcta2RlLXN0eWxpbmctc3lzdGVtJTJGJTdDaHR0cHMlM0ElMkYlMkZ0aGVsaWJyZS5uZXdzJTJGYS1wcm9wb3NhbC1mb3ItYS1uZXcta2RlLXN0eWxpbmctc3lzdGVtJTJGJTdDQSUyMHByb3Bvc2FsJTIwZm9yJTIwYSUyMG5ldyUyMEtERSUyMGRlc2lnbiUyMHN5c3RlbSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDQ2MTg0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMjUlMjBEZWMlMjAyMDI2JTIwMDQlM0EzOCUzQTIxJTIwJTJCMDAwMA",
       "title": "A proposal for a new KDE design system",
       "pubDate": "Fri, 25 Dec 2026 04:38:21 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-25-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubGVzc3dyb25nLmNvbSUyRnBvc3RzJTJGWWE0ZDVrWXNqNEVweG80VzklMkZldmlsLWF0dHJhY3Rvci1zdGF0ZXMtaW4tbGxtcyU3Q2h0dHBzJTNBJTJGJTJGd3d3Lmxlc3N3cm9uZy5jb20lMkZwb3N0cyUyRllhNGQ1a1lzajRFcHhvNFc5JTJGZXZpbC1hdHRyYWN0b3Itc3RhdGVzLWluLWxsbXMlN0NFdmlsJTIwQXR0cmFjdG9yJTIwU3RhdGVzJTIwaW4lMjBMTE1zJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwNTQ5ODMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAyNSUyMERlYyUyMDIwMjYlMjAyMyUzQTE3JTNBMDclMjAlMkIwMDAw",
+      "title": "Evil Attractor States in LLMs",
+      "pubDate": "Fri, 25 Dec 2026 23:17:07 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-25-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzcGVjdHJ1bS5pZWVlLm9yZyUyRmllZWUtMTUwLXllYXJzLXRlbGVwaG9uZSU3Q2h0dHBzJTNBJTJGJTJGc3BlY3RydW0uaWVlZS5vcmclMkZpZWVlLTE1MC15ZWFycy10ZWxlcGhvbmUlN0MxNTAlMjBZZWFycyUyMG9mJTIwdGhlJTIwVGVsZXBob25lJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwNTQ2NTclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAyNSUyMERlYyUyMDIwMjYlMjAyMiUzQTM0JTNBMDclMjAlMkIwMDAw",
+      "title": "150 Years of the Telephone",
+      "pubDate": "Fri, 25 Dec 2026 22:34:07 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-25-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuaGlnaGNhZmZlaW5lY29udGVudC5jb20lMkZibG9nJTJGMjAyNjEyMjQtRW5kLU9mLUFuLUVyYSU3Q2h0dHBzJTNBJTJGJTJGd3d3LmhpZ2hjYWZmZWluZWNvbnRlbnQuY29tJTJGYmxvZyUyRjIwMjYxMjI0LUVuZC1PZi1Bbi1FcmElN0NFbmQlMjBvZiUyMGFuJTIwRXJhJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwNTQxNTglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAyNSUyMERlYyUyMDIwMjYlMjAyMSUzQTI5JTNBNTclMjAlMkIwMDAw",
+      "title": "End of an Era",
+      "pubDate": "Fri, 25 Dec 2026 21:29:57 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-25-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0d2l0dGVyLmNvbSUyRl9zaG9sdG9kb3VnbGFzJTJGc3RhdHVzJTJGMjEzNjU0Mzc5MTIwOTQ1NTc1OCU3Q2h0dHBzJTNBJTJGJTJGdHdpdHRlci5jb20lMkZfc2hvbHRvZG91Z2xhcyUyRnN0YXR1cyUyRjIxMzY1NDM3OTEyMDk0NTU3NTglN0NBbnRocm9waWMlMjBlbXBsb3llZSUyMGNvbmZpcm1zJTIwT3B1cyUyMDUuNidzJTIwcGFyYW5vaWElMjBhYm91dCUyMHJ1bGVzJTIwYW5kJTIwZ3VhcmRyYWlscyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDUzMTg4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMjUlMjBEZWMlMjAyMDI2JTIwMTklM0E1OCUzQTMxJTIwJTJCMDAwMA",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "pubDate": "Fri, 25 Dec 2026 19:58:31 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-25-0.json"
     }
   ]
