@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-25",
     "newestItemDate": "2026-12-25",
-    "itemCount": 57,
-    "generatedAt": "2026-12-26T20:12:09.959Z"
+    "itemCount": 58,
+    "generatedAt": "2026-12-27T05:59:41.361Z"
   },
   "items": [
     {
@@ -348,6 +348,12 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGYmF6ZWxidWlsZCUyRmJhemVsJTJGaXNzdWVzJTJGMzI4MjQlN0NodHRwcyUzQSUyRiUyRmdpdGh1Yi5jb20lMkZiYXplbGJ1aWxkJTJGYmF6ZWwlMkZpc3N1ZXMlMkYzMjgyNCU3Q1Byb2plY3QlMjBTa3ltZXRhbCUzQSUyMEluY3JlbWVudGFsbHklMjBQb3J0aW5nJTIwQmF6ZWwlMjBmcm9tJTIwSmF2YSUyMHRvJTIwUnVzdCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDUyNjgwJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMjUlMjBEZWMlMjAyMDI2JTIwMTklM0EwMiUzQTI2JTIwJTJCMDAwMA",
       "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
       "pubDate": "Fri, 25 Dec 2026 19:02:26 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-25-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZyYXRzcGFjZS5pbyUyRiU3Q2h0dHBzJTNBJTJGJTJGcmF0c3BhY2UuaW8lMkYlN0NSZXRoaW5raW5nJTIwdGhlJTIwTGludXglMjBkZXNrdG9wJTIwYXMlMjBhJTIwdGVybWluYWwlMjBtdWx0aXBsZXhlciU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDQ3NDkxJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMjUlMjBEZWMlMjAyMDI2JTIwMDglM0E0MiUzQTIxJTIwJTJCMDAwMA",
+      "title": "Rethinking the Linux desktop as a terminal multiplexer",
+      "pubDate": "Fri, 25 Dec 2026 08:42:21 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-25-0.json"
     }
   ]

@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-26",
     "newestItemDate": "2026-12-26",
-    "itemCount": 38,
-    "generatedAt": "2026-12-26T20:12:09.958Z"
+    "itemCount": 43,
+    "generatedAt": "2026-12-27T05:59:41.360Z"
   },
   "items": [
     {
@@ -234,6 +234,36 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubWljaGlnYW5tZWRpY2luZS5vcmclMkZoZWFsdGgtbGFiJTJGcGlsbC1kZXNpZ25lZC1yZW1vdmUtcmFkaW9hY3RpdmUtbWV0YWxzLXdlbGwtdG9sZXJhdGVkLWZpcnN0LWh1bWFuLXRyaWFsJTdDaHR0cHMlM0ElMkYlMkZ3d3cubWljaGlnYW5tZWRpY2luZS5vcmclMkZoZWFsdGgtbGFiJTJGcGlsbC1kZXNpZ25lZC1yZW1vdmUtcmFkaW9hY3RpdmUtbWV0YWxzLXdlbGwtdG9sZXJhdGVkLWZpcnN0LWh1bWFuLXRyaWFsJTdDUGlsbCUyMGRlc2lnbmVkJTIwdG8lMjByZW1vdmUlMjByYWRpb2FjdGl2ZSUyMG1ldGFscyUyMHdlbGwlMjB0b2xlcmF0ZWQlMjBpbiUyMGZpcnN0JTIwaHVtYW4lMjB0cmlhbCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDU1NjYzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU2F0JTJDJTIwMjYlMjBEZWMlMjAyMDI2JTIwMDAlM0EzMSUzQTM3JTIwJTJCMDAwMA",
       "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
       "pubDate": "Sat, 26 Dec 2026 00:31:37 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-26-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzbGF0ZS5jb20lMkZsaWZlJTJGMjAyNiUyRjAxJTJGaG9semhhdXNlbi13b29kcGlsZS1zdGFjay1ob3VzZS1nZXJtYW4tc2NhbmRpbmF2aWFuLmh0bWwlN0NodHRwcyUzQSUyRiUyRnNsYXRlLmNvbSUyRmxpZmUlMkYyMDI2JTJGMDElMkZob2x6aGF1c2VuLXdvb2RwaWxlLXN0YWNrLWhvdXNlLWdlcm1hbi1zY2FuZGluYXZpYW4uaHRtbCU3Q1RoZSUyMEFydCUyMG9mJTIwdGhlJTIwSG9semhhdXNlbiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDY4MDUyJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU2F0JTJDJTIwMjYlMjBEZWMlMjAyMDI2JTIwMjMlM0ExOSUzQTU2JTIwJTJCMDAwMA",
+      "title": "The Art of the Holzhausen",
+      "pubDate": "Sat, 26 Dec 2026 23:19:56 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-26-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubGVzc3dyb25nLmNvbSUyRnBvc3RzJTJGaXE1NWRBV1g3bTJFWVA2U1olMkZpcy1idWZmZXItb3ZlcmZsb3ctZGV0ZWN0aW9uLWFscmVhZHktY2xlYW4taW4tcXdlbjMtMzJiJTdDaHR0cHMlM0ElMkYlMkZ3d3cubGVzc3dyb25nLmNvbSUyRnBvc3RzJTJGaXE1NWRBV1g3bTJFWVA2U1olMkZpcy1idWZmZXItb3ZlcmZsb3ctZGV0ZWN0aW9uLWFscmVhZHktY2xlYW4taW4tcXdlbjMtMzJiJTdDSXMlMjBidWZmZXIlMjBvdmVyZmxvdyUyMGRldGVjdGlvbiUyMGFscmVhZHklMjBjbGVhbiUyMGluJTIwUXdlbjMtMzJCJTNGJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwNjY3OTglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTYXQlMkMlMjAyNiUyMERlYyUyMDIwMjYlMjAyMSUzQTE4JTNBMjglMjAlMkIwMDAw",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "pubDate": "Sat, 26 Dec 2026 21:18:28 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-26-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ1a3BpcmF0ZXJhZGlvLmNvLnVrJTJGJTdDaHR0cHMlM0ElMkYlMkZ1a3BpcmF0ZXJhZGlvLmNvLnVrJTJGJTdDVUslMjBQaXJhdGUlMjBSYWRpbyUyMCVFMiU4MCU5MyUyMEFyY2hpdmUlMjBvZiUyMEJyaXRpc2glMjBwaXJhdGUlMjByYWRpbyUyMHN0YXRpb25zJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwNjY0MTYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTYXQlMkMlMjAyNiUyMERlYyUyMDIwMjYlMjAyMCUzQTQ0JTNBMjAlMjAlMkIwMDAw",
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "pubDate": "Sat, 26 Dec 2026 20:44:20 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-26-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubWVkaWEubWl0LmVkdSUyRnByb2plY3RzJTJGbm9uLW92ZXJsYXBwaW5nLWZsb3JhbC1wYXR0ZXJucyUyRm92ZXJ2aWV3JTJGJTdDaHR0cHMlM0ElMkYlMkZ3d3cubWVkaWEubWl0LmVkdSUyRnByb2plY3RzJTJGbm9uLW92ZXJsYXBwaW5nLWZsb3JhbC1wYXR0ZXJucyUyRm92ZXJ2aWV3JTJGJTdDRmlsbGluZyUyMGFyYml0cmFyeSUyMHNoYXBlcyUyMHdpdGglMjBub24tb3ZlcmxhcHBpbmclMjBwcm9jZWR1cmFsJTIwZmxvcmFsJTIwcGF0dGVybnMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA2NTkwNCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1NhdCUyQyUyMDI2JTIwRGVjJTIwMjAyNiUyMDIwJTNBMDElM0EyMiUyMCUyQjAwMDA",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "pubDate": "Sat, 26 Dec 2026 20:01:22 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-26-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnYWlzc21haS5naXRodWIuaW8lMkZiYXJ0JTJGJTdDaHR0cHMlM0ElMkYlMkZnYWlzc21haS5naXRodWIuaW8lMkZiYXJ0JTJGJTdDSG93JTIwQkFSVCUyMFdvcmtzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwNjI1NzIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTYXQlMkMlMjAyNiUyMERlYyUyMDIwMjYlMjAxNiUzQTAwJTNBMjQlMjAlMkIwMDAw",
+      "title": "How BART Works",
+      "pubDate": "Sat, 26 Dec 2026 16:00:24 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-26-0.json"
     }
   ]

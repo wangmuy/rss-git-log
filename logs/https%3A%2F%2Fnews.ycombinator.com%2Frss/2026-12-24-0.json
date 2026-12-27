@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-24",
     "newestItemDate": "2026-12-24",
-    "itemCount": 38,
-    "generatedAt": "2026-12-26T20:12:09.959Z"
+    "itemCount": 41,
+    "generatedAt": "2026-12-27T05:59:41.361Z"
   },
   "items": [
     {
@@ -234,6 +234,24 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuc21pdGhzb25pYW5tYWcuY29tJTJGYWlyLXNwYWNlLW1hZ2F6aW5lJTJGd2UtYnVpbHQtc2F0dXJuLXYtMTgwOTY0NzU5JTJGJTdDaHR0cHMlM0ElMkYlMkZ3d3cuc21pdGhzb25pYW5tYWcuY29tJTJGYWlyLXNwYWNlLW1hZ2F6aW5lJTJGd2UtYnVpbHQtc2F0dXJuLXYtMTgwOTY0NzU5JTJGJTdDV2UlMjBCdWlsdCUyMHRoZSUyMFNhdHVybiUyMFYlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTAzMjQ1NCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDI0JTIwRGVjJTIwMjAyNiUyMDAyJTNBNTMlM0EwNSUyMCUyQjAwMDA",
       "title": "We Built the Saturn V",
       "pubDate": "Thu, 24 Dec 2026 02:53:05 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-24-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuZWV0YXNpYS5jb20lMkZraW94aWEtcmVjZWl2ZXMtZ3JhbnQtdG8tZGV2ZWxvcC1zZWxmLXJlY292ZXJpbmctc3NkLXRlY2hub2xvZ3ktZm9yLWxvdy1lYXJ0aC1vcmJpdCUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LmVldGFzaWEuY29tJTJGa2lveGlhLXJlY2VpdmVzLWdyYW50LXRvLWRldmVsb3Atc2VsZi1yZWNvdmVyaW5nLXNzZC10ZWNobm9sb2d5LWZvci1sb3ctZWFydGgtb3JiaXQlMkYlN0NLaW94aWElMjBkZXZlbG9wcyUyMGZpcm13YXJlLWJhc2VkJTIwU1NEJTIwcmVjb3ZlcnklMjBmb3IlMjByYWRpYXRpb24lMjBlcnJvcnMlMjBpbiUyMG9yYml0JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwMzY0MzUlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAyNCUyMERlYyUyMDIwMjYlMjAxMiUzQTAzJTNBMTclMjAlMkIwMDAw",
+      "title": "Kioxia develops firmware-based SSD recovery for radiation errors in orbit",
+      "pubDate": "Thu, 24 Dec 2026 12:03:17 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-24-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cucGNqcy5vcmclMkZibG9nJTJGMjAyNiUyRjEyJTJGMjElMkYlN0NodHRwcyUzQSUyRiUyRnd3dy5wY2pzLm9yZyUyRmJsb2clMkYyMDI2JTJGMTIlMkYyMSUyRiU3Q1JldmlzaXRpbmclMjBXaW5kb3dzJTIwTlQlMjBjaXJjYSUyMEFwcmlsJTIwMTk5MSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDMzNDk1JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMjQlMjBEZWMlMjAyMDI2JTIwMDUlM0EwOSUzQTM3JTIwJTJCMDAwMA",
+      "title": "Revisiting Windows NT circa April 1991",
+      "pubDate": "Thu, 24 Dec 2026 05:09:37 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-24-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhcnRsYWIuaHl1bmRhaS5jb20lMkZjb21taXNzaW9ucyUyRmNoaWEtYW1pc29sYS10aGVyZS1hcmUtbm8tZ2FyZGVucy1vbi10aGUtaW50ZXJuZXQlN0NodHRwcyUzQSUyRiUyRmFydGxhYi5oeXVuZGFpLmNvbSUyRmNvbW1pc3Npb25zJTJGY2hpYS1hbWlzb2xhLXRoZXJlLWFyZS1uby1nYXJkZW5zLW9uLXRoZS1pbnRlcm5ldCU3Q0NoaWElMjBBbWlzb2xhJTNBJTIwVGhlcmUlMjBBcmUlMjBObyUyMEdhcmRlbnMlMjBvbiUyMHRoZSUyMEludGVybmV0JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwMzIwODYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAyNCUyMERlYyUyMDIwMjYlMjAwMiUzQTEwJTNBMzUlMjAlMkIwMDAw",
+      "title": "Chia Amisola: There Are No Gardens on the Internet",
+      "pubDate": "Thu, 24 Dec 2026 02:10:35 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-24-0.json"
     }
   ]
