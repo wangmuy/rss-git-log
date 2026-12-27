@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-27",
     "newestItemDate": "2026-12-27",
-    "itemCount": 11,
-    "generatedAt": "2026-12-27T05:59:41.360Z"
+    "itemCount": 25,
+    "generatedAt": "2026-12-27T15:27:56.074Z"
   },
   "items": [
     {
@@ -72,6 +72,90 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGQ0FSU09OQk9PJTJGMjAyNi1zY2hlZHVsZS1jLWNzdi1jYXRlZ29yaXplciU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRkNBUlNPTkJPTyUyRjIwMjYtc2NoZWR1bGUtYy1jc3YtY2F0ZWdvcml6ZXIlN0NPZmZsaW5lJTIwMjAyNiUyMElSUyUyMFNjaGVkdWxlJTIwQyUyMGJhbmslMjBDU1YlMjBjYXRlZ29yaXplciU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDY5NTE2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjclMjBEZWMlMjAyMDI2JTIwMDIlM0EyOCUzQTQ3JTIwJTJCMDAwMA",
       "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
       "pubDate": "Sun, 27 Dec 2026 02:28:47 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-27-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkZWVwbWluZC5nb29nbGUlMkZibG9nJTJGZGVkaWNhdGVkLWNyeXB0YW5hbHlzaXMtc2FmZWd1YXJkcy1mb3ItZ2VtaW5pJTJGJTdDaHR0cHMlM0ElMkYlMkZkZWVwbWluZC5nb29nbGUlMkZibG9nJTJGZGVkaWNhdGVkLWNyeXB0YW5hbHlzaXMtc2FmZWd1YXJkcy1mb3ItZ2VtaW5pJTJGJTdDRGVkaWNhdGVkJTIwQ3J5cHRhbmFseXNpcyUyMFNhZmVndWFyZHMlMjBmb3IlMjBHZW1pbmklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA3NDUzNCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDI3JTIwRGVjJTIwMjAyNiUyMDE1JTNBMDElM0EwNyUyMCUyQjAwMDA",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "pubDate": "Sun, 27 Dec 2026 15:01:07 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-27-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0eHQubHRkay54eXolMkZydXN0cy1sbG0tcG9saWN5LWRvZXNudC13b3JrJTJGJTdDaHR0cHMlM0ElMkYlMkZ0eHQubHRkay54eXolMkZydXN0cy1sbG0tcG9saWN5LWRvZXNudC13b3JrJTJGJTdDUnVzdCdzJTIwTExNJTIwcG9saWN5JTIwZG9lc24ndCUyMHdvcmslN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA3NDE3NiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDI3JTIwRGVjJTIwMjAyNiUyMDE0JTNBMjklM0E1MiUyMCUyQjAwMDA",
+      "title": "Rust's LLM policy doesn't work",
+      "pubDate": "Sun, 27 Dec 2026 14:29:52 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-27-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDczOTU0JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDczOTU0JTdDQXNrJTIwSE4lM0ElMjBXaGF0JTIwc29mdHdhcmUlMjBpcyUyMG1hZGUlMjBieSUyMGh1bWFucyUzRiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDczOTU0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjclMjBEZWMlMjAyMDI2JTIwMTQlM0EwOCUzQTE1JTIwJTJCMDAwMA",
+      "title": "Ask HN: What software is made by humans?",
+      "pubDate": "Sun, 27 Dec 2026 14:08:15 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-27-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0aW55YXBwcy5vcmclMkYlN0NodHRwcyUzQSUyRiUyRnRpbnlhcHBzLm9yZyUyRiU3Q1RpbnlhcHBzLm9yZyUzQSUyMGNhdGFsb2clMjBvZiUyMCUzQzEuNDRNQiUyMHNvZnR3YXJlJTIwZm9yJTIwV2luZG93cyUyMGFuZCUyME1hYyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDczNzM0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjclMjBEZWMlMjAyMDI2JTIwMTMlM0E0NSUzQTEyJTIwJTJCMDAwMA",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "pubDate": "Sun, 27 Dec 2026 13:45:12 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-27-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZlcG9jaC5haSUyRmRhdGEtaW5zaWdodHMlMkZudmlkaWEtZXV2LWNhcGFjaXR5LXNoYXJlJTdDaHR0cHMlM0ElMkYlMkZlcG9jaC5haSUyRmRhdGEtaW5zaWdodHMlMkZudmlkaWEtZXV2LWNhcGFjaXR5LXNoYXJlJTdDTnZpZGlhJ3MlMjBBSSUyMGNoaXBzJTIwdXNlJTIwNiVFMiU4MCU5MzklMjUlMjBvZiUyMHdvcmxkJTIwRVVWJTIwY2FwYWNpdHklMkMlMjB1cCUyMGZyb20lMjAxJTI1JTIwaW4lMjAyMDIzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwNzM1OTglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyNyUyMERlYyUyMDIwMjYlMjAxMyUzQTI5JTNBMjQlMjAlMkIwMDAw",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "pubDate": "Sun, 27 Dec 2026 13:29:24 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-27-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDczMjczJTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDczMjczJTdDQXNrJTIwSE4lM0ElMjBXaGF0JTIwaXMlMjB5b3VyJTIwZmF2b3JpdGUlMjBkZWVwJTJDJTIwZWxlZ2FudCUyQyUyMG9yJTIwYmVhdXRpZnVsJTIwZXhwbGFuYXRpb24lM0YlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA3MzI3MyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDI3JTIwRGVjJTIwMjAyNiUyMDEyJTNBNDglM0EzOSUyMCUyQjAwMDA",
+      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+      "pubDate": "Sun, 27 Dec 2026 12:48:39 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-27-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZlcHJpbnQuaWFjci5vcmclMkYyMDI2JTJGMzU5NSU3Q2h0dHBzJTNBJTJGJTJGZXByaW50LmlhY3Iub3JnJTJGMjAyNiUyRjM1OTUlN0NOZXclMjBDb2xsaXNpb24lMjBBdHRhY2tzJTIwb24lMjBTSEEtNTEyJTIwKDM3LSUyMGFuZCUyMDM4LXN0ZXAlMjBwcmFjdGljYWwlMjBjb2xsaXNpb25zKSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDcyNjMzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjclMjBEZWMlMjAyMDI2JTIwMTElM0ExMCUzQTU2JTIwJTJCMDAwMA",
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "pubDate": "Sun, 27 Dec 2026 11:10:56 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-27-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ1bndhbGwuYXBwJTJGd3d3LmVjb25vbWlzdC5jb20lMkZpbnRlcmFjdGl2ZSUyRjE4NDMlMkYyMDI2JTJGMDklMkYxOCUyRmNvY2FpbmUtdHJhZmZpY2tpbmctc2llcnJhLWxlb25lJTdDaHR0cHMlM0ElMkYlMkZ1bndhbGwuYXBwJTJGd3d3LmVjb25vbWlzdC5jb20lMkZpbnRlcmFjdGl2ZSUyRjE4NDMlMkYyMDI2JTJGMDklMkYxOCUyRmNvY2FpbmUtdHJhZmZpY2tpbmctc2llcnJhLWxlb25lJTdDSGUlMjB3YXMlMjBvbmUlMjBvZiUyMHRoZSUyMFdvcmxkJ3MlMjBtb3N0JTIwd2FudGVkJTIwbWVuLiUyMFNvJTIwaGUlMjBib3VnaHQlMjBhJTIwd2VzdCUyMEFmcmljYW4lMjBjb3VudHJ5JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwNzI1MDklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyNyUyMERlYyUyMDIwMjYlMjAxMCUzQTQ4JTNBNDYlMjAlMkIwMDAw",
+      "title": "He was one of the World's most wanted men. So he bought a west African country",
+      "pubDate": "Sun, 27 Dec 2026 10:48:46 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-27-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhc2FoaWxpbnV4Lm9yZyUyRjIwMjYlMkYxMiUyRnByb2dyZXNzLXJlcG9ydC03LTQlMkYlN0NodHRwcyUzQSUyRiUyRmFzYWhpbGludXgub3JnJTJGMjAyNiUyRjEyJTJGcHJvZ3Jlc3MtcmVwb3J0LTctNCUyRiU3Q0FzYWhpJTIwTGludXglMjBQcm9ncmVzcyUyMExpbnV4JTIwNy40JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwNzIzMzYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyNyUyMERlYyUyMDIwMjYlMjAxMCUzQTEzJTNBNTQlMjAlMkIwMDAw",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "pubDate": "Sun, 27 Dec 2026 10:13:54 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-27-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGb3BlbmFpJTJGbWF0aCUyRnRyZWUlMkZtYWluJTJGcHJlcHJpbnRzJTJGVGhlLXN0cm9uZy1CaXJjaC1hbmQtU3dpbm5lcnRvbi1EeWVyLWNvbmplY3R1cmUtZm9yLWVsbGlwdGljLWN1cnZlcy1vdmVyLVEtRGVjZW1iZXItMjUtMjAyNiU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRm9wZW5haSUyRm1hdGglMkZ0cmVlJTJGbWFpbiUyRnByZXByaW50cyUyRlRoZS1zdHJvbmctQmlyY2gtYW5kLVN3aW5uZXJ0b24tRHllci1jb25qZWN0dXJlLWZvci1lbGxpcHRpYy1jdXJ2ZXMtb3Zlci1RLURlY2VtYmVyLTI1LTIwMjYlN0NGdWxsJTIwQmlyY2glMjBhbmQlMjBTd2lubmVydG9uLUR5ZXIlMjBDb25qZWN0dXJlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwNzIzMjAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyNyUyMERlYyUyMDIwMjYlMjAxMCUzQTEwJTNBMjElMjAlMkIwMDAw",
+      "title": "Full Birch and Swinnerton-Dyer Conjecture",
+      "pubDate": "Sun, 27 Dec 2026 10:10:21 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-27-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubmlwcG9uLmNvbSUyRmVuJTJGYXJ0aWNsZXMlMkYtJTJGNTgyNzUlN0NodHRwcyUzQSUyRiUyRnd3dy5uaXBwb24uY29tJTJGZW4lMkZhcnRpY2xlcyUyRi0lMkY1ODI3NSU3Q0phcGFuJ3MlMjB3b3JkJTIwb2YlMjB0aGUlMjB5ZWFyJTIwaXMlMjAnZ3l1cmFyZXJ1JyUyQyUyMGElMjB0ZXJtJTIwZm9yJTIwbG9zaW5nJTIweW91ciUyMGpvYiUyMHRvJTIwQUklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA3MjAyMyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDI3JTIwRGVjJTIwMjAyNiUyMDA5JTNBMTYlM0EzOSUyMCUyQjAwMDA",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "pubDate": "Sun, 27 Dec 2026 09:16:39 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-27-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZqYmtlbXBmLmNvbSUyRmJsb2clMkYyMDI2JTJGZGF2MWQtMS42LjAlMkYlN0NodHRwcyUzQSUyRiUyRmpia2VtcGYuY29tJTJGYmxvZyUyRjIwMjYlMkZkYXYxZC0xLjYuMCUyRiU3Q0RhdjFkJTIwMS42LjAlMjBDb25jb3JkZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDcxMTQ2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjclMjBEZWMlMjAyMDI2JTIwMDYlM0E0OCUzQTQ4JTIwJTJCMDAwMA",
+      "title": "Dav1d 1.6.0 Concorde",
+      "pubDate": "Sun, 27 Dec 2026 06:48:48 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-27-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuaW50ZWwuY29tJTJGY29udGVudCUyRnd3dyUyRnVzJTJGZW4lMkZuZXdzcm9vbSUyRm5ld3MlMkZhcnRpZmljaWFsLWludGVsbGlnZW5jZSUyRmdwdS1kMjcwLWZyb250aWVyLWFpLW1vZGVscy5odG1sJTdDaHR0cHMlM0ElMkYlMkZ3d3cuaW50ZWwuY29tJTJGY29udGVudCUyRnd3dyUyRnVzJTJGZW4lMkZuZXdzcm9vbSUyRm5ld3MlMkZhcnRpZmljaWFsLWludGVsbGlnZW5jZSUyRmdwdS1kMjcwLWZyb250aWVyLWFpLW1vZGVscy5odG1sJTdDSW50ZWwlMjBHUFUlMjBEMjcwJTNBJTIwU29mdHdhcmUlMjBSZWFkeSUyMGZvciUyMEV2b2x2aW5nJTIwQUklMjBNb2RlbHMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA3MDQ1OSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDI3JTIwRGVjJTIwMjAyNiUyMDA0JTNBNDYlM0EwMCUyMCUyQjAwMDA",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "pubDate": "Sun, 27 Dec 2026 04:46:00 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-27-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZic29zLnVtZC5lZHUlMkZmZWF0dXJlZC1jb250ZW50JTJGbGFyZ2VzdC1ldmVyLW1ldGEtcmV2aWV3LWlkZW50aWZpZXMtd2hhdC13b3Jrcy1hbmQtd2hhdC1kb2VzbnQtcmVkdWNlLWNyaW1lLWFuZCU3Q2h0dHBzJTNBJTJGJTJGYnNvcy51bWQuZWR1JTJGZmVhdHVyZWQtY29udGVudCUyRmxhcmdlc3QtZXZlci1tZXRhLXJldmlldy1pZGVudGlmaWVzLXdoYXQtd29ya3MtYW5kLXdoYXQtZG9lc250LXJlZHVjZS1jcmltZS1hbmQlN0NNZXRhLXJldmlldyUyMGlkZW50aWZpZXMlMjB3aGF0JTIwd29ya3MlMjBhbmQlMjB3aGF0JTIwZG9lc24ndCUyQyUyMHRvJTIwcmVkdWNlJTIwY3JpbWUlMjBhbmQlMjB2aW9sZW5jZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDcwMDg3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjclMjBEZWMlMjAyMDI2JTIwMDMlM0E0NyUzQTUyJTIwJTJCMDAwMA",
+      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "pubDate": "Sun, 27 Dec 2026 03:47:52 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-27-0.json"
     }
   ]

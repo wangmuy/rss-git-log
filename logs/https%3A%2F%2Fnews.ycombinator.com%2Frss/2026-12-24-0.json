@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-24",
     "newestItemDate": "2026-12-24",
-    "itemCount": 41,
-    "generatedAt": "2026-12-27T05:59:41.361Z"
+    "itemCount": 46,
+    "generatedAt": "2026-12-27T15:27:56.075Z"
   },
   "items": [
     {
@@ -252,6 +252,36 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZhcnRsYWIuaHl1bmRhaS5jb20lMkZjb21taXNzaW9ucyUyRmNoaWEtYW1pc29sYS10aGVyZS1hcmUtbm8tZ2FyZGVucy1vbi10aGUtaW50ZXJuZXQlN0NodHRwcyUzQSUyRiUyRmFydGxhYi5oeXVuZGFpLmNvbSUyRmNvbW1pc3Npb25zJTJGY2hpYS1hbWlzb2xhLXRoZXJlLWFyZS1uby1nYXJkZW5zLW9uLXRoZS1pbnRlcm5ldCU3Q0NoaWElMjBBbWlzb2xhJTNBJTIwVGhlcmUlMjBBcmUlMjBObyUyMEdhcmRlbnMlMjBvbiUyMHRoZSUyMEludGVybmV0JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwMzIwODYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAyNCUyMERlYyUyMDIwMjYlMjAwMiUzQTEwJTNBMzUlMjAlMkIwMDAw",
       "title": "Chia Amisola: There Are No Gardens on the Internet",
       "pubDate": "Thu, 24 Dec 2026 02:10:35 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-24-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGTGV3aXNPcnRvbiUyRnRhaWxyZW1vdGUlN0NodHRwcyUzQSUyRiUyRmdpdGh1Yi5jb20lMkZMZXdpc09ydG9uJTJGdGFpbHJlbW90ZSU3Q1RhaWxyZW1vdGUlMkMlMjBhJTIwV2ViUlRDJTIwZGVza3RvcCUyMHN0cmVhbWluZyUyMHRoYXQlMjBmaXRzJTIwb24lMjBhJTIwZmxvcHB5JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwMzY2OTMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAyNCUyMERlYyUyMDIwMjYlMjAxMiUzQTI3JTNBNTQlMjAlMkIwMDAw",
+      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "pubDate": "Thu, 24 Dec 2026 12:27:54 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-24-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuamVmZnRrLmNvbSUyRnAlMkZob3ctZG9lcy10aGUtcC04NS1lcGlhbm8yLWJhcmslN0NodHRwcyUzQSUyRiUyRnd3dy5qZWZmdGsuY29tJTJGcCUyRmhvdy1kb2VzLXRoZS1wLTg1LWVwaWFubzItYmFyayU3Q0hvdyUyMERvZXMlMjB0aGUlMjBQLTg1JTIwRVBpYW5vMiUyMEJhcmslM0YlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTAzNjQwNSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDI0JTIwRGVjJTIwMjAyNiUyMDEyJTNBMDAlM0ExNyUyMCUyQjAwMDA",
+      "title": "How Does the P-85 EPiano2 Bark?",
+      "pubDate": "Thu, 24 Dec 2026 12:00:17 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-24-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzeWx2ZXN0cmUuZGV2JTJGYmxvZyUyRmh1bWFuLW1vdXNlLW1vdmVtZW50JTdDaHR0cHMlM0ElMkYlMkZzeWx2ZXN0cmUuZGV2JTJGYmxvZyUyRmh1bWFuLW1vdXNlLW1vdmVtZW50JTdDSSUyMHNwZW50JTIwNCUyMGRheXMlMjB0cnlpbmclMjB0byUyMGZha2UlMjBhJTIwaHVtYW4lMjBtb3VzZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDM1NzEwJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMjQlMjBEZWMlMjAyMDI2JTIwMTAlM0EyNyUzQTIxJTIwJTJCMDAwMA",
+      "title": "I spent 4 days trying to fake a human mouse",
+      "pubDate": "Thu, 24 Dec 2026 10:27:21 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-24-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuc2Fhc21hZy5jb20lMkZ5b3UtY2FudC1mb3JjZS1wZW9wbGUtdG8tZml4LXRoaW5ncy1jb2xpbi1wZXJjaXZhbC10YXJzbmFwJTJGJTdDaHR0cHMlM0ElMkYlMkZ3d3cuc2Fhc21hZy5jb20lMkZ5b3UtY2FudC1mb3JjZS1wZW9wbGUtdG8tZml4LXRoaW5ncy1jb2xpbi1wZXJjaXZhbC10YXJzbmFwJTJGJTdDWW91JTIwQ2FuJ3QlMjBGb3JjZSUyMFBlb3BsZSUyMHRvJTIwRml4JTIwVGhpbmdzJTNBJTIwQW4lMjBJbnRlcnZpZXclMjB3aXRoJTIwQ29saW4lMjBQZXJjaXZhbCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDM1MTM4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMjQlMjBEZWMlMjAyMDI2JTIwMDklM0EwNyUzQTI3JTIwJTJCMDAwMA",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "pubDate": "Thu, 24 Dec 2026 09:07:27 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-24-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuZmF1LmV1JTJGMjAyNiUyRjEyJTJGbmV3cyUyRmRlbS1zY2hpbGxlcm4tZGVyLXZvZ2VsZmVkZXJuLWF1Zi1kZXItc3B1ciUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LmZhdS5ldSUyRjIwMjYlMkYxMiUyRm5ld3MlMkZkZW0tc2NoaWxsZXJuLWRlci12b2dlbGZlZGVybi1hdWYtZGVyLXNwdXIlMkYlN0NVbnJhdmVsaW5nJTIwdGhlJTIwSXJpZGVzY2VuY2UlMjBvZiUyMEJpcmQlMjBGZWF0aGVycyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDM0MzcwJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMjQlMjBEZWMlMjAyMDI2JTIwMDclM0EwOCUzQTE3JTIwJTJCMDAwMA",
+      "title": "Unraveling the Iridescence of Bird Feathers",
+      "pubDate": "Thu, 24 Dec 2026 07:08:17 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-24-0.json"
     }
   ]
