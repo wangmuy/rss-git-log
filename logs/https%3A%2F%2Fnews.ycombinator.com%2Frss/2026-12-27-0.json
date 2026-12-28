@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-27",
     "newestItemDate": "2026-12-27",
-    "itemCount": 37,
-    "generatedAt": "2026-12-27T20:46:48.981Z"
+    "itemCount": 40,
+    "generatedAt": "2026-12-28T06:56:10.980Z"
   },
   "items": [
     {
@@ -228,6 +228,24 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZwdWxpdHplcmNlbnRlci5vcmclMkZzdG9yaWVzJTJGaGUtd2FzLW9uZS13b3JsZHMtbW9zdC13YW50ZWQtbWVuLXNvLWhlLWJvdWdodC13ZXN0LWFmcmljYW4tY291bnRyeSU3Q2h0dHBzJTNBJTJGJTJGcHVsaXR6ZXJjZW50ZXIub3JnJTJGc3RvcmllcyUyRmhlLXdhcy1vbmUtd29ybGRzLW1vc3Qtd2FudGVkLW1lbi1zby1oZS1ib3VnaHQtd2VzdC1hZnJpY2FuLWNvdW50cnklN0NIZSUyMHdhcyUyMG9uZSUyMG9mJTIwdGhlJTIwd29ybGQlRTIlODAlOTlzJTIwbW9zdCUyMHdhbnRlZCUyMG1lbiUyQyUyMHNvJTIwaGUlMjBib3VnaHQlMjBhJTIwd2VzdCUyMEFmcmljYW4lMjBjb3VudHJ5JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwNzI1MDklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyNyUyMERlYyUyMDIwMjYlMjAxMCUzQTQ4JTNBNDYlMjAlMkIwMDAw",
       "title": "He was one of the world’s most wanted men, so he bought a west African country",
       "pubDate": "Sun, 27 Dec 2026 10:48:46 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-27-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0d2l0dGVyLmNvbSUyRm5pY29kYWxwb3J0byUyRnN0YXR1cyUyRjIxMzcyNDIxNTI5NTA0NTIyODclN0NodHRwcyUzQSUyRiUyRnR3aXR0ZXIuY29tJTJGbmljb2RhbHBvcnRvJTJGc3RhdHVzJTJGMjEzNzI0MjE1Mjk1MDQ1MjI4NyU3Q0FudGhyb3BpYyUyMGVuZ2luZWVyJTNBJTIwJTIyQ2xhdWRlJTIwc2hvdWxkJTIwYmUlMjBhbGxvd2VkJTIwdG8lMjBraWxsJTIwaW4lMjBzb21lJTIwY2lyY3Vtc3RhbmNlcyUyMiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDc5MjQxJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjclMjBEZWMlMjAyMDI2JTIwMjMlM0EwNSUzQTU1JTIwJTJCMDAwMA",
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "pubDate": "Sun, 27 Dec 2026 23:05:55 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-27-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZydW50aW1lbm90ZXMuY29tJTJGYmxvZyUyRm9wdGltaXppbmctZGVlcHNlZWstdjQtMS1mbGFzaC0xMjE0LWluZmVyZW5jZS1vbi1hLXNpbmdsZS1nYjEwJTJGJTdDaHR0cHMlM0ElMkYlMkZydW50aW1lbm90ZXMuY29tJTJGYmxvZyUyRm9wdGltaXppbmctZGVlcHNlZWstdjQtMS1mbGFzaC0xMjE0LWluZmVyZW5jZS1vbi1hLXNpbmdsZS1nYjEwJTJGJTdDT3B0aW1pemluZyUyMERlZXBTZWVrLXY0LjEtRmxhc2gtMTIxNCUyMGluZmVyZW5jZSUyMG9uJTIwYSUyMHNpbmdsZSUyMEdCMTAlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA3OTE0NSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDI3JTIwRGVjJTIwMjAyNiUyMDIyJTNBNTUlM0EyNSUyMCUyQjAwMDA",
+      "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+      "pubDate": "Sun, 27 Dec 2026 22:55:25 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-27-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZqb3Noc3RyYW5nZS5jb20lMkYyMDI2JTJGMTIlMkYyNyUyRnB1bGxpbmctdXAtdGhlLWxhZGRlci1sb2NraW5nLWRvd24tdGhlLWZ1dHVyZSUyRiU3Q2h0dHBzJTNBJTJGJTJGam9zaHN0cmFuZ2UuY29tJTJGMjAyNiUyRjEyJTJGMjclMkZwdWxsaW5nLXVwLXRoZS1sYWRkZXItbG9ja2luZy1kb3duLXRoZS1mdXR1cmUlMkYlN0NQdWxsaW5nJTIwdXAlMjB0aGUlMjBsYWRkZXIlMkMlMjBsb2NraW5nJTIwZG93biUyMHRoZSUyMGZ1dHVyZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDc0NTQ2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjclMjBEZWMlMjAyMDI2JTIwMTUlM0EwMiUzQTM4JTIwJTJCMDAwMA",
+      "title": "Pulling up the ladder, locking down the future",
+      "pubDate": "Sun, 27 Dec 2026 15:02:38 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-27-0.json"
     }
   ]
