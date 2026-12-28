@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-28",
     "newestItemDate": "2026-12-28",
-    "itemCount": 15,
-    "generatedAt": "2026-12-28T06:56:10.980Z"
+    "itemCount": 34,
+    "generatedAt": "2026-12-28T19:14:04.009Z"
   },
   "items": [
     {
@@ -96,6 +96,120 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZyb3lhbHNvY2lldHkub3JnJTJGb3BpbmlvbnMlMkYyMDI2JTJGMTIlMkZhaS1pbi0yMDUwLXRocmVlLW9ic2Vzc2lvbnMtYW5kLWEtdXRvcGlhJTJGJTdDaHR0cHMlM0ElMkYlMkZyb3lhbHNvY2lldHkub3JnJTJGb3BpbmlvbnMlMkYyMDI2JTJGMTIlMkZhaS1pbi0yMDUwLXRocmVlLW9ic2Vzc2lvbnMtYW5kLWEtdXRvcGlhJTJGJTdDQUklMjBpbiUyMDIwNTAlM0ElMjBUaHJlZSUyMG9ic2Vzc2lvbnMlMjBhbmQlMjBhJTIwdXRvcGlhJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwNzk4MDQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAyOCUyMERlYyUyMDIwMjYlMjAwMCUzQTE5JTNBMzYlMjAlMkIwMDAw",
       "title": "AI in 2050: Three obsessions and a utopia",
       "pubDate": "Mon, 28 Dec 2026 00:19:36 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYmxlZXBpbmdjb21wdXRlci5jb20lMkZuZXdzJTJGc2VjdXJpdHklMkZtaXN0cmFsLWFpLXVyZ2VzLXZpYmUtc2FuZGJveC11c2Vycy10by1yb3RhdGUtY3JlZHMtYWZ0ZXItYnJlYWNoJTJGJTdDaHR0cHMlM0ElMkYlMkZ3d3cuYmxlZXBpbmdjb21wdXRlci5jb20lMkZuZXdzJTJGc2VjdXJpdHklMkZtaXN0cmFsLWFpLXVyZ2VzLXZpYmUtc2FuZGJveC11c2Vycy10by1yb3RhdGUtY3JlZHMtYWZ0ZXItYnJlYWNoJTJGJTdDTWlzdHJhbCUyMEFJJTIwZGlzY2xvc2VzJTIwYnJlYWNoJTJDJTIwYXNrcyUyMHVzZXJzJTIwdG8lMjByb3RhdGUlMjBjcmVkZW50aWFscyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDkxNTM2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMjglMjBEZWMlMjAyMDI2JTIwMTglM0EwNiUzQTIwJTIwJTJCMDAwMA",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "pubDate": "Mon, 28 Dec 2026 18:06:20 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZsd24ubmV0JTJGU3Vic2NyaWJlckxpbmslMkYxMTE0NzU0JTJGM2JmZGRjMjZiZGJhNjdhYyUyRiU3Q2h0dHBzJTNBJTJGJTJGbHduLm5ldCUyRlN1YnNjcmliZXJMaW5rJTJGMTExNDc1NCUyRjNiZmRkYzI2YmRiYTY3YWMlMkYlN0NGaWxlJTIwZGVzY3JpcHRvcnMlMjB3aXRoJTIwc3RyaW5ncyUyMGF0dGFjaGVkJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwOTA1MjIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAyOCUyMERlYyUyMDIwMjYlMjAxNyUzQTAzJTNBNDclMjAlMkIwMDAw",
+      "title": "File descriptors with strings attached",
+      "pubDate": "Mon, 28 Dec 2026 17:03:47 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZsYXZhLnNlY3VyaXR5JTJGYmxvZyUyRmFuc2libGUtZ2FsYXh5LWNvbXByb21pc2UlN0NodHRwcyUzQSUyRiUyRmxhdmEuc2VjdXJpdHklMkZibG9nJTJGYW5zaWJsZS1nYWxheHktY29tcHJvbWlzZSU3Q01ham9yJTIwYnJlYWNoJTIwb2YlMjBBbnNpYmxlJ3MlMjBvZmZpY2lhbCUyMHJlZ2lzdHJ5JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwOTA0NjYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAyOCUyMERlYyUyMDIwMjYlMjAxNyUzQTAwJTNBNTQlMjAlMkIwMDAw",
+      "title": "Major breach of Ansible's official registry",
+      "pubDate": "Mon, 28 Dec 2026 17:00:54 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGZm91cm5hcmluJTJGY2xheW1hdGlvbiU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRmZvdXJuYXJpbiUyRmNsYXltYXRpb24lN0NDbGF5bWF0aW9uJTIwd2l0aCUyMFRocmVlLmpzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwOTAzMzYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAyOCUyMERlYyUyMDIwMjYlMjAxNiUzQTUyJTNBNDklMjAlMkIwMDAw",
+      "title": "Claymation with Three.js",
+      "pubDate": "Mon, 28 Dec 2026 16:52:49 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0aGVuZXh0d2ViLmNvbSUyRm5ld3MlMkZnZW9mZnJleS1oaW50b24tYWktY2hlcm5vYnlsLTIwMjctb3Blbi13ZWlnaHRzLWJhbiU3Q2h0dHBzJTNBJTJGJTJGdGhlbmV4dHdlYi5jb20lMkZuZXdzJTJGZ2VvZmZyZXktaGludG9uLWFpLWNoZXJub2J5bC0yMDI3LW9wZW4td2VpZ2h0cy1iYW4lN0NHZW9mZnJleSUyMEhpbnRvbiUyMHdhbnRzJTIwb3BlbiUyMHdlaWdodHMlMjBiYW5uZWQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA5MDI1MyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDI4JTIwRGVjJTIwMjAyNiUyMDE2JTNBNDclM0E0MSUyMCUyQjAwMDA",
+      "title": "Geoffrey Hinton wants open weights banned",
+      "pubDate": "Mon, 28 Dec 2026 16:47:41 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cucWJhc2ljYWxseS5jb20lMkYlN0NodHRwcyUzQSUyRiUyRnd3dy5xYmFzaWNhbGx5LmNvbSUyRiU3Q1FCYXNpY2FsbHklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA4OTI2NSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDI4JTIwRGVjJTIwMjAyNiUyMDE1JTNBNDAlM0E1OSUyMCUyQjAwMDA",
+      "title": "QBasically",
+      "pubDate": "Mon, 28 Dec 2026 15:40:59 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cub3BlbnNzaC5vcmclMkZyZWxlYXNlbm90ZXMuaHRtbCU3Q2h0dHBzJTNBJTJGJTJGd3d3Lm9wZW5zc2gub3JnJTJGcmVsZWFzZW5vdGVzLmh0bWwlN0NPcGVuU1NIJTIwMTAuNyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDg3NDI5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMjglMjBEZWMlMjAyMDI2JTIwMTMlM0E0MSUzQTQzJTIwJTJCMDAwMA",
+      "title": "OpenSSH 10.7",
+      "pubDate": "Mon, 28 Dec 2026 13:41:43 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGQ2FjdGklMkZjYWN0aSUyRnNlY3VyaXR5JTJGYWR2aXNvcmllcyUyRkdIU0EtcXBjNC00ajlxLXdjOWclN0NodHRwcyUzQSUyRiUyRmdpdGh1Yi5jb20lMkZDYWN0aSUyRmNhY3RpJTJGc2VjdXJpdHklMkZhZHZpc29yaWVzJTJGR0hTQS1xcGM0LTRqOXEtd2M5ZyU3Q0NhY3RpJTIwZmxhdyUyMChDVlNTJTIwOS44KSUzQSUyMHVuYXV0aGVudGljYXRlZCUyMHZpc2l0b3IlMjBjcmVhdGVzJTIwYW4lMjBhZG1pbiUyMGFjY291bnQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA4NzM5MiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDI4JTIwRGVjJTIwMjAyNiUyMDEzJTNBMzglM0E1OCUyMCUyQjAwMDA",
+      "title": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
+      "pubDate": "Mon, 28 Dec 2026 13:38:58 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZldmVudHMuY2NjLmRlJTJGY29uZ3Jlc3MlMkYyMDI2JTJGaHViJTJGZW4lMkZldmVudCUyRjQwYzMtMzMzNi1hLXNwYWNleC1vZHlzc2V5LWhhY2tpbmctdGhlLXN0YXJsaW5rLXVzZXItdGVybWluYWwlMkYlN0NodHRwcyUzQSUyRiUyRmV2ZW50cy5jY2MuZGUlMkZjb25ncmVzcyUyRjIwMjYlMkZodWIlMkZlbiUyRmV2ZW50JTJGNDBjMy0zMzM2LWEtc3BhY2V4LW9keXNzZXktaGFja2luZy10aGUtc3RhcmxpbmstdXNlci10ZXJtaW5hbCUyRiU3Q0ElMjBTcGFjZVglMjBPZHlzc2V5JTNBJTIwSGFja2luZyUyMHRoZSUyMFN0YXJsaW5rJTIwVXNlciUyMFRlcm1pbmFsJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwODY5OTAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAyOCUyMERlYyUyMDIwMjYlMjAxMyUzQTA3JTNBMDAlMjAlMkIwMDAw",
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "pubDate": "Mon, 28 Dec 2026 13:07:00 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZmYXN0YXBpLnRpYW5nb2xvLmNvbSUyRnR1dG9yaWFsJTJGbWNwJTJGJTdDaHR0cHMlM0ElMkYlMkZmYXN0YXBpLnRpYW5nb2xvLmNvbSUyRnR1dG9yaWFsJTJGbWNwJTJGJTdDRmFzdEFQSSUyMG5vdyUyMHN1cHBvcnRzJTIwTUNQJTIwKHBvd2VyZWQlMjBieSUyMEZhc3RNQ1ApJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwODY3MjAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAyOCUyMERlYyUyMDIwMjYlMjAxMiUzQTQzJTNBMjYlMjAlMkIwMDAw",
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "pubDate": "Mon, 28 Dec 2026 12:43:26 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzb21lYm9keWdwdC5jb20lMkYlN0NodHRwcyUzQSUyRiUyRnNvbWVib2R5Z3B0LmNvbSUyRiU3Q1NvbWVib2R5R1BUJTIwJUUyJTgwJTkzJTIwSHVtYW5zJTIwUmVwbGFjZSUyMEFJJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwODY2NjMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAyOCUyMERlYyUyMDIwMjYlMjAxMiUzQTM5JTNBNDElMjAlMkIwMDAw",
+      "title": "SomebodyGPT – Humans Replace AI",
+      "pubDate": "Mon, 28 Dec 2026 12:39:41 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0d2l0dGVyLmNvbSUyRmNlbnRlbmR3aXolMkZzdGF0dXMlMkYyMTM3MjQ5NjU0NzQzOTQxMjExJTdDaHR0cHMlM0ElMkYlMkZ0d2l0dGVyLmNvbSUyRmNlbnRlbmR3aXolMkZzdGF0dXMlMkYyMTM3MjQ5NjU0NzQzOTQxMjExJTdDQW50aHJvcGljJTIwaXMlMjBzdGVhbGluZyUyMHJlc2VhcmNoZXJzJyUyMHdvcmslMjBhbmQlMjBiYW5uaW5nJTIwdGhlaXIlMjBhY2NvdW50cyUzRiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDg2NjExJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMjglMjBEZWMlMjAyMDI2JTIwMTIlM0EzNiUzQTE3JTIwJTJCMDAwMA",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "pubDate": "Mon, 28 Dec 2026 12:36:17 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuc2NpZW5jZWRhaWx5LmNvbSUyRnJlbGVhc2VzJTJGMjAyNiUyRjEyJTJGMjYxMjIwMjAzMjIzLmh0bSU3Q2h0dHBzJTNBJTJGJTJGd3d3LnNjaWVuY2VkYWlseS5jb20lMkZyZWxlYXNlcyUyRjIwMjYlMkYxMiUyRjI2MTIyMDIwMzIyMy5odG0lN0NTY2llbnRpc3RzJTIwZm91bmQlMjB0aGUlMjBtaXNzaW5nJTIwbnV0cmllbnRzJTIwYmVlcyUyMG5lZWQlMkMlMjBib29zdGluZyUyMGNvbG9uaWVzJTIwdXAlMjB0byUyMDE1eCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDg1NTcyJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMjglMjBEZWMlMjAyMDI2JTIwMTElM0EwOSUzQTM3JTIwJTJCMDAwMA",
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+      "pubDate": "Mon, 28 Dec 2026 11:09:37 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkYXZpZC5hbHZhcmV6cm9zYS5jb20lMkZwb3N0cyUyRmV4cGxvcmluZy1jcHUtY2FjaGVzJTJGJTdDaHR0cHMlM0ElMkYlMkZkYXZpZC5hbHZhcmV6cm9zYS5jb20lMkZwb3N0cyUyRmV4cGxvcmluZy1jcHUtY2FjaGVzJTJGJTdDRXhwbG9yaW5nJTIwQ1BVJTIwQ2FjaGVzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwODUxNTIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAyOCUyMERlYyUyMDIwMjYlMjAxMCUzQTMwJTNBMzElMjAlMkIwMDAw",
+      "title": "Exploring CPU Caches",
+      "pubDate": "Mon, 28 Dec 2026 10:30:31 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubmV0aGFjay5vcmclMkZjb21tb24lMkZpbmRleC5odG1sJTdDaHR0cHMlM0ElMkYlMkZ3d3cubmV0aGFjay5vcmclMkZjb21tb24lMkZpbmRleC5odG1sJTdDTmV0SGFjayUyMDUuMC4xJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwODQ0NjIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAyOCUyMERlYyUyMDIwMjYlMjAwOSUzQTIxJTNBMzElMjAlMkIwMDAw",
+      "title": "NetHack 5.0.1",
+      "pubDate": "Mon, 28 Dec 2026 09:21:31 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYW5keXJkdC5jb20lMkZwb3N0cyUyRmpvaW5pbmctdGhpbmtpbmctbWFjaGluZXMlN0NodHRwcyUzQSUyRiUyRnd3dy5hbmR5cmR0LmNvbSUyRnBvc3RzJTJGam9pbmluZy10aGlua2luZy1tYWNoaW5lcyU3Q0pvaW5pbmclMjBUaGlua2luZyUyME1hY2hpbmVzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwODQwMzIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAyOCUyMERlYyUyMDIwMjYlMjAwOCUzQTQyJTNBNDglMjAlMkIwMDAw",
+      "title": "Joining Thinking Machines",
+      "pubDate": "Mon, 28 Dec 2026 08:42:48 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhbGV4YW5kZXJzaG92LmdpdGh1Yi5pbyUyRnBsYXlpbmctY2hlc3Mtd2l0aC1hc3RyYS1hbmQtZmFibGUlMkYlN0NodHRwcyUzQSUyRiUyRmFsZXhhbmRlcnNob3YuZ2l0aHViLmlvJTJGcGxheWluZy1jaGVzcy13aXRoLWFzdHJhLWFuZC1mYWJsZSUyRiU3Q1BsYXlpbmclMjBjaGVzcyUyMHdpdGglMjBBc3RyYSUyMGFuZCUyMEZhYmxlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwODM5MDglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAyOCUyMERlYyUyMDIwMjYlMjAwOCUzQTMxJTNBMjAlMjAlMkIwMDAw",
+      "title": "Playing chess with Astra and Fable",
+      "pubDate": "Mon, 28 Dec 2026 08:31:20 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhcG5ld3MuY29tJTJGYXJ0aWNsZSUyRmN1YmEtdXMtYXR0YWNrLTMxZjA2ZGE4ZmJiYjU0MzAwNzMwMWNmMWIxOGJmOGQxJTdDaHR0cHMlM0ElMkYlMkZhcG5ld3MuY29tJTJGYXJ0aWNsZSUyRmN1YmEtdXMtYXR0YWNrLTMxZjA2ZGE4ZmJiYjU0MzAwNzMwMWNmMWIxOGJmOGQxJTdDVVMlMjBsYXVuY2hlcyUyMGFpcnN0cmlrZXMlMjBvbiUyMEN1YmElN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA4MzM1NCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDI4JTIwRGVjJTIwMjAyNiUyMDA3JTNBMzklM0EzMSUyMCUyQjAwMDA",
+      "title": "US launches airstrikes on Cuba",
+      "pubDate": "Mon, 28 Dec 2026 07:39:31 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhbmFyYy5hdCUyRmJsb2clMkYyMDI2LTEyLTI2LWZpaW8tdW5icmljayUyRiU3Q2h0dHBzJTNBJTJGJTJGYW5hcmMuYXQlMkZibG9nJTJGMjAyNi0xMi0yNi1maWlvLXVuYnJpY2slMkYlN0NVbmJyaWNraW5nJTIwYSUyMEZpaW8lMjBFY2hvJTIwTWluaSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDc5ODg1JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMjglMjBEZWMlMjAyMDI2JTIwMDAlM0EzMiUzQTEzJTIwJTJCMDAwMA",
+      "title": "Unbricking a Fiio Echo Mini",
+      "pubDate": "Mon, 28 Dec 2026 00:32:13 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
     }
   ]
