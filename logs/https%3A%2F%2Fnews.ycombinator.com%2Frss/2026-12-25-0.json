@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-25",
     "newestItemDate": "2026-12-25",
-    "itemCount": 63,
-    "generatedAt": "2026-12-28T19:14:04.010Z"
+    "itemCount": 64,
+    "generatedAt": "2026-12-29T16:37:48.929Z"
   },
   "items": [
     {
@@ -384,6 +384,12 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGcG9saXVzJTJGZnNlbmQlN0NodHRwcyUzQSUyRiUyRmdpdGh1Yi5jb20lMkZwb2xpdXMlMkZmc2VuZCU3Q0ZzZW5kJTIwJUUyJTgwJTkzJTIwQ29tcHV0ZXItdG8tY29tcHV0ZXIlMjBmaWxlJTIwdHJhbnNmZXIlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA1NDMxMSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDI1JTIwRGVjJTIwMjAyNiUyMDIxJTNBNDclM0EwMCUyMCUyQjAwMDA",
       "title": "Fsend – Computer-to-computer file transfer",
       "pubDate": "Fri, 25 Dec 2026 21:47:00 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-25-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGUmVCSU9TLVByb2plY3QlMkZSZUJJT1MlN0NodHRwcyUzQSUyRiUyRmdpdGh1Yi5jb20lMkZSZUJJT1MtUHJvamVjdCUyRlJlQklPUyU3Q1JlQklPUyUzQSUyMEdldCUyMGxlZ2FjeSUyMEJJT1MlMjBiYWNrJTIwb24lMjBVRUZJLW9ubHklMjBzeXN0ZW1zJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwNDY2OTclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAyNSUyMERlYyUyMDIwMjYlMjAwNiUzQTIyJTNBMDYlMjAlMkIwMDAw",
+      "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+      "pubDate": "Fri, 25 Dec 2026 06:22:06 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-25-0.json"
     }
   ]

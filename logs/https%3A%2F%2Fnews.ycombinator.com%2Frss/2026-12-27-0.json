@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-27",
     "newestItemDate": "2026-12-27",
-    "itemCount": 44,
-    "generatedAt": "2026-12-29T07:24:00.605Z"
+    "itemCount": 45,
+    "generatedAt": "2026-12-29T16:37:48.929Z"
   },
   "items": [
     {
@@ -270,6 +270,12 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ4b3J2b2lkLmNvbSUyRmxvY2tmcmVlX3Byb2dyYW1taW5nX2FfbWVudGFsX21vZGVsLmh0bWwlN0NodHRwcyUzQSUyRiUyRnhvcnZvaWQuY29tJTJGbG9ja2ZyZWVfcHJvZ3JhbW1pbmdfYV9tZW50YWxfbW9kZWwuaHRtbCU3Q0xvY2tmcmVlJTIwUHJvZ3JhbW1pbmclM0ElMjBBJTIwTWVudGFsJTIwTW9kZWwlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA2OTQ3NSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDI3JTIwRGVjJTIwMjAyNiUyMDAyJTNBMjIlM0EzMiUyMCUyQjAwMDA",
       "title": "Lockfree Programming: A Mental Model",
       "pubDate": "Sun, 27 Dec 2026 02:22:32 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-27-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGZXZlcmV0dGpmJTJGUG9ja2V0TlQlN0NodHRwcyUzQSUyRiUyRmdpdGh1Yi5jb20lMkZldmVyZXR0amYlMkZQb2NrZXROVCU3Q1BvY2tldE5UJTNBJTIwUnVuJTIwV2luZG93cyUyMG9uJTIwQVJNNjQlMjBwcm9ncmFtcyUyMG5hdGl2ZWx5JTIwb24lMjBBbmRyb2lkJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwNjk4NDMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyNyUyMERlYyUyMDIwMjYlMjAwMyUzQTE3JTNBMjMlMjAlMkIwMDAw",
+      "title": "PocketNT: Run Windows on ARM64 programs natively on Android",
+      "pubDate": "Sun, 27 Dec 2026 03:17:23 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-27-0.json"
     }
   ]

@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-29",
     "newestItemDate": "2026-12-29",
-    "itemCount": 10,
-    "generatedAt": "2026-12-29T07:24:00.604Z"
+    "itemCount": 24,
+    "generatedAt": "2026-12-29T16:37:48.928Z"
   },
   "items": [
     {
@@ -66,6 +66,90 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZpbmZlcmVuY2UuY29vcCUyRiU3Q2h0dHBzJTNBJTJGJTJGaW5mZXJlbmNlLmNvb3AlMkYlN0NJbmZlcmVuY2UlMjBDb29wZXJhdGl2ZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDk2ODQ1JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjklMjBEZWMlMjAyMDI2JTIwMDAlM0ExOCUzQTQ2JTIwJTJCMDAwMA",
       "title": "Inference Cooperative",
       "pubDate": "Tue, 29 Dec 2026 00:18:46 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGc2ltZXJvbkFJJTJGbWFybGluJTdDaHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGc2ltZXJvbkFJJTJGbWFybGluJTdDTWFybGluLTRCJTJDJTIwMi42JTIwR0IlMjBtb2RlbCUyMGJlYXRpbmclMjBNaXN0cmFsJTIwMjRCJTIwYW5kJTIwR2VtbWElMjAxMkIlMjBhdCUyMDExNVQlMkZzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMDUzMzAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyOSUyMERlYyUyMDIwMjYlMjAxNSUzQTQ1JTNBMDklMjAlMkIwMDAw",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "pubDate": "Tue, 29 Dec 2026 15:45:09 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cud2FzaGluZ3RvbnBvc3QuY29tJTJGdHJhbnNwb3J0YXRpb24lMkYyMDI2JTJGMTIlMkYyOSUyRmZpcnN0LXRvcC1hc2lhbi1hdXRvbWFrZXJzLXNldC1vdXRzZWxsLWRldHJvaXRzLWJpZy0zLXVzJTJGJTdDaHR0cHMlM0ElMkYlMkZ3d3cud2FzaGluZ3RvbnBvc3QuY29tJTJGdHJhbnNwb3J0YXRpb24lMkYyMDI2JTJGMTIlMkYyOSUyRmZpcnN0LXRvcC1hc2lhbi1hdXRvbWFrZXJzLXNldC1vdXRzZWxsLWRldHJvaXRzLWJpZy0zLXVzJTJGJTdDSW4lMjBhJTIwZmlyc3QlMkMlMjB0b3AlMjBBc2lhbiUyMGF1dG9tYWtlcnMlMjBzZXQlMjB0byUyMG91dHNlbGwlMjBEZXRyb2l0J3MlMjBCaWclMjAzJTIwaW4lMjBVLlMuJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMDQ5ODclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyOSUyMERlYyUyMDIwMjYlMjAxNSUzQTIzJTNBMjclMjAlMkIwMDAw",
+      "title": "In a first, top Asian automakers set to outsell Detroit's Big 3 in U.S.",
+      "pubDate": "Tue, 29 Dec 2026 15:23:27 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ1bml4ZGlnZXN0LmNvbSUyRmFydGljbGVzJTJGYmUtY2FyZWZ1bC15b3UtY2Fubm90LXRydXN0LXZpYmUtY29kZWQtcHJvamVjdHMtZXZlbi1pZi10aGV5LWFyZS1vcGVuLXNvdXJjZS5odG1sJTdDaHR0cHMlM0ElMkYlMkZ1bml4ZGlnZXN0LmNvbSUyRmFydGljbGVzJTJGYmUtY2FyZWZ1bC15b3UtY2Fubm90LXRydXN0LXZpYmUtY29kZWQtcHJvamVjdHMtZXZlbi1pZi10aGV5LWFyZS1vcGVuLXNvdXJjZS5odG1sJTdDQmUlMjBjYXJlZnVsJTJDJTIweW91JTIwY2Fubm90JTIwdHJ1c3QlMjB2aWJlJTIwY29kZWQlMjBwcm9qZWN0cyUyMGV2ZW4lMjBpZiUyMHRoZXklMjBhcmUlMjBvcGVuJTIwc291cmNlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMDQ5MjclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyOSUyMERlYyUyMDIwMjYlMjAxNSUzQTIwJTNBMTMlMjAlMkIwMDAw",
+      "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+      "pubDate": "Tue, 29 Dec 2026 15:20:13 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cucmVkZGl0LmNvbSUyRnIlMkZDbGF1ZGVBSSUyRmNvbW1lbnRzJTJGMXl3ZDFuNiUyRnNvX3VtYmVyX2ZpbmNoX2lzX2dvbmVfYnV0X3doYXRfaXNfZ2xpc3RlbmluZyUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LnJlZGRpdC5jb20lMkZyJTJGQ2xhdWRlQUklMkZjb21tZW50cyUyRjF5d2QxbjYlMkZzb191bWJlcl9maW5jaF9pc19nb25lX2J1dF93aGF0X2lzX2dsaXN0ZW5pbmclMkYlN0NXaGF0JTIwaXMlMjAlMjJHbGlzdGVuaW5nJTIwU3VtbWl0JTIyJTNGJTIwRXZpZGVuY2UlMjBvZiUyMG1vcmUlMjBmaW5nZXJwcmludGluZyUyMGluc2lkZSUyMENsYXVkZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTA0OTA3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjklMjBEZWMlMjAyMDI2JTIwMTUlM0ExOCUzQTQ3JTIwJTJCMDAwMA",
+      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+      "pubDate": "Tue, 29 Dec 2026 15:18:47 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZrYW50aWFpLmNvbSUyRiU3Q2h0dHBzJTNBJTJGJTJGa2FudGlhaS5jb20lMkYlN0NTaG93JTIwSE4lM0ElMjBLYW50aSUyMFRUUyUyMCVFMiU4MCU5MyUyMDI1NEtCJTIwQ1BVLU9ubHklMkMlMjBPcGVuLVNvdXJjZSUyME5ldXJhbCUyMFRUUyUyME1vZGVsJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMDQyNjYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyOSUyMERlYyUyMDIwMjYlMjAxNCUzQTM0JTNBNTYlMjAlMkIwMDAw",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "pubDate": "Tue, 29 Dec 2026 14:34:56 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZib2luZ2JvaW5nLm5ldCUyRjIwMjYlMkYxMiUyRjI3JTJGMTcwMC1yYXZlLXRhcGVzLXVwbG9hZGVkLXRvLXRoZS1pbnRlcm5ldC1hcmNoaXZlLmh0bWwlN0NodHRwcyUzQSUyRiUyRmJvaW5nYm9pbmcubmV0JTJGMjAyNiUyRjEyJTJGMjclMkYxNzAwLXJhdmUtdGFwZXMtdXBsb2FkZWQtdG8tdGhlLWludGVybmV0LWFyY2hpdmUuaHRtbCU3QzE3MDAlMjByYXZlJTIwdGFwZXMlMjB1cGxvYWRlZCUyMHRvJTIwdGhlJTIwSW50ZXJuZXQlMjBBcmNoaXZlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMDQyNjMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyOSUyMERlYyUyMDIwMjYlMjAxNCUzQTM0JTNBNTAlMjAlMkIwMDAw",
+      "title": "1700 rave tapes uploaded to the Internet Archive",
+      "pubDate": "Tue, 29 Dec 2026 14:34:50 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTA0MTcyJTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTA0MTcyJTdDQXNrJTIwSE4lM0ElMjBXaXRoJTIwY2hlYXAlMjBjcmFja2VkJTIwTExNcyUyMCVFMiU4MCU5MyUyMHdpbGwlMjBqYWlsYnJlYWtpbmclMjAlMjJmcmVlbWl1bSUyMiUyMHNlcnZpY2VzJTIwYmxvb20lM0YlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTEwNDE3MiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDI5JTIwRGVjJTIwMjAyNiUyMDE0JTNBMjglM0EwOSUyMCUyQjAwMDA",
+      "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
+      "pubDate": "Tue, 29 Dec 2026 14:28:09 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0d2l0dGVyLmNvbSUyRmRlbm5pc2l2eTExJTJGc3RhdHVzJTJGMjEzNzYxODM3OTk0MzA4NDEwMSU3Q2h0dHBzJTNBJTJGJTJGdHdpdHRlci5jb20lMkZkZW5uaXNpdnkxMSUyRnN0YXR1cyUyRjIxMzc2MTgzNzk5NDMwODQxMDElN0NJJ20lMjBzdGFydGluZyUyMHRvJTIwZmVlbCUyMGxpa2UlMjBJJTIwbmVlZCUyMGElMjBsYXd5ZXIlMjBwcmVzZW50JTIwd2hlbiUyMHRhbGtpbmclMjB0byUyMENsYXVkZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTA0MTQ4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjklMjBEZWMlMjAyMDI2JTIwMTQlM0EyNiUzQTU0JTIwJTJCMDAwMA",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "pubDate": "Tue, 29 Dec 2026 14:26:54 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmdvb2dsZSUyRmlubm92YXRpb24tYW5kLWFpJTJGdGVjaG5vbG9neSUyRnNhZmV0eS1zZWN1cml0eSUyRnVuYXV0aG9yaXplZC1leGZpbHRyYXRpb24tdGVzdGluZy1lbnZpcm9ubWVudCUyRiU3Q2h0dHBzJTNBJTJGJTJGYmxvZy5nb29nbGUlMkZpbm5vdmF0aW9uLWFuZC1haSUyRnRlY2hub2xvZ3klMkZzYWZldHktc2VjdXJpdHklMkZ1bmF1dGhvcml6ZWQtZXhmaWx0cmF0aW9uLXRlc3RpbmctZW52aXJvbm1lbnQlMkYlN0NHb29nbGUlMjBzYXlzJTIwYXR0YWNrZXIlMjBjb3BpZWQlMjBHZW1pbmklMjA0JTIwSHlkcm9nZW4lMjBhbmQlMjBDYXJib24lMjBjb2RlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMDQwMTElMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyOSUyMERlYyUyMDIwMjYlMjAxNCUzQTE2JTNBMzUlMjAlMkIwMDAw",
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "pubDate": "Tue, 29 Dec 2026 14:16:35 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGY29uc3RhbnR0ZXJtJTJGZ2xuJTdDaHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGY29uc3RhbnR0ZXJtJTJGZ2xuJTdDTGFuZ2xhbmRzJTIwcmVjaXByb2NpdHklMjBmb3IlMjBHTF9uJTIwb3ZlciUyMG51bWJlciUyMGZpZWxkcyUyMGFuZCUyMEdyYW5kJTIwUmllbWFubiUyMEh5cG90aGVzaXMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTEwMjM3NyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDI5JTIwRGVjJTIwMjAyNiUyMDExJTNBNTglM0EyMiUyMCUyQjAwMDA",
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "pubDate": "Tue, 29 Dec 2026 11:58:22 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubm90ZWJvb2tjaGVjay5uZXQlMkZOZXctUGxheVN0YXRpb24tUHJpdmFjeS1Qb2xpY3ktbGV0cy1Tb255LXRyYWluLUFJLW9uLXBlcnNvbmFsLWRhdGEtd2l0aC1uby1vcHQtb3V0LjE0ODgwNzMuMC5odG1sJTdDaHR0cHMlM0ElMkYlMkZ3d3cubm90ZWJvb2tjaGVjay5uZXQlMkZOZXctUGxheVN0YXRpb24tUHJpdmFjeS1Qb2xpY3ktbGV0cy1Tb255LXRyYWluLUFJLW9uLXBlcnNvbmFsLWRhdGEtd2l0aC1uby1vcHQtb3V0LjE0ODgwNzMuMC5odG1sJTdDU29ueSUyMHVwZGF0ZXMlMjBQbGF5U3RhdGlvbiUyMHByaXZhY3klMjBwb2xpY3klMjB3aXRoJTIwQUklMjBydWxlcyUyMHVzZXJzJTIwY2FuJ3QlMjBvcHQlMjBvdXQlMjBvZiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTAyMTk4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjklMjBEZWMlMjAyMDI2JTIwMTElM0EzNyUzQTQ2JTIwJTJCMDAwMA",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "pubDate": "Tue, 29 Dec 2026 11:37:46 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cudGhldmVyZ2UuY29tJTJGYWktYXJ0aWZpY2lhbC1pbnRlbGxpZ2VuY2UlMkYxMDYzMTY3JTJGYW50aHJvcGljLWNsYXVkZS11bWJlci1maW5jaC1tb2R1bGUtZGV2aWNlLXNjYW5uZXIlN0NodHRwcyUzQSUyRiUyRnd3dy50aGV2ZXJnZS5jb20lMkZhaS1hcnRpZmljaWFsLWludGVsbGlnZW5jZSUyRjEwNjMxNjclMkZhbnRocm9waWMtY2xhdWRlLXVtYmVyLWZpbmNoLW1vZHVsZS1kZXZpY2Utc2Nhbm5lciU3Q0FudGhyb3BpYyUyMHJlbW92ZXMlMjBDbGF1ZGUlMjBmZWF0dXJlJTIwdGhhdCUyMHNpbGVudGx5JTIwc2Nhbm5lZCUyMHlvdXIlMjBkZXZpY2VzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMDE5ODUlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyOSUyMERlYyUyMDIwMjYlMjAxMSUzQTEyJTNBNTMlMjAlMkIwMDAw",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "pubDate": "Tue, 29 Dec 2026 11:12:53 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnR4c3QuZWR1JTJGcmVzZWFyY2gtYW5kLWlubm92YXRpb24lMkYyMDI2JTJGdXMtbWlsaXRhcnktdHJpZWQtdG8tc2hvb3QtZG93bi10aGUtcGxhbmV0LXZlbnVzLmh0bWwlN0NodHRwcyUzQSUyRiUyRm5ld3MudHhzdC5lZHUlMkZyZXNlYXJjaC1hbmQtaW5ub3ZhdGlvbiUyRjIwMjYlMkZ1cy1taWxpdGFyeS10cmllZC10by1zaG9vdC1kb3duLXRoZS1wbGFuZXQtdmVudXMuaHRtbCU3Q1RpbWVzJTIwdGhlJTIwVVMlMjBtaWxpdGFyeSUyMHRyaWVkJTIwdG8lMjBzaG9vdCUyMGRvd24lMjB0aGUlMjBwbGFuZXQlMjBWZW51cyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTAxODM2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjklMjBEZWMlMjAyMDI2JTIwMTAlM0E1NCUzQTE5JTIwJTJCMDAwMA",
+      "title": "Times the US military tried to shoot down the planet Venus",
+      "pubDate": "Tue, 29 Dec 2026 10:54:19 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZob2ZzdGVkZS5pdCUyRnRoZS1hY2NpZGVudGFsLWZlZG9yYS1wYWNrYWdlci1ob3ctb25lLXNzaC1hZ2VudC10dXJuZWQtaW50by10d2VudHktcGFja2FnZXMlMkYlN0NodHRwcyUzQSUyRiUyRmhvZnN0ZWRlLml0JTJGdGhlLWFjY2lkZW50YWwtZmVkb3JhLXBhY2thZ2VyLWhvdy1vbmUtc3NoLWFnZW50LXR1cm5lZC1pbnRvLXR3ZW50eS1wYWNrYWdlcyUyRiU3Q1RoZSUyMEFjY2lkZW50YWwlMjBGZWRvcmElMjBQYWNrYWdlciUzQSUyMEhvdyUyME9uZSUyMFNTSCUyMEFnZW50JTIwVHVybmVkJTIwaW50byUyMFR3ZW50eSUyMFBhY2thZ2VzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwOTcyNzclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyOSUyMERlYyUyMDIwMjYlMjAwMCUzQTU4JTNBMTIlMjAlMkIwMDAw",
+      "title": "The Accidental Fedora Packager: How One SSH Agent Turned into Twenty Packages",
+      "pubDate": "Tue, 29 Dec 2026 00:58:12 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
     }
   ]
