@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-28",
     "newestItemDate": "2026-12-28",
-    "itemCount": 34,
-    "generatedAt": "2026-12-28T19:14:04.009Z"
+    "itemCount": 45,
+    "generatedAt": "2026-12-29T07:24:00.605Z"
   },
   "items": [
     {
@@ -210,6 +210,72 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZhbmFyYy5hdCUyRmJsb2clMkYyMDI2LTEyLTI2LWZpaW8tdW5icmljayUyRiU3Q2h0dHBzJTNBJTJGJTJGYW5hcmMuYXQlMkZibG9nJTJGMjAyNi0xMi0yNi1maWlvLXVuYnJpY2slMkYlN0NVbmJyaWNraW5nJTIwYSUyMEZpaW8lMjBFY2hvJTIwTWluaSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDc5ODg1JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMjglMjBEZWMlMjAyMDI2JTIwMDAlM0EzMiUzQTEzJTIwJTJCMDAwMA",
       "title": "Unbricking a Fiio Echo Mini",
       "pubDate": "Mon, 28 Dec 2026 00:32:13 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZsd24ubmV0JTJGQXJ0aWNsZXMlMkYxMTExNjE3JTJGJTdDaHR0cHMlM0ElMkYlMkZsd24ubmV0JTJGQXJ0aWNsZXMlMkYxMTExNjE3JTJGJTdDUHJvZ3Jlc3MlMjBpbiUyMHRoZSUyMHNsb3clMjByZW1vdmFsJTIwb2YlMjBoaWdoJTIwbWVtb3J5JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwOTYwNDYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAyOCUyMERlYyUyMDIwMjYlMjAyMyUzQTA5JTNBMzIlMjAlMkIwMDAw",
+      "title": "Progress in the slow removal of high memory",
+      "pubDate": "Mon, 28 Dec 2026 23:09:32 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuc3RyYXRvc3BoZXJlaXBzLm9yZyUyRmJsb2clMkYyMDI2JTJGMTIlMkYyNiUyRmh1bnRpbmctZm9yLXRoZS13b3JtJTdDaHR0cHMlM0ElMkYlMkZ3d3cuc3RyYXRvc3BoZXJlaXBzLm9yZyUyRmJsb2clMkYyMDI2JTJGMTIlMkYyNiUyRmh1bnRpbmctZm9yLXRoZS13b3JtJTdDVGhlJTIwcmVjb3ZlcnklMjBvZiUyMHRoZSUyME1vcnJpcyUyMFdvcm0ncyUyMG9yaWdpbmFsJTIwc291cmNlJTIwY29kZSUyQyUyMGFmdGVyJTIwMzglMjB5ZWFycyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDk1MzEyJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMjglMjBEZWMlMjAyMDI2JTIwMjIlM0ExMyUzQTIyJTIwJTJCMDAwMA",
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "pubDate": "Mon, 28 Dec 2026 22:13:22 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGZmFjZWJvb2tyZXNlYXJjaCUyRnN0ZW0tZmlzc2lvbiU3Q2h0dHBzJTNBJTJGJTJGZ2l0aHViLmNvbSUyRmZhY2Vib29rcmVzZWFyY2glMkZzdGVtLWZpc3Npb24lN0NTaG93JTIwSE4lM0ElMjBTdGVtJTIwRmlzc2lvbiUyQyUyMGElMjBuZXclMjBtdXNpYyUyMHNvdXJjZSUyMHNlcGFyYXRpb24lMjBtb2RlbCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDk0NjM2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMjglMjBEZWMlMjAyMDI2JTIwMjElM0EyOCUzQTQ3JTIwJTJCMDAwMA",
+      "title": "Show HN: Stem Fission, a new music source separation model",
+      "pubDate": "Mon, 28 Dec 2026 21:28:47 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGTGF5b3V0WE1MJTJGVW1iZXItRmluY2gtY2hlY2slN0NodHRwcyUzQSUyRiUyRmdpdGh1Yi5jb20lMkZMYXlvdXRYTUwlMkZVbWJlci1GaW5jaC1jaGVjayU3Q0NoZWNrJTIwaWYlMjBDbGF1ZGUlMjBEZXNrdG9wJ3MlMjBoaWRkZW4lMjBkZXZpY2UlMjBjaGVjayUyMHJhbiUyMG9uJTIweW91ciUyMGNvbXB1dGVyJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwOTM4NTElMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAyOCUyMERlYyUyMDIwMjYlMjAyMCUzQTM2JTNBNTYlMjAlMkIwMDAw",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "pubDate": "Mon, 28 Dec 2026 20:36:56 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkZS1jbGF1ZGUubmV0JTJGJTdDaHR0cHMlM0ElMkYlMkZkZS1jbGF1ZGUubmV0JTJGJTdDVGltZSUyMHRvJTIwRGVDbGF1ZGUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA5MzgzNyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDI4JTIwRGVjJTIwMjAyNiUyMDIwJTNBMzYlM0EwNyUyMCUyQjAwMDA",
+      "title": "Time to DeClaude",
+      "pubDate": "Mon, 28 Dec 2026 20:36:07 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZsd24ubmV0JTJGbWwlMkZhbGwlMkZheTJzYnM3aEE0eXkwNF94JTQwZGV2dWFuJTJGJTdDaHR0cHMlM0ElMkYlMkZsd24ubmV0JTJGbWwlMkZhbGwlMkZheTJzYnM3aEE0eXkwNF94JTQwZGV2dWFuJTJGJTdDTGludXglMjBtYW4tcGFnZXMlMjBhcmUlMjBubyUyMGxvbmdlciUyMG1haW50YWluZWQlMjBkdWUlMjB0byUyMGxhY2slMjBvZiUyMGZ1bmRpbmclN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA5MzUwMSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDI4JTIwRGVjJTIwMjAyNiUyMDIwJTNBMTYlM0EyNSUyMCUyQjAwMDA",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "pubDate": "Mon, 28 Dec 2026 20:16:25 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuZnJlZGdhby5jb20lMkZwJTJGaW5zaWRlLXRoZS1taW5kLW9mLWEtZGVlcHNlZWstZW5naW5lZXIlN0NodHRwcyUzQSUyRiUyRnd3dy5mcmVkZ2FvLmNvbSUyRnAlMkZpbnNpZGUtdGhlLW1pbmQtb2YtYS1kZWVwc2Vlay1lbmdpbmVlciU3Q1RoZSUyME1pbmQlMjBvZiUyMGElMjBEZWVwU2VlayUyMEVuZ2luZWVyJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwOTMxMzElMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAyOCUyMERlYyUyMDIwMjYlMjAxOSUzQTUxJTNBNTklMjAlMkIwMDAw",
+      "title": "The Mind of a DeepSeek Engineer",
+      "pubDate": "Mon, 28 Dec 2026 19:51:59 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtYXguZW5naW5lZXIlMkZtaXlvby1mbGlwLWNycGdzJTdDaHR0cHMlM0ElMkYlMkZtYXguZW5naW5lZXIlMkZtaXlvby1mbGlwLWNycGdzJTdDT2xkJTIwY1JQR3MlMjBvbiUyMGElMjBDaGVhcCUyMFBsYXN0aWMlMjBIYW5kaGVsZCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDkzMDkyJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDTW9uJTJDJTIwMjglMjBEZWMlMjAyMDI2JTIwMTklM0E0OCUzQTQzJTIwJTJCMDAwMA",
+      "title": "Old cRPGs on a Cheap Plastic Handheld",
+      "pubDate": "Mon, 28 Dec 2026 19:48:43 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZwdWJsaWNkb21haW5yZXZpZXcub3JnJTJGZmVhdHVyZXMlMkZlbnRlcmluZy10aGUtcHVibGljLWRvbWFpbiUyRjIwMjclMkYlN0NodHRwcyUzQSUyRiUyRnB1YmxpY2RvbWFpbnJldmlldy5vcmclMkZmZWF0dXJlcyUyRmVudGVyaW5nLXRoZS1wdWJsaWMtZG9tYWluJTJGMjAyNyUyRiU3Q1doYXQlMjB3aWxsJTIwZW50ZXIlMjB0aGUlMjBwdWJsaWMlMjBkb21haW4lMjBpbiUyMDIwMjclM0YlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA5Mjk4MSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDI4JTIwRGVjJTIwMjAyNiUyMDE5JTNBMzklM0EzMiUyMCUyQjAwMDA",
+      "title": "What will enter the public domain in 2027?",
+      "pubDate": "Mon, 28 Dec 2026 19:39:32 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZqb3VybmFscy5wbG9zLm9yZyUyRnBsb3NudGRzJTJGYXJ0aWNsZSUzRmlkJTNEMTAuMTM3MSUyRmpvdXJuYWwucG50ZC4wMDE0ODc1JTdDaHR0cHMlM0ElMkYlMkZqb3VybmFscy5wbG9zLm9yZyUyRnBsb3NudGRzJTJGYXJ0aWNsZSUzRmlkJTNEMTAuMTM3MSUyNTJGam91cm5hbC5wbnRkLjAwMTQ4NzUlN0NNb3NxdWl0byUyMGJpdGluZyUyMHByZWZlcmVuY2VzJTIwYXQlMjBhJTIwbGFyZ2UlMjBtdXNpYyUyMGZlc3RpdmFsJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwOTI5MzklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAyOCUyMERlYyUyMDIwMjYlMjAxOSUzQTM2JTNBNTYlMjAlMkIwMDAw",
+      "title": "Mosquito biting preferences at a large music festival",
+      "pubDate": "Mon, 28 Dec 2026 19:36:56 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ4b3J2b2lkLmNvbSUyRm1pbGtfYW5kX2Nvb2tpZXMuaHRtbCU3Q2h0dHBzJTNBJTJGJTJGeG9ydm9pZC5jb20lMkZtaWxrX2FuZF9jb29raWVzLmh0bWwlN0NNaWxrJTIwYW5kJTIwQ29va2llcyUzQSUyMEFuJTIwQWJzdHJhY3QlMjBBbGdlYnJhJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwODQzNzclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAyOCUyMERlYyUyMDIwMjYlMjAwOSUzQTEzJTNBNTElMjAlMkIwMDAw",
+      "title": "Milk and Cookies: An Abstract Algebra",
+      "pubDate": "Mon, 28 Dec 2026 09:13:51 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
     }
   ]
