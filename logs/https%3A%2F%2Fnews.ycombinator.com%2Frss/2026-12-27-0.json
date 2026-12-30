@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-27",
     "newestItemDate": "2026-12-27",
-    "itemCount": 46,
-    "generatedAt": "2026-12-30T06:49:23.178Z"
+    "itemCount": 49,
+    "generatedAt": "2026-12-30T17:33:34.862Z"
   },
   "items": [
     {
@@ -282,6 +282,24 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZhbHRjaGFuLm9yZyUyRmhoJTJGNzElN0NodHRwcyUzQSUyRiUyRmFsdGNoYW4ub3JnJTJGaGglMkY3MSU3Q0hhc2glMjBBbGdvcml0aG0lMjBDb2xsaXNpb24lMjBWdWxuZXJhYmlsaXRpZXMlMjBvbiUyMFJlYWwtV29ybGQlMjBGaWxlcyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDc0ODgyJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjclMjBEZWMlMjAyMDI2JTIwMTUlM0EzNCUzQTU3JTIwJTJCMDAwMA",
       "title": "Hash Algorithm Collision Vulnerabilities on Real-World Files",
       "pubDate": "Sun, 27 Dec 2026 15:34:57 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-27-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubnl0aW1lcy5jb20lMkZpbnRlcmFjdGl2ZSUyRjIwMjYlMkYxMiUyRjA5JTJGd29ybGQlMkZ0aXRhbmljLXNpbmtpbmctbmV3cy1jb3ZlcmFnZS0xOTEyLmh0bWwlN0NodHRwcyUzQSUyRiUyRnd3dy5ueXRpbWVzLmNvbSUyRmludGVyYWN0aXZlJTJGMjAyNiUyRjEyJTJGMDklMkZ3b3JsZCUyRnRpdGFuaWMtc2lua2luZy1uZXdzLWNvdmVyYWdlLTE5MTIuaHRtbCU3Q0ElMjBSYXJlJTIwUG9ydHJhaXQlMjBvZiUyMHRoZSUyME5ldyUyMFlvcmslMjBUaW1lcyUyME5ld3Nyb29tJTIwb24lMjB0aGUlMjBOaWdodCUyMHRoZSUyMFRpdGFuaWMlMjBTYW5rJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwNzc3NzklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyNyUyMERlYyUyMDIwMjYlMjAyMCUzQTIxJTNBNDQlMjAlMkIwMDAw",
+      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+      "pubDate": "Sun, 27 Dec 2026 20:21:44 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-27-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZmcmFjdGFsZmlyLmdpdGh1Yi5pbyUyRmdlbmVyYXRlZF9odG1sJTJGamF6ZWxsZS5odG1sJTdDaHR0cHMlM0ElMkYlMkZmcmFjdGFsZmlyLmdpdGh1Yi5pbyUyRmdlbmVyYXRlZF9odG1sJTJGamF6ZWxsZS5odG1sJTdDQVJNaW5nJTIwSmF2YSUzQSUyMGRpZ2dpbmclMjBpbnRvJTIwYW4lMjBvYnNjdXJlJTIwaGFyZHdhcmUlMjBKVk0lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA3NjE5NSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1N1biUyQyUyMDI3JTIwRGVjJTIwMjAyNiUyMDE3JTNBMzklM0EyOSUyMCUyQjAwMDA",
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "pubDate": "Sun, 27 Dec 2026 17:39:29 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-27-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0dGYud3RmJTJGJTdDaHR0cHMlM0ElMkYlMkZ0dGYud3RmJTJGJTdDVHRmLnd0ZiUyMCVFMiU4MCU5MyUyMEx5aW5nJTIwd2l0aCUyMExpZ2F0dXJlcyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDczNTE4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjclMjBEZWMlMjAyMDI2JTIwMTMlM0ExOCUzQTUyJTIwJTJCMDAwMA",
+      "title": "Ttf.wtf – Lying with Ligatures",
+      "pubDate": "Sun, 27 Dec 2026 13:18:52 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-27-0.json"
     }
   ]

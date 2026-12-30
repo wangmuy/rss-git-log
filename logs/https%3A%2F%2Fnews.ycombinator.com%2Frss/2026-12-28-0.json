@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-28",
     "newestItemDate": "2026-12-28",
-    "itemCount": 49,
-    "generatedAt": "2026-12-30T06:49:23.177Z"
+    "itemCount": 52,
+    "generatedAt": "2026-12-30T17:33:34.862Z"
   },
   "items": [
     {
@@ -300,6 +300,24 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuaWFzLmVkdSUyRmlkZWFzJTJGdXNlZnVsbmVzcy11c2VsZXNzLWtub3dsZWRnZSU3Q2h0dHBzJTNBJTJGJTJGd3d3Lmlhcy5lZHUlMkZpZGVhcyUyRnVzZWZ1bG5lc3MtdXNlbGVzcy1rbm93bGVkZ2UlN0NUaGUlMjBVc2VmdWxuZXNzJTIwb2YlMjBVc2VsZXNzJTIwS25vd2xlZGdlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwOTExMTYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NNb24lMkMlMjAyOCUyMERlYyUyMDIwMjYlMjAxNyUzQTQ0JTNBNTMlMjAlMkIwMDAw",
       "title": "The Usefulness of Useless Knowledge",
       "pubDate": "Mon, 28 Dec 2026 17:44:53 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGampiYTIzJTJGYW5hbnNpJTdDaHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGampiYTIzJTJGYW5hbnNpJTdDQW5hbnNpJTNBJTIwSW5maW5pdGVseSUyMGV4dGVuc2libGUlMjB3ZWIlMjBicm93c2VyJTJDJTIwa2V5Ym9hcmQlMkJtb3VzZS1kcml2ZW4lMkMlMjBoYWNrYWJsZSUyMExpc3AlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA5NjUxNSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDI4JTIwRGVjJTIwMjAyNiUyMDIzJTNBNDUlM0E1NSUyMCUyQjAwMDA",
+      "title": "Anansi: Infinitely extensible web browser, keyboard+mouse-driven, hackable Lisp",
+      "pubDate": "Mon, 28 Dec 2026 23:45:55 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cudGhlZ3VhcmRpYW4uY29tJTJGYXJ0YW5kZGVzaWduJTJGMjAyNiUyRmRlYyUyRjI3JTJGdGhlb2RvcmUtbWFqb3ItcmV2aXZhbC13aWdhbi1mb3Jnb3R0ZW4tZW5nbGlzaC1tYXN0ZXIlN0NodHRwcyUzQSUyRiUyRnd3dy50aGVndWFyZGlhbi5jb20lMkZhcnRhbmRkZXNpZ24lMkYyMDI2JTJGZGVjJTJGMjclMkZ0aGVvZG9yZS1tYWpvci1yZXZpdmFsLXdpZ2FuLWZvcmdvdHRlbi1lbmdsaXNoLW1hc3RlciU3QydJJ2QlMjByYXRoZXIlMjBnbyUyMHRvJTIwcHJpc29uJTIwdGhhbiUyMGxldCUyMGFueW9uZSUyMGJ1eSUyMG15JTIwYXJ0JyUyMFRoZW9kb3JlJTIwTWFqb3IlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA5MTYxMiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDI4JTIwRGVjJTIwMjAyNiUyMDE4JTNBMTElM0EwMCUyMCUyQjAwMDA",
+      "title": "'I'd rather go to prison than let anyone buy my art' Theodore Major",
+      "pubDate": "Mon, 28 Dec 2026 18:11:00 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDkwMjAyJTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDkwMjAyJTdDQXNrJTIwSE4lM0ElMjBJcyUyMHJlcXVpcmluZyUyMEZ1bGwlMjBEaXNrJTIwQWNjZXNzJTIwZm9yJTIwYSUyMGNvZGluZyUyMHRlc3QlMjBub3JtYWwlMjBub3clM0YlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA5MDIwMiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q01vbiUyQyUyMDI4JTIwRGVjJTIwMjAyNiUyMDE2JTNBNDQlM0EyMCUyMCUyQjAwMDA",
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "pubDate": "Mon, 28 Dec 2026 16:44:20 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-28-0.json"
     }
   ]

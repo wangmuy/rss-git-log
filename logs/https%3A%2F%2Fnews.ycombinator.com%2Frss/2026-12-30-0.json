@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-30",
     "newestItemDate": "2026-12-30",
-    "itemCount": 3,
-    "generatedAt": "2026-12-30T06:49:23.177Z"
+    "itemCount": 14,
+    "generatedAt": "2026-12-30T17:33:34.862Z"
   },
   "items": [
     {
@@ -24,6 +24,72 @@
       "itemId": "aHR0cCUzQSUyRiUyRnNjaHdpdHpzcGxpbnRlcnMuYmxvZ3Nwb3QuY29tJTJGMjAyNiUyRjA1JTJGY2hhdGdwdC1pcy1ub3QteW91ci1mcmllbmQtZ3Vlc3QtcG9zdC5odG1sJTdDaHR0cCUzQSUyRiUyRnNjaHdpdHpzcGxpbnRlcnMuYmxvZ3Nwb3QuY29tJTJGMjAyNiUyRjA1JTJGY2hhdGdwdC1pcy1ub3QteW91ci1mcmllbmQtZ3Vlc3QtcG9zdC5odG1sJTdDQ2hhdEdQVCUyMGlzJTIwbm90JTIweW91ciUyMGZyaWVuZCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTEyODEzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMzAlMjBEZWMlMjAyMDI2JTIwMDElM0EwOSUzQTI4JTIwJTJCMDAwMA",
       "title": "ChatGPT is not your friend",
       "pubDate": "Wed, 30 Dec 2026 01:09:28 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZsYWR5YmlyZC5vcmclMkZwb3N0cyUyRndpbmRvd3MtYWxwaGElMkYlN0NodHRwcyUzQSUyRiUyRmxhZHliaXJkLm9yZyUyRnBvc3RzJTJGd2luZG93cy1hbHBoYSUyRiU3Q0xhZHliaXJkJTIwaXMlMjBub3clMjBhdmFpbGFibGUlMjBmb3IlMjBXaW5kb3dzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMjA5OTklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAzMCUyMERlYyUyMDIwMjYlMjAxNiUzQTUwJTNBMTQlMjAlMkIwMDAw",
+      "title": "Ladybird is now available for Windows",
+      "pubDate": "Wed, 30 Dec 2026 16:50:14 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuam9uYXRoYW5saHVhbmcuY29tJTJGbGxtcyUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LmpvbmF0aGFubGh1YW5nLmNvbSUyRmxsbXMlMkYlN0NIb3clMjBMTE1zJTIwd29yayUyQyUyMGFuJTIwaW50dWl0aXZlJTIwYW5kJTIwdmlzdWFsJTIwZ3VpZGUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTEyMDg4NCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDMwJTIwRGVjJTIwMjAyNiUyMDE2JTNBMzglM0EyOSUyMCUyQjAwMDA",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "pubDate": "Wed, 30 Dec 2026 16:38:29 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGeHJheW1lbW9yeSUyRnNocm9vbXMubWQlN0NodHRwcyUzQSUyRiUyRmdpdGh1Yi5jb20lMkZ4cmF5bWVtb3J5JTJGc2hyb29tcy5tZCU3Q1Nocm9vbXMubWQlMjAlRTIlODAlOTMlMjByZWNyZWF0aW9uYWwlMjBkcnVncyUyMGZvciUyMHlvdXIlMjBhZ2VudCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTIwODQzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMzAlMjBEZWMlMjAyMDI2JTIwMTYlM0EzNCUzQTM1JTIwJTJCMDAwMA",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "pubDate": "Wed, 30 Dec 2026 16:34:35 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cucmV1dGVycy5jb20lMkZ0ZWNobm9sb2d5JTJGc3BhaW4tYXJyZXN0cy1tYW4tc3VzcGVjdGVkLWFpLXBvd2VyZWQtY3liZXJhdHRhY2stdHJhZmZpYy1hdXRob3JpdHktMjAyNi0xMi0zMCUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LnJldXRlcnMuY29tJTJGdGVjaG5vbG9neSUyRnNwYWluLWFycmVzdHMtbWFuLXN1c3BlY3RlZC1haS1wb3dlcmVkLWN5YmVyYXR0YWNrLXRyYWZmaWMtYXV0aG9yaXR5LTIwMjYtMTItMzAlMkYlN0NTcGFpbiUyMGFycmVzdHMlMjBtYW4lMjBzdXNwZWN0ZWQlMjBvZiUyMEFJLXBvd2VyZWQlMjBjeWJlcmF0dGFjayUyMG9uJTIwdHJhZmZpYyUyMGF1dGhvcml0eSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTIwMTY0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMzAlMjBEZWMlMjAyMDI2JTIwMTUlM0E0MiUzQTUxJTIwJTJCMDAwMA",
+      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+      "pubDate": "Wed, 30 Dec 2026 15:42:51 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzcGVjdHJ1bS5pZWVlLm9yZyUyRm1vb24tcmFkaW8tc3BlY3RydW0lN0NodHRwcyUzQSUyRiUyRnNwZWN0cnVtLmllZWUub3JnJTJGbW9vbi1yYWRpby1zcGVjdHJ1bSU3Q1dobyUyMEdldHMlMjB0aGUlMjBNb29uJ3MlMjBSYWRpbyUyMFNwZWN0cnVtJTNGJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMTk3MTMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAzMCUyMERlYyUyMDIwMjYlMjAxNSUzQTA2JTNBNDklMjAlMkIwMDAw",
+      "title": "Who Gets the Moon's Radio Spectrum?",
+      "pubDate": "Wed, 30 Dec 2026 15:06:49 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZyZXB0aWxpcy5uZXQlMkYyMDI2JTJGMTIlMkYyOSUyRmRlYnVua2luZy10aGUtY2F0cy12cy1zbmFrZXMtcmVzcG9uc2UtdGltZS1teXRoJTJGJTdDaHR0cHMlM0ElMkYlMkZyZXB0aWxpcy5uZXQlMkYyMDI2JTJGMTIlMkYyOSUyRmRlYnVua2luZy10aGUtY2F0cy12cy1zbmFrZXMtcmVzcG9uc2UtdGltZS1teXRoJTJGJTdDRGVidW5raW5nJTIwdGhlJTIwY2F0cyUyMHZzLiUyMHNuYWtlcyUyMHJlc3BvbnNlJTIwdGltZSUyMG15dGglN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTExOTI4MiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDMwJTIwRGVjJTIwMjAyNiUyMDE0JTNBMjglM0E1MiUyMCUyQjAwMDA",
+      "title": "Debunking the cats vs. snakes response time myth",
+      "pubDate": "Wed, 30 Dec 2026 14:28:52 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cud2FzaGluZ3RvbnBvc3QuY29tJTJGbmF0aW9uJTJGMjAyNiUyRjEyJTJGMzAlMkZjYWxpZm9ybmlhLWlzLWdpdmluZy1jdXN0b21lcnMtcmlnaHQtc3BlYWstaHVtYW4lMkYlN0NodHRwcyUzQSUyRiUyRnd3dy53YXNoaW5ndG9ucG9zdC5jb20lMkZuYXRpb24lMkYyMDI2JTJGMTIlMkYzMCUyRmNhbGlmb3JuaWEtaXMtZ2l2aW5nLWN1c3RvbWVycy1yaWdodC1zcGVhay1odW1hbiUyRiU3QydJJ2QlMjBsaWtlJTIwdG8lMjBzcGVhayUyMHRvJTIwYSUyMGh1bWFuLiclMjBJbiUyMENhbGlmb3JuaWElMkMlMjB0aGF0JTIwd2lsbCUyMHNvb24lMjBiZSUyMGElMjByaWdodCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTE5MTI0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMzAlMjBEZWMlMjAyMDI2JTIwMTQlM0ExNSUzQTA5JTIwJTJCMDAwMA",
+      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "pubDate": "Wed, 30 Dec 2026 14:15:09 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtZWRpYS5jY2MuZGUlMkZ2JTJGNDBjMy0zNzY3LWZpbmdlcnByaW50aW5nLXRoZS10ZXJtaW5hbGx5LW9ubGluZS1saWVzLWRhbW5lZC1saWVzLWFuZC10ZXJtLXh0ZXJtLTI1NmNvbG9yJTdDaHR0cHMlM0ElMkYlMkZtZWRpYS5jY2MuZGUlMkZ2JTJGNDBjMy0zNzY3LWZpbmdlcnByaW50aW5nLXRoZS10ZXJtaW5hbGx5LW9ubGluZS1saWVzLWRhbW5lZC1saWVzLWFuZC10ZXJtLXh0ZXJtLTI1NmNvbG9yJTdDRmluZ2VycHJpbnRpbmclMjB0aGUlMjBUZXJtaW5hbGx5JTIwT25saW5lJTNBJTIwTGllcyUyQyUyMERhbW5lZCUyMExpZXMlMkMlMjBhbmQlMjBUZXJtJTNEWHRlcm0tMjU2Y29sb3IlMjAlNUJ2aWRlbyU1RCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTE4NzQwJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMzAlMjBEZWMlMjAyMDI2JTIwMTMlM0EzNyUzQTMzJTIwJTJCMDAwMA",
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "pubDate": "Wed, 30 Dec 2026 13:37:33 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYWRyaWFua3JlYnMuY2glMkZibG9nJTJGaG9saWRheS1zaHV0ZG93bnMlMkYlN0NodHRwcyUzQSUyRiUyRnd3dy5hZHJpYW5rcmVicy5jaCUyRmJsb2clMkZob2xpZGF5LXNodXRkb3ducyUyRiU3Q1Nob3clMjBITiUzQSUyMFdlYnNpdGVzJTIwdGhhdCUyMGNsb3NlZCUyMGZvciUyMHRoZSUyMGhvbGlkYXlzJTIwZm9yJTIwc2VjdXJpdHklMjByZWFzb25zJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMTcxNzYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAzMCUyMERlYyUyMDIwMjYlMjAxMCUzQTM3JTNBNDUlMjAlMkIwMDAw",
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "pubDate": "Wed, 30 Dec 2026 10:37:45 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhcnhpdi5vcmclMkZhYnMlMkYyNjEyLjQyNjQzJTdDaHR0cHMlM0ElMkYlMkZhcnhpdi5vcmclMkZhYnMlMkYyNjEyLjQyNjQzJTdDQSUyMGZhc3QlMkMlMjBmb3JtYWxseSUyMHZlcmlmaWVkJTJDJTIwYW5kJTIwdHJ1c3R3b3J0aHklMjBXYXNtJTIwY29tcGlsZXIlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTExNTg0MyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDMwJTIwRGVjJTIwMjAyNiUyMDA3JTNBNTUlM0ExMiUyMCUyQjAwMDA",
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "pubDate": "Wed, 30 Dec 2026 07:55:12 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0cmlua2xlMjM4OTcuZ2l0aHViLmlvJTJGYmVhdGluZy1uZXVyYWwtbmV0cyUyRiU3Q2h0dHBzJTNBJTJGJTJGdHJpbmtsZTIzODk3LmdpdGh1Yi5pbyUyRmJlYXRpbmctbmV1cmFsLW5ldHMlMkYlN0NCZWF0aW5nJTIwTmV1cmFsJTIwTmV0cyUyMHdpdGglMjBDb2RlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMTUyNDklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAzMCUyMERlYyUyMDIwMjYlMjAwNiUzQTM1JTNBMTklMjAlMkIwMDAw",
+      "title": "Beating Neural Nets with Code",
+      "pubDate": "Wed, 30 Dec 2026 06:35:19 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
     }
   ]
