@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-29",
     "newestItemDate": "2026-12-29",
-    "itemCount": 24,
-    "generatedAt": "2026-12-29T16:37:48.928Z"
+    "itemCount": 47,
+    "generatedAt": "2026-12-30T06:49:23.177Z"
   },
   "items": [
     {
@@ -150,6 +150,144 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZob2ZzdGVkZS5pdCUyRnRoZS1hY2NpZGVudGFsLWZlZG9yYS1wYWNrYWdlci1ob3ctb25lLXNzaC1hZ2VudC10dXJuZWQtaW50by10d2VudHktcGFja2FnZXMlMkYlN0NodHRwcyUzQSUyRiUyRmhvZnN0ZWRlLml0JTJGdGhlLWFjY2lkZW50YWwtZmVkb3JhLXBhY2thZ2VyLWhvdy1vbmUtc3NoLWFnZW50LXR1cm5lZC1pbnRvLXR3ZW50eS1wYWNrYWdlcyUyRiU3Q1RoZSUyMEFjY2lkZW50YWwlMjBGZWRvcmElMjBQYWNrYWdlciUzQSUyMEhvdyUyME9uZSUyMFNTSCUyMEFnZW50JTIwVHVybmVkJTIwaW50byUyMFR3ZW50eSUyMFBhY2thZ2VzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwOTcyNzclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyOSUyMERlYyUyMDIwMjYlMjAwMCUzQTU4JTNBMTIlMjAlMkIwMDAw",
       "title": "The Accidental Fedora Packager: How One SSH Agent Turned into Twenty Packages",
       "pubDate": "Tue, 29 Dec 2026 00:58:12 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZrcmVic29uc2VjdXJpdHkuY29tJTJGMjAyNiUyRjEyJTJGaGFwcHktMTd0aC1iaXJ0aGRheS10by1rcmVic29uc2VjdXJpdHktY29tJTJGJTdDaHR0cHMlM0ElMkYlMkZrcmVic29uc2VjdXJpdHkuY29tJTJGMjAyNiUyRjEyJTJGaGFwcHktMTd0aC1iaXJ0aGRheS10by1rcmVic29uc2VjdXJpdHktY29tJTJGJTdDSGFwcHklMjAxN3RoJTIwQmlydGhkYXklMjB0byUyMEtyZWJzb25zZWN1cml0eS5jb20lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTExMTkyNyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDI5JTIwRGVjJTIwMjAyNiUyMDIzJTNBMzMlM0EzOCUyMCUyQjAwMDA",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "pubDate": "Tue, 29 Dec 2026 23:33:38 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZoa2F0dGVsdS5jb20lMkZibG9nJTJGd2h5LWlzLWV2ZXJ5b25lLW1ha2luZy10aGUtc2FtZS1nYW1lJTJGJTdDaHR0cHMlM0ElMkYlMkZoa2F0dGVsdS5jb20lMkZibG9nJTJGd2h5LWlzLWV2ZXJ5b25lLW1ha2luZy10aGUtc2FtZS1nYW1lJTJGJTdDV2h5JTIwaXMlMjBldmVyeW9uZSUyMG1ha2luZyUyMHRoZSUyMHNhbWUlMjBnYW1lJTNGJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMTA5MDUlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyOSUyMERlYyUyMDIwMjYlMjAyMiUzQTA5JTNBMDglMjAlMkIwMDAw",
+      "title": "Why is everyone making the same game?",
+      "pubDate": "Tue, 29 Dec 2026 22:09:08 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZib3BwcmVoLmNvbSUyRnN0cmluZ3MlN0NodHRwcyUzQSUyRiUyRmJvcHByZWguY29tJTJGc3RyaW5ncyU3Q1N0cmluZyUyMG9wZXJhdGlvbnMlMjBhcmUlMjBldmlsJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMTAzNDclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyOSUyMERlYyUyMDIwMjYlMjAyMSUzQTI5JTNBMTIlMjAlMkIwMDAw",
+      "title": "String operations are evil",
+      "pubDate": "Tue, 29 Dec 2026 21:29:12 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTA5NzY3JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTA5NzY3JTdDQXNrJTIwSE4lM0ElMjBCZXN0JTIwc2hvcnQlMjBidXQlMjBpbmZvcm1hdGlvbiUyMGRlbnNlJTIwYm9va3MlM0YlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTEwOTc2NyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDI5JTIwRGVjJTIwMjAyNiUyMDIwJTNBNTAlM0E1OCUyMCUyQjAwMDA",
+      "title": "Ask HN: Best short but information dense books?",
+      "pubDate": "Tue, 29 Dec 2026 20:50:58 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cub3BlbndhbGwuY29tJTJGbGlzdHMlMkZvc3Mtc2VjdXJpdHklMkYyMDI2JTJGMTIlMkYyOSUyRjklN0NodHRwcyUzQSUyRiUyRnd3dy5vcGVud2FsbC5jb20lMkZsaXN0cyUyRm9zcy1zZWN1cml0eSUyRjIwMjYlMkYxMiUyRjI5JTJGOSU3Q0NvbmZ1c2VkVENQJTNBJTIwTGludXglMjByZW1vdGUlMjBrZXJuZWwlMjBtZW1vcnklMjBjb3JydXB0aW9uJTIwb24lMjBkZWZhdWx0JTIwY29uZmlndXJhdGlvbiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTA5MzA0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjklMjBEZWMlMjAyMDI2JTIwMjAlM0ExNyUzQTQ3JTIwJTJCMDAwMA",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "pubDate": "Tue, 29 Dec 2026 20:17:47 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0ZWNoLm1hcmtzYmxvZ2cuY29tJTJGYW1lcmljYW4tc29sYXItZmFybXMtdjMuaHRtbCU3Q2h0dHBzJTNBJTJGJTJGdGVjaC5tYXJrc2Jsb2dnLmNvbSUyRmFtZXJpY2FuLXNvbGFyLWZhcm1zLXYzLmh0bWwlN0M1LjRNJTIwU29sYXIlMjBQYW5lbHMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTEwOTI2MSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDI5JTIwRGVjJTIwMjAyNiUyMDIwJTNBMTMlM0E1MiUyMCUyQjAwMDA",
+      "title": "5.4M Solar Panels",
+      "pubDate": "Tue, 29 Dec 2026 20:13:52 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3YWtlZmllbGQuY28lMkZyZXNlYXJjaCUyRmdsaWJjLWxvY2FsLXByaXZpbGVnZS1lc2NhbGF0aW9uJTdDaHR0cHMlM0ElMkYlMkZ3YWtlZmllbGQuY28lMkZyZXNlYXJjaCUyRmdsaWJjLWxvY2FsLXByaXZpbGVnZS1lc2NhbGF0aW9uJTdDQSUyMDI2LXllYXItb2xkJTIwZ2xpYmMlMjBidWclMjB0aGF0JTIwZ2l2ZXMlMjB5b3UlMjByb290JTIwd2l0aG91dCUyMGElMjBwYXNzd29yZCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTA5MDcwJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjklMjBEZWMlMjAyMDI2JTIwMjAlM0EwMSUzQTMwJTIwJTJCMDAwMA",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "pubDate": "Tue, 29 Dec 2026 20:01:30 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtZWRpYS5jY2MuZGUlMkZ2JTJGNDBjMy0zMTM0LXdlLWhhdmUtZm9yZ290dGVuLXRoYXQtcHJpdmFjeS1pcy1hLW1lYW5zLW5vdC1hLWdvYWwlN0NodHRwcyUzQSUyRiUyRm1lZGlhLmNjYy5kZSUyRnYlMkY0MGMzLTMxMzQtd2UtaGF2ZS1mb3Jnb3R0ZW4tdGhhdC1wcml2YWN5LWlzLWEtbWVhbnMtbm90LWEtZ29hbCU3Q1dlJTIwaGF2ZSUyMGZvcmdvdHRlbiUyMHRoYXQlMjBwcml2YWN5JTIwaXMlMjBhJTIwbWVhbnMlMkMlMjBub3QlMjBhJTIwZ29hbCUyMCU1QnZpZGVvJTVEJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMDgzOTQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyOSUyMERlYyUyMDIwMjYlMjAxOSUzQTE0JTNBMDklMjAlMkIwMDAw",
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "pubDate": "Tue, 29 Dec 2026 19:14:09 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZwZW50ZXN0ZXIuY2ElMkZibG9nJTJGdHJvb21pJTdDaHR0cHMlM0ElMkYlMkZwZW50ZXN0ZXIuY2ElMkZibG9nJTJGdHJvb21pJTdDVHJvb21pJTNBJTIwJUUyJTgwJTlDTWlsaXRhcnktZ3JhZGUlMjBzZWN1cml0eSVFMiU4MCU5RCUyMGZvciUyMGtpZHMlMkMlMjB6ZXJvLWdyYWRlJTIwc2VjdXJpdHklMjBpbiUyMHByYWN0aWNlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMDgzNTElMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyOSUyMERlYyUyMDIwMjYlMjAxOSUzQTExJTNBNTIlMjAlMkIwMDAw",
+      "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+      "pubDate": "Tue, 29 Dec 2026 19:11:52 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0aGVibGF6ZWhlbi5naXRodWIuaW8lMkZ0ZXhmb250JTJGJTdDaHR0cHMlM0ElMkYlMkZ0aGVibGF6ZWhlbi5naXRodWIuaW8lMkZ0ZXhmb250JTJGJTdDVGV4Rm9udCUzQSUyMEElMjBmb250JTIwdGhhdCUyMHR5cGVzZXRzJTIwTGFUZVglN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTEwNjcwMSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDI5JTIwRGVjJTIwMjAyNiUyMDE3JTNBMTMlM0ExMiUyMCUyQjAwMDA",
+      "title": "TexFont: A font that typesets LaTeX",
+      "pubDate": "Tue, 29 Dec 2026 17:13:12 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtYWluaWNoaS5qcCUyRmVuZ2xpc2glMkZhcnRpY2xlcyUyRjIwMjYxMjI4JTJGcDJhJTJGMDBtJTJGMG5hJTJGMDExMDAwYyU3Q2h0dHBzJTNBJTJGJTJGbWFpbmljaGkuanAlMkZlbmdsaXNoJTJGYXJ0aWNsZXMlMkYyMDI2MTIyOCUyRnAyYSUyRjAwbSUyRjBuYSUyRjAxMTAwMGMlN0NKYXBhbiUyMGVuZ2luZWVyJTIwYmVoaW5kJTIwUVIlMjBjb2RlJTIwZHJldyUyMGluc3BpcmF0aW9uJTIwZnJvbSUyMEdvJTIwYm9hcmQlMjBnYW1lcyUyMHdpdGglMjBmYXRoZXIlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTEwNjU4MSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDI5JTIwRGVjJTIwMjAyNiUyMDE3JTNBMDYlM0EzMiUyMCUyQjAwMDA",
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "pubDate": "Tue, 29 Dec 2026 17:06:32 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkYzODBrdi5ldSUyRiU3Q2h0dHBzJTNBJTJGJTJGMzgwa3YuZXUlMkYlN0NFdXJvcGUncyUyMEVsZWN0cmljaXR5JTJDJTIwTGl2ZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTA2NDE5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjklMjBEZWMlMjAyMDI2JTIwMTYlM0E1NiUzQTE3JTIwJTJCMDAwMA",
+      "title": "Europe's Electricity, Live",
+      "pubDate": "Tue, 29 Dec 2026 16:56:17 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtZWRpYS5jY2MuZGUlMkZ2JTJGNDBjMy0zNTk0LXNtYWxsLXF1aXJreS1uZWVkeS1idWlsZGluZy1sYW5ndWFnZS1tb2RlbHMtZnJvbS1zY3JhdGNoJTdDaHR0cHMlM0ElMkYlMkZtZWRpYS5jY2MuZGUlMkZ2JTJGNDBjMy0zNTk0LXNtYWxsLXF1aXJreS1uZWVkeS1idWlsZGluZy1sYW5ndWFnZS1tb2RlbHMtZnJvbS1zY3JhdGNoJTdDU21hbGwlMkMlMjBxdWlya3klMkMlMjBuZWVkeSUzQSUyMGJ1aWxkaW5nJTIwbGFuZ3VhZ2UlMjBtb2RlbHMlMjBmcm9tJTIwc2NyYXRjaCUyMCU1QnZpZGVvJTVEJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMDYwMjMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyOSUyMERlYyUyMDIwMjYlMjAxNiUzQTMwJTNBMjYlMjAlMkIwMDAw",
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "pubDate": "Tue, 29 Dec 2026 16:30:26 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzZXJjZS5tZSUyRnBvc3RzJTJGMjAyNi0xMi0yOS10aGUtbmV4dC13YXZlLW9mLXNvZnR3YXJlLWlubm92YXRpb24td2lsbC1jb21lLWZyb20tcmVtb3ZpbmctbGF5ZXJzJTdDaHR0cHMlM0ElMkYlMkZzZXJjZS5tZSUyRnBvc3RzJTJGMjAyNi0xMi0yOS10aGUtbmV4dC13YXZlLW9mLXNvZnR3YXJlLWlubm92YXRpb24td2lsbC1jb21lLWZyb20tcmVtb3ZpbmctbGF5ZXJzJTdDVGhlJTIwbmV4dCUyMHdhdmUlMjBvZiUyMHNvZnR3YXJlJTIwaW5ub3ZhdGlvbiUyMHdpbGwlMjBjb21lJTIwZnJvbSUyMHJlbW92aW5nJTIwbGF5ZXJzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMDUxNDklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyOSUyMERlYyUyMDIwMjYlMjAxNSUzQTMzJTNBNTYlMjAlMkIwMDAw",
+      "title": "The next wave of software innovation will come from removing layers",
+      "pubDate": "Tue, 29 Dec 2026 15:33:56 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZqb2huLWxlaXRjaC5naXRodWIuaW8lMkZ3aW4zMS5odG1sJTdDaHR0cHMlM0ElMkYlMkZqb2huLWxlaXRjaC5naXRodWIuaW8lMkZ3aW4zMS5odG1sJTdDU2hvdyUyMEhOJTNBJTIwV2luZG93cyUyMDMuMSUyMHBvcnRlZCUyMHRvJTIwV2ViQXNzZW1ibHklMkMlMjBubyUyMGVtdWxhdG9yJTIwb3IlMjBWTSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTA0ODY0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjklMjBEZWMlMjAyMDI2JTIwMTUlM0ExNiUzQTI2JTIwJTJCMDAwMA",
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "pubDate": "Tue, 29 Dec 2026 15:16:26 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmdvb2dsZSUyRmlubm92YXRpb24tYW5kLWFpJTJGdGVjaG5vbG9neSUyRnNhZmV0eS1zZWN1cml0eSUyRnVuYXV0aG9yaXplZC1leGZpbHRyYXRpb24tdGVzdGluZy1lbnZpcm9ubWVudCUyRiU3Q2h0dHBzJTNBJTJGJTJGYmxvZy5nb29nbGUlMkZpbm5vdmF0aW9uLWFuZC1haSUyRnRlY2hub2xvZ3klMkZzYWZldHktc2VjdXJpdHklMkZ1bmF1dGhvcml6ZWQtZXhmaWx0cmF0aW9uLXRlc3RpbmctZW52aXJvbm1lbnQlMkYlN0NVbmF1dGhvcml6ZWQlMjBleGZpbHRyYXRpb24lMjBmcm9tJTIwYSUyMHRlc3RpbmclMjBlbnZpcm9ubWVudCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTA0MDExJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjklMjBEZWMlMjAyMDI2JTIwMTQlM0ExNiUzQTM1JTIwJTJCMDAwMA",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "pubDate": "Tue, 29 Dec 2026 14:16:35 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjcm93ZGhhaWxlci5tZSUyRjIwMjYtMTItMjklMkZzdGF0aWNhbGx5LXR5cGVkLXNoZWxsJTJGJTdDaHR0cHMlM0ElMkYlMkZjcm93ZGhhaWxlci5tZSUyRjIwMjYtMTItMjklMkZzdGF0aWNhbGx5LXR5cGVkLXNoZWxsJTJGJTdDQnVpbGRpbmclMjBhJTIwU3RhdGljYWxseSUyMFR5cGVkJTIwU2hlbGwlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTEwMzIwMCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDI5JTIwRGVjJTIwMjAyNiUyMDEzJTNBMTUlM0EzMyUyMCUyQjAwMDA",
+      "title": "Building a Statically Typed Shell",
+      "pubDate": "Tue, 29 Dec 2026 13:15:33 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGY29sb21iby03NyUyRnRyYXBtYW4lN0NodHRwcyUzQSUyRiUyRmdpdGh1Yi5jb20lMkZjb2xvbWJvLTc3JTJGdHJhcG1hbiU3Q1Nob3clMjBITiUzQSUyMFRyYXBtYW4lMjAlRTIlODAlOTMlMjBFbmRsZXNzJTIwaG9uZXlwb3QlMjBtYXplJTIwZm9yJTIwQUklMjBhdHRhY2slMjBhZ2VudHMlMjBsaWtlJTIwQVJURVglN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTEwMjEzNyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDI5JTIwRGVjJTIwMjAyNiUyMDExJTNBMzAlM0EzNSUyMCUyQjAwMDA",
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "pubDate": "Tue, 29 Dec 2026 11:30:35 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZsdWNhc3NpZm9uaS5pbmZvJTJGYmxvZyUyRmJ1aWxkaW5nLWEtdHlwb2dyYXBoaWMtdGVzdGVyLXN0YXRpb24td2l0aC1lbGl4aXIlMkYlN0NodHRwcyUzQSUyRiUyRmx1Y2Fzc2lmb25pLmluZm8lMkZibG9nJTJGYnVpbGRpbmctYS10eXBvZ3JhcGhpYy10ZXN0ZXItc3RhdGlvbi13aXRoLWVsaXhpciUyRiU3Q0J1aWxkaW5nJTIwYSUyMGpveWZ1bCUyMGFuZCUyMGV4dGVuc2l2ZSUyMGZvbnQtdGVzdGluZyUyMG1hY2hpbmUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTEwMDM4OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDI5JTIwRGVjJTIwMjAyNiUyMDA3JTNBMzklM0EzNSUyMCUyQjAwMDA",
+      "title": "Building a joyful and extensive font-testing machine",
+      "pubDate": "Tue, 29 Dec 2026 07:39:35 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnbHlwaHMubWF4YnJpZGdsYW5kLmNvbSUyRiU3Q2h0dHBzJTNBJTJGJTJGZ2x5cGhzLm1heGJyaWRnbGFuZC5jb20lMkYlN0NBbiUyMGltYWdlJTIwZGlmZnVzaW9uJTIwbW9kZWwlMjBpbnNpZGUlMjBhJTIwZm9udCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDk5Njg4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjklMjBEZWMlMjAyMDI2JTIwMDYlM0EwNyUzQTAxJTIwJTJCMDAwMA",
+      "title": "An image diffusion model inside a font",
+      "pubDate": "Tue, 29 Dec 2026 06:07:01 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjb2RlYmVyZy5vcmclMkZlemVtdHNvdiUyRmV3bSU3Q2h0dHBzJTNBJTJGJTJGY29kZWJlcmcub3JnJTJGZXplbXRzb3YlMkZld20lN0NFV00lMjAlRTIlODAlOTMlMjBFbWFjcyUyMFdheWxhbmQlMjBNYW5hZ2VyJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwOTkyNTglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyOSUyMERlYyUyMDIwMjYlMjAwNSUzQTE2JTNBMTIlMjAlMkIwMDAw",
+      "title": "EWM – Emacs Wayland Manager",
+      "pubDate": "Tue, 29 Dec 2026 05:16:12 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtZWxiLm5vdyUyRiU3Q2h0dHBzJTNBJTJGJTJGbWVsYi5ub3clMkYlN0NTaG93JTIwSE4lM0ElMjBNZWxib3VybmUlMjBpbiUyMDNEJTJDJTIwd2l0aCUyMGl0cyUyMHJlYWwlMjB0cmFtcyUyQyUyMHRyYWlucyUyMGFuZCUyMGJ1c2VzJTIwbW92aW5nJTIwbGl2ZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDk5MjE5JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjklMjBEZWMlMjAyMDI2JTIwMDUlM0ExMiUzQTE3JTIwJTJCMDAwMA",
+      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+      "pubDate": "Tue, 29 Dec 2026 05:12:17 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzaGtzcHIubW9iaSUyRmJsb2clMkYyMDI2JTJGMTIlMkZmZWVsaW5nLXRoZS1tb3Rpb24tYS00LWluLTEtemlnYmVlLXNlbnNvci1fdHplMjg0X2ducGZsY29xLXRzMDYwMSUyRiU3Q2h0dHBzJTNBJTJGJTJGc2hrc3ByLm1vYmklMkZibG9nJTJGMjAyNiUyRjEyJTJGZmVlbGluZy10aGUtbW90aW9uLWEtNC1pbi0xLXppZ2JlZS1zZW5zb3ItX3R6ZTI4NF9nbnBmbGNvcS10czA2MDElMkYlN0NBJTIwJUMyJUEzNiUyMHJhZGFyJTIwbW90aW9uJTIwc2Vuc29yJTIwdGhhdCUyMGRldGVjdHMlMjBwZW9wbGUlMjB0aHJvdWdoJTIwYSUyMGNsb3NlZCUyMGRvb3IlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTA5ODUwNiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1R1ZSUyQyUyMDI5JTIwRGVjJTIwMjAyNiUyMDAzJTNBMzYlM0E1OSUyMCUyQjAwMDA",
+      "title": "A £6 radar motion sensor that detects people through a closed door",
+      "pubDate": "Tue, 29 Dec 2026 03:36:59 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
     }
   ]

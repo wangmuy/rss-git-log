@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-27",
     "newestItemDate": "2026-12-27",
-    "itemCount": 45,
-    "generatedAt": "2026-12-29T16:37:48.929Z"
+    "itemCount": 46,
+    "generatedAt": "2026-12-30T06:49:23.178Z"
   },
   "items": [
     {
@@ -276,6 +276,12 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGZXZlcmV0dGpmJTJGUG9ja2V0TlQlN0NodHRwcyUzQSUyRiUyRmdpdGh1Yi5jb20lMkZldmVyZXR0amYlMkZQb2NrZXROVCU3Q1BvY2tldE5UJTNBJTIwUnVuJTIwV2luZG93cyUyMG9uJTIwQVJNNjQlMjBwcm9ncmFtcyUyMG5hdGl2ZWx5JTIwb24lMjBBbmRyb2lkJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTEwNjk4NDMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NTdW4lMkMlMjAyNyUyMERlYyUyMDIwMjYlMjAwMyUzQTE3JTNBMjMlMjAlMkIwMDAw",
       "title": "PocketNT: Run Windows on ARM64 programs natively on Android",
       "pubDate": "Sun, 27 Dec 2026 03:17:23 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-27-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhbHRjaGFuLm9yZyUyRmhoJTJGNzElN0NodHRwcyUzQSUyRiUyRmFsdGNoYW4ub3JnJTJGaGglMkY3MSU3Q0hhc2glMjBBbGdvcml0aG0lMjBDb2xsaXNpb24lMjBWdWxuZXJhYmlsaXRpZXMlMjBvbiUyMFJlYWwtV29ybGQlMjBGaWxlcyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMDc0ODgyJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDU3VuJTJDJTIwMjclMjBEZWMlMjAyMDI2JTIwMTUlM0EzNCUzQTU3JTIwJTJCMDAwMA",
+      "title": "Hash Algorithm Collision Vulnerabilities on Real-World Files",
+      "pubDate": "Sun, 27 Dec 2026 15:34:57 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-27-0.json"
     }
   ]
