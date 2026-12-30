@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-30",
     "newestItemDate": "2026-12-30",
-    "itemCount": 14,
-    "generatedAt": "2026-12-30T17:33:34.862Z"
+    "itemCount": 28,
+    "generatedAt": "2026-12-30T22:14:01.885Z"
   },
   "items": [
     {
@@ -90,6 +90,90 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ0cmlua2xlMjM4OTcuZ2l0aHViLmlvJTJGYmVhdGluZy1uZXVyYWwtbmV0cyUyRiU3Q2h0dHBzJTNBJTJGJTJGdHJpbmtsZTIzODk3LmdpdGh1Yi5pbyUyRmJlYXRpbmctbmV1cmFsLW5ldHMlMkYlN0NCZWF0aW5nJTIwTmV1cmFsJTIwTmV0cyUyMHdpdGglMjBDb2RlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMTUyNDklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAzMCUyMERlYyUyMDIwMjYlMjAwNiUzQTM1JTNBMTklMjAlMkIwMDAw",
       "title": "Beating Neural Nets with Code",
       "pubDate": "Wed, 30 Dec 2026 06:35:19 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubWV0emRvd2QuY29tJTJGcGlwZXJtYWlsJTJGY3J5cHRvZ3JhcGh5JTJGMjAyNi1EZWNlbWJlciUyRjAzOTg2OS5odG1sJTdDaHR0cHMlM0ElMkYlMkZ3d3cubWV0emRvd2QuY29tJTJGcGlwZXJtYWlsJTJGY3J5cHRvZ3JhcGh5JTJGMjAyNi1EZWNlbWJlciUyRjAzOTg2OS5odG1sJTdDQ3J5cHRvZ3JhcGh5J3MlMjBNYWluLUNoYXJhY3Rlci1TeW5kcm9tZSUyMFByb2JsZW0lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTEyNTAwMyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDMwJTIwRGVjJTIwMjAyNiUyMDIxJTNBNTUlM0EyOSUyMCUyQjAwMDA",
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "pubDate": "Wed, 30 Dec 2026 21:55:29 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZncmFjZS5lZ29pc3QuZGV2JTJGJTdDaHR0cHMlM0ElMkYlMkZncmFjZS5lZ29pc3QuZGV2JTJGJTdDR3JhY2UlM0ElMjBhJTIwc3lzdGVtcyUyMGxhbmd1YWdlJTIwdGhhdCUyMHByb3ZlcyUyMGl0cyUyMG93biUyMGNvZGUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTEyNDQzMyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDMwJTIwRGVjJTIwMjAyNiUyMDIxJTNBMTElM0EzMSUyMCUyQjAwMDA",
+      "title": "Grace: a systems language that proves its own code",
+      "pubDate": "Wed, 30 Dec 2026 21:11:31 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubmF0ZXNpbHZlci5uZXQlMkZwJTJGbm9ib2R5LWFza2VkLWZvci10aGlzLWFpLWZ1dHVyZSU3Q2h0dHBzJTNBJTJGJTJGd3d3Lm5hdGVzaWx2ZXIubmV0JTJGcCUyRm5vYm9keS1hc2tlZC1mb3ItdGhpcy1haS1mdXR1cmUlN0NOb2JvZHklMjBhc2tlZCUyMGZvciUyMHRoaXMlMjBBSSUyMGZ1dHVyZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTIzNzMzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMzAlMjBEZWMlMjAyMDI2JTIwMjAlM0ExNCUzQTA1JTIwJTJCMDAwMA",
+      "title": "Nobody asked for this AI future",
+      "pubDate": "Wed, 30 Dec 2026 20:14:05 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjaHJzLndhbGVzJTJGcG9zdHMlMkZyc3MtaXMtdGhlLWJlc3Qtc29jaWFsLW1lZGlhLW5ldHdvcmtwbGF0Zm9ybXByb3RvY29sJTJDLWhlcmVzLXdoeS5odG1sJTdDaHR0cHMlM0ElMkYlMkZjaHJzLndhbGVzJTJGcG9zdHMlMkZyc3MtaXMtdGhlLWJlc3Qtc29jaWFsLW1lZGlhLW5ldHdvcmtwbGF0Zm9ybXByb3RvY29sJTJDLWhlcmVzLXdoeS5odG1sJTdDUlNTJTIwaXMlMjB0aGUlMjBiZXN0JTIwc29jaWFsJTIwbWVkaWElMjBuZXR3b3JrJTJGcGxhdGZvcm0lMkZwcm90b2NvbCUyQyUyMGhlcmUncyUyMHdoeSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTIzNzE4JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMzAlMjBEZWMlMjAyMDI2JTIwMjAlM0ExMiUzQTIzJTIwJTJCMDAwMA",
+      "title": "RSS is the best social media network/platform/protocol, here's why",
+      "pubDate": "Wed, 30 Dec 2026 20:12:23 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cudGdrLmRldiUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LnRnay5kZXYlMkYlN0NUZXJtaW5hbCUyMEdyYXBoaWNzJTIwS2l0JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMjMzODElMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAzMCUyMERlYyUyMDIwMjYlMjAxOSUzQTUxJTNBMDUlMjAlMkIwMDAw",
+      "title": "Terminal Graphics Kit",
+      "pubDate": "Wed, 30 Dec 2026 19:51:05 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtYXNzci5uZXQlMkZtYXRocyUyRnR3by1zeW50aGV0aWMtcmglMkYlN0NodHRwcyUzQSUyRiUyRm1hc3NyLm5ldCUyRm1hdGhzJTJGdHdvLXN5bnRoZXRpYy1yaCUyRiU3Q1R3byUyMGRpc2pvaW50JTIwUmllbWFubiUyMEh5cG90aGVzaXMlMjBwcm9vZnMlMjBpbiUyMGNvbnN0YW50dGVybSUyRmdsbiUyQyUyMG5vJTIwQ2hhbGxlbmdlLmxlYW4lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTEyMzE3NSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDMwJTIwRGVjJTIwMjAyNiUyMDE5JTNBMzglM0E1MSUyMCUyQjAwMDA",
+      "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+      "pubDate": "Wed, 30 Dec 2026 19:38:51 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ5YWxlcmV2aWV3Lm9yZyUyRmFydGljbGUlMkZ5aXl1bi1saS1wYXN0LWltcGVyZmVjdCU3Q2h0dHBzJTNBJTJGJTJGeWFsZXJldmlldy5vcmclMkZhcnRpY2xlJTJGeWl5dW4tbGktcGFzdC1pbXBlcmZlY3QlN0NQYXN0JTIwSW1wZXJmZWN0JTNBJTIwVGhlJTIwYXJ0JTIwb2YlMjB0ZWxsaW5nJTIwdGhlJTIwZnVsbCUyMHN0b3J5JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMjI5NDMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAzMCUyMERlYyUyMDIwMjYlMjAxOSUzQTIyJTNBNDIlMjAlMkIwMDAw",
+      "title": "Past Imperfect: The art of telling the full story",
+      "pubDate": "Wed, 30 Dec 2026 19:22:42 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzdHJpY3QuYWklMkZibG9nJTJGcGVlci10by1wZWVyLW1hYy1zY3JlZW4tc2hhcmluZyU3Q2h0dHBzJTNBJTJGJTJGc3RyaWN0LmFpJTJGYmxvZyUyRnBlZXItdG8tcGVlci1tYWMtc2NyZWVuLXNoYXJpbmclN0NTaG93JTIwSE4lM0ElMjBTdHJpY3QlMjAlRTIlODAlOTMlMjBQZWVyLXRvLXBlZXIlMjBNYWMlMjBzY3JlZW4lMjBzaGFyaW5nJTIwcG93ZXJlZCUyMGJ5JTIwVGFpbHNjYWxlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMjI4NjQlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAzMCUyMERlYyUyMDIwMjYlMjAxOSUzQTE2JTNBMzUlMjAlMkIwMDAw",
+      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+      "pubDate": "Wed, 30 Dec 2026 19:16:35 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZsb25ncmVhZHMuY29tJTJGMjAxNiUyRjA1JTJGMDMlMkZteS1kaW5uZXItd2l0aC1yYXNwdXRpbi0yJTJGJTdDaHR0cHMlM0ElMkYlMkZsb25ncmVhZHMuY29tJTJGMjAxNiUyRjA1JTJGMDMlMkZteS1kaW5uZXItd2l0aC1yYXNwdXRpbi0yJTJGJTdDTXklMjBEaW5uZXIlMjB3aXRoJTIwUmFzcHV0aW4lMjAoMTkyNCklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTEyMjg2MSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDMwJTIwRGVjJTIwMjAyNiUyMDE5JTNBMTYlM0EyMyUyMCUyQjAwMDA",
+      "title": "My Dinner with Rasputin (1924)",
+      "pubDate": "Wed, 30 Dec 2026 19:16:23 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubnl0aW1lcy5jb20lMkYyMDI2JTJGMTIlMkYzMCUyRnRlY2hub2xvZ3klMkZhaS1lbG9uLW11c2stc3BhY2V4LWFudGhyb3BpYy1vcGVuYWkuaHRtbCU3Q2h0dHBzJTNBJTJGJTJGd3d3Lm55dGltZXMuY29tJTJGMjAyNiUyRjEyJTJGMzAlMkZ0ZWNobm9sb2d5JTJGYWktZWxvbi1tdXNrLXNwYWNleC1hbnRocm9waWMtb3BlbmFpLmh0bWwlN0NTcGFjZVglMjB1c2VkJTIwQW50aHJvcGljJTIwQUklMjB0byUyMHRyYWluJTIwR3JvayU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTIxOTU1JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMzAlMjBEZWMlMjAyMDI2JTIwMTglM0EwOSUzQTM0JTIwJTJCMDAwMA",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "pubDate": "Wed, 30 Dec 2026 18:09:34 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubGF3Y29tbWVudGFyeS5jb20lMkZhcnRpY2xlcyUyRmlibS12aXNhLWdyZWVuLWNhcmQtc3BvbnNvcnNoaXAtZGVjZW1iZXItMzEtZGVhZGxpbmUlN0NodHRwcyUzQSUyRiUyRnd3dy5sYXdjb21tZW50YXJ5LmNvbSUyRmFydGljbGVzJTJGaWJtLXZpc2EtZ3JlZW4tY2FyZC1zcG9uc29yc2hpcC1kZWNlbWJlci0zMS1kZWFkbGluZSU3Q0lCTSUyMGVuZHMlMjBVLlMuJTIwdmlzYSUyMHNwb25zb3JzaGlwJTIwZm9yJTIwbW9zdCUyMHBvc2l0aW9ucyUyMGluJTIwaXRzJTIwY29uc3VsdGluZyUyMGRpdmlzaW9uJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMjE3NTglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAzMCUyMERlYyUyMDIwMjYlMjAxNyUzQTUyJTNBMzMlMjAlMkIwMDAw",
+      "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+      "pubDate": "Wed, 30 Dec 2026 17:52:33 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzdXBwb3J0LndpdGhpbmdzLmNvbSUyRmhjJTJGZW4tdXMlMkZjb21tdW5pdHklMkZwb3N0cyUyRjU0NTgxNDgwNjk0MDMzJTdDaHR0cHMlM0ElMkYlMkZzdXBwb3J0LndpdGhpbmdzLmNvbSUyRmhjJTJGZW4tdXMlMkZjb21tdW5pdHklMkZwb3N0cyUyRjU0NTgxNDgwNjk0MDMzJTdDV2l0aGluZ3MnJTIwcmV2ZXJzZXMlMjBiYW5uaW5nJTIwR3JhcGhlbmVPUyUyMGFmdGVyJTIwcHJlc3N1cmUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTEyMTQ2OSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDMwJTIwRGVjJTIwMjAyNiUyMDE3JTNBMzAlM0ExNyUyMCUyQjAwMDA",
+      "title": "Withings' reverses banning GrapheneOS after pressure",
+      "pubDate": "Wed, 30 Dec 2026 17:30:17 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjaHVjay5pcyUyRnVzYi1jJTJGJTdDaHR0cHMlM0ElMkYlMkZjaHVjay5pcyUyRnVzYi1jJTJGJTdDRG93biUyMHRoZSUyMFVTQi1DJTIwcmFiYml0JTIwaG9sZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTIxMzYyJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMzAlMjBEZWMlMjAyMDI2JTIwMTclM0EyMSUzQTI4JTIwJTJCMDAwMA",
+      "title": "Down the USB-C rabbit hole",
+      "pubDate": "Wed, 30 Dec 2026 17:21:28 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYWRyaWFua3JlYnMuY2glMkZibG9nJTJGaG9saWRheS1zaHV0ZG93bnMlMkYlN0NodHRwcyUzQSUyRiUyRnd3dy5hZHJpYW5rcmVicy5jaCUyRmJsb2clMkZob2xpZGF5LXNodXRkb3ducyUyRiU3Q0ElMjBsaXN0JTIwb2YlMjB3ZWJzaXRlcyUyMHRoYXQlMjBhcmUlMjBjbG9zZWQlMjBmb3IlMjB0aGUlMjBob2xpZGF5cyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTE3MTc2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMzAlMjBEZWMlMjAyMDI2JTIwMTAlM0EzNyUzQTQ1JTIwJTJCMDAwMA",
+      "title": "A list of websites that are closed for the holidays",
+      "pubDate": "Wed, 30 Dec 2026 10:37:45 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
     }
   ]
