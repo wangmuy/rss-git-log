@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-30",
     "newestItemDate": "2026-12-30",
-    "itemCount": 38,
-    "generatedAt": "2026-12-31T06:50:02.848Z"
+    "itemCount": 40,
+    "generatedAt": "2026-12-31T16:31:05.232Z"
   },
   "items": [
     {
@@ -234,6 +234,18 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZzdHJlYW1pbmcubWVkaWEuY2NjLmRlJTJGNDBjMyUyRnJlbGl2ZSUyRmQ5YTgzNTM1LWFlMjAtNWQ3Yy1iZWY2LTYzNGZjYWJjNzhkNiU3Q2h0dHBzJTNBJTJGJTJGc3RyZWFtaW5nLm1lZGlhLmNjYy5kZSUyRjQwYzMlMkZyZWxpdmUlMkZkOWE4MzUzNS1hZTIwLTVkN2MtYmVmNi02MzRmY2FiYzc4ZDYlN0NPb29vcHMlMjB0aGV5JTIwZGlkJTIwaXQlMjBhZ2FpbiUyMCU1QnZpZGVvJTVEJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMTIyNzIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAzMCUyMERlYyUyMDIwMjYlMjAwMCUzQTA0JTNBNTglMjAlMkIwMDAw",
       "title": "Oooops they did it again [video]",
       "pubDate": "Wed, 30 Dec 2026 00:04:58 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjc3JjLm5pc3QuZ292JTJGcHJvamVjdHMlMkZjcnlwdG8tdHJhbnNpdGlvbnMlN0NodHRwcyUzQSUyRiUyRmNzcmMubmlzdC5nb3YlMkZwcm9qZWN0cyUyRmNyeXB0by10cmFuc2l0aW9ucyU3Q0NyeXB0b2dyYXBoaWMlMjBBbGdvcml0aG0lMjBUcmFuc2l0aW9ucyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTI1NzI0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMzAlMjBEZWMlMjAyMDI2JTIwMjIlM0E0NyUzQTMyJTIwJTJCMDAwMA",
+      "title": "Cryptographic Algorithm Transitions",
+      "pubDate": "Wed, 30 Dec 2026 22:47:32 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZoZWF2eXRlY2hhc2lhLmNvbSUyRmpkLWNvbS10by10cmFpbi0xMDAtMDAwLWVuZ2luZWVycy10by1ydW4tcm9ib3RzLXJlbW90ZWx5JTJGJTdDaHR0cHMlM0ElMkYlMkZoZWF2eXRlY2hhc2lhLmNvbSUyRmpkLWNvbS10by10cmFpbi0xMDAtMDAwLWVuZ2luZWVycy10by1ydW4tcm9ib3RzLXJlbW90ZWx5JTJGJTdDSkQuY29tJTIwdG8lMjB0cmFpbiUyMDEwMGslMjBlbmdpbmVlcnMlMjB0byUyMHJ1biUyMHJvYm90cyUyMHJlbW90ZWx5JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMTk1MDMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAzMCUyMERlYyUyMDIwMjYlMjAxNCUzQTUxJTNBMzYlMjAlMkIwMDAw",
+      "title": "JD.com to train 100k engineers to run robots remotely",
+      "pubDate": "Wed, 30 Dec 2026 14:51:36 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
     }
   ]

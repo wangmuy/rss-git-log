@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-29",
     "newestItemDate": "2026-12-29",
-    "itemCount": 55,
-    "generatedAt": "2026-12-31T06:50:02.848Z"
+    "itemCount": 59,
+    "generatedAt": "2026-12-31T16:31:05.232Z"
   },
   "items": [
     {
@@ -336,6 +336,30 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuY29yZTc3LmNvbSUyRnBvc3RzJTJGMTQ2MDgzJTJGT21uaWZpeG8tQS1EaWZmZXJlbnQtRGVzaWduLUFwcHJvYWNoLXRvLUhlbHBpbmctSGFuZHMtZm9yLVNvbGRlcmluZyU3Q2h0dHBzJTNBJTJGJTJGd3d3LmNvcmU3Ny5jb20lMkZwb3N0cyUyRjE0NjA4MyUyRk9tbmlmaXhvLUEtRGlmZmVyZW50LURlc2lnbi1BcHByb2FjaC10by1IZWxwaW5nLUhhbmRzLWZvci1Tb2xkZXJpbmclN0NPbW5pZml4byUzQSUyMEElMjBEaWZmZXJlbnQlMjBEZXNpZ24lMjBBcHByb2FjaCUyMHRvJTIwJTIySGVscGluZyUyMEhhbmRzJTIyJTIwZm9yJTIwU29sZGVyaW5nJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMDMwMDMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyOSUyMERlYyUyMDIwMjYlMjAxMyUzQTAwJTNBMDklMjAlMkIwMDAw",
       "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
       "pubDate": "Tue, 29 Dec 2026 13:00:09 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubmlqaG8ubHQlMkZwb3N0JTJGZGFyay1tYWdpYy13aXRoLW1hdHJpeCUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3Lm5pamhvLmx0JTJGcG9zdCUyRmRhcmstbWFnaWMtd2l0aC1tYXRyaXglMkYlN0NEYXJrJTIwTWFnaWMlMjB3aXRoJTIwTWF0cml4JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMDk1NzklMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyOSUyMERlYyUyMDIwMjYlMjAyMCUzQTM1JTNBNDQlMjAlMkIwMDAw",
+      "title": "Dark Magic with Matrix",
+      "pubDate": "Tue, 29 Dec 2026 20:35:44 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhYXJ0YWthLm1lJTJGcGxhaW50ZXh0LWZvcm1hdHMuaHRtbCU3Q2h0dHBzJTNBJTJGJTJGYWFydGFrYS5tZSUyRnBsYWludGV4dC1mb3JtYXRzLmh0bWwlN0NOaWNlJTIwUGxhaW50ZXh0JTIwRm9ybWF0cyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTA0OTAwJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjklMjBEZWMlMjAyMDI2JTIwMTUlM0ExOCUzQTM1JTIwJTJCMDAwMA",
+      "title": "Nice Plaintext Formats",
+      "pubDate": "Tue, 29 Dec 2026 15:18:35 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZmb3htb3QuY29tJTJGJTdDaHR0cHMlM0ElMkYlMkZmb3htb3QuY29tJTJGJTdDU2hvdyUyMEhOJTNBJTIwQSUyMHdvcmQlMjBmb2xkaW5nJTIwcHV6emxlJTIwZmVhdHVyaW5nJTIwYSUyMGRhaWx5JTIwZm94JTIwY2FydG9vbiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTAzOTU3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVHVlJTJDJTIwMjklMjBEZWMlMjAyMDI2JTIwMTQlM0ExMSUzQTIwJTIwJTJCMDAwMA",
+      "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
+      "pubDate": "Tue, 29 Dec 2026 14:11:20 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZwZXRhcGl4ZWwuY29tJTJGMjAyNiUyRjEyJTJGMjglMkZyZXNlYXJjaGVyLXVzZWQtYW4taXBob25lLWNhbWVyYS1hbmQtYWktdG8tcmVjb25zdHJ1Y3Qtc291bmQtZnJvbS1hLXZpbnlsLXJlY29yZCUyRiU3Q2h0dHBzJTNBJTJGJTJGcGV0YXBpeGVsLmNvbSUyRjIwMjYlMkYxMiUyRjI4JTJGcmVzZWFyY2hlci11c2VkLWFuLWlwaG9uZS1jYW1lcmEtYW5kLWFpLXRvLXJlY29uc3RydWN0LXNvdW5kLWZyb20tYS12aW55bC1yZWNvcmQlMkYlN0NSZXNlYXJjaGVyJTIwVXNlZCUyMGFuJTIwaVBob25lJTIwQ2FtZXJhJTIwYW5kJTIwQUklMjB0byUyMFJlY29uc3RydWN0JTIwU291bmQlMjBmcm9tJTIwYSUyMFZpbnlsJTIwUmVjb3JkJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMDM1MDAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUdWUlMkMlMjAyOSUyMERlYyUyMDIwMjYlMjAxMyUzQTMzJTNBMTglMjAlMkIwMDAw",
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "pubDate": "Tue, 29 Dec 2026 13:33:18 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-29-0.json"
     }
   ]

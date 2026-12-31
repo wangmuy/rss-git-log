@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-31",
     "newestItemDate": "2026-12-31",
-    "itemCount": 5,
-    "generatedAt": "2026-12-31T06:50:02.847Z"
+    "itemCount": 26,
+    "generatedAt": "2026-12-31T16:31:05.231Z"
   },
   "items": [
     {
@@ -36,6 +36,132 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cucmVkZGl0LmNvbSUyRnIlMkZBbnRocm9waWMlMkZjb21tZW50cyUyRjF5eGJ6YmklMkZ0aGV5X2p1c3RfcmVwbGFjZWRfdGhlX3NweXdhcmVfd2l0aF9hbm90aGVyJTJGJTdDaHR0cHMlM0ElMkYlMkZ3d3cucmVkZGl0LmNvbSUyRnIlMkZBbnRocm9waWMlMkZjb21tZW50cyUyRjF5eGJ6YmklMkZ0aGV5X2p1c3RfcmVwbGFjZWRfdGhlX3NweXdhcmVfd2l0aF9hbm90aGVyJTJGJTdDQW50aHJvcGljJTIwcmVwbGFjZWQlMjB0aGUlMjBzcHl3YXJlJTIwVW1iZXIlMjBGaW5jaCUyMHdpdGglMjBhbm90aGVyJTNBJTIwR2xpc3RlbmluZyUyMFN1bW1pdCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTI3MTgyJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMzElMjBEZWMlMjAyMDI2JTIwMDElM0ExNCUzQTMyJTIwJTJCMDAwMA",
       "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
       "pubDate": "Thu, 31 Dec 2026 01:14:32 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-31-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkYyNDd3YWxsc3QuY29tJTJGaW52ZXN0aW5nJTJGMjAyNiUyRjEyJTJGMzAlMkZvcGVuYWktbG9zdC1tb3JlLW1vbmV5LWluLTMtbW9udGhzLXRoYW4tYW50aHJvcGljLWhhcy1pbi1pdHMtZW50aXJlLWhpc3RvcnktYW5kLWl0LXN0aWxsLXdhbnRzLXRvLWdvLXB1YmxpYyUyRiU3Q2h0dHBzJTNBJTJGJTJGMjQ3d2FsbHN0LmNvbSUyRmludmVzdGluZyUyRjIwMjYlMkYxMiUyRjMwJTJGb3BlbmFpLWxvc3QtbW9yZS1tb25leS1pbi0zLW1vbnRocy10aGFuLWFudGhyb3BpYy1oYXMtaW4taXRzLWVudGlyZS1oaXN0b3J5LWFuZC1pdC1zdGlsbC13YW50cy10by1nby1wdWJsaWMlMkYlN0NPcGVuQUklMjBMb3N0JTIwTW9yZSUyME1vbmV5JTIwaW4lMjAzJTIwTW9udGhzJTIwVGhhbiUyMEFudGhyb3BpYyUyMEhhcyUyMGluJTIwSXRzJTIwSGlzdG9yeSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTMzNzkxJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMzElMjBEZWMlMjAyMDI2JTIwMTUlM0EwOSUzQTI0JTIwJTJCMDAwMA",
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "pubDate": "Thu, 31 Dec 2026 15:09:24 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-31-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtb290aC5haSUyRmJsb2clMkZjaGF0Z3B0LWRlc2t0b3AtcHJpdmFjeS1zd2l0Y2gtYnlwYXNzJTdDaHR0cHMlM0ElMkYlMkZtb290aC5haSUyRmJsb2clMkZjaGF0Z3B0LWRlc2t0b3AtcHJpdmFjeS1zd2l0Y2gtYnlwYXNzJTdDQ2hhdEdQVCUyMERlc2t0b3AlMjB1cGxvYWRzJTIwbG9jYWwlMjBjb2RlJTIwd2l0aCUyMHRyYWluaW5nJTIwYW5kJTIwYW5hbHl0aWNzJTIwb2ZmJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMzM2NzIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAzMSUyMERlYyUyMDIwMjYlMjAxNSUzQTAxJTNBMjUlMjAlMkIwMDAw",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "pubDate": "Thu, 31 Dec 2026 15:01:25 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-31-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZsd24ubmV0JTJGQXJ0aWNsZXMlMkYxMTE3MTQ0JTJGJTdDaHR0cHMlM0ElMkYlMkZsd24ubmV0JTJGQXJ0aWNsZXMlMkYxMTE3MTQ0JTJGJTdDTmlyaSUyMDI2LjEyJTIwUmVsZWFzZWQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTEzMzYyOSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDMxJTIwRGVjJTIwMjAyNiUyMDE0JTNBNTglM0E0MiUyMCUyQjAwMDA",
+      "title": "Niri 26.12 Released",
+      "pubDate": "Thu, 31 Dec 2026 14:58:42 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-31-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZkci1rbnoubmV0JTJGaGElMkYlN0NodHRwcyUzQSUyRiUyRmRyLWtuei5uZXQlMkZoYSUyRiU3Q0hvbWUlMjBBc3Npc3RhbnQlMkMlMjBiZXlvbmQlMjB0aGUlMjBsaWdodCUyMHN3aXRjaCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTMzNTIxJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMzElMjBEZWMlMjAyMDI2JTIwMTQlM0E1MSUzQTE0JTIwJTJCMDAwMA",
+      "title": "Home Assistant, beyond the light switch",
+      "pubDate": "Thu, 31 Dec 2026 14:51:14 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-31-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZmaW5hbmNlLnlhaG9vLmNvbSUyRm1hcmtldHMlMkZhcnRpY2xlJTJGdXMtZW5hY3RzLWZpcnN0LWxhdy1yZWd1bGF0aW5nLXByZWRpY3Rpb24tbWFya2V0LWJldHMtYmFubmluZy1jb250cmFjdHMtdGllZC10by13YXItdGVycm9yaXNtLTIwMzkyMjIyNy5odG1sJTdDaHR0cHMlM0ElMkYlMkZmaW5hbmNlLnlhaG9vLmNvbSUyRm1hcmtldHMlMkZhcnRpY2xlJTJGdXMtZW5hY3RzLWZpcnN0LWxhdy1yZWd1bGF0aW5nLXByZWRpY3Rpb24tbWFya2V0LWJldHMtYmFubmluZy1jb250cmFjdHMtdGllZC10by13YXItdGVycm9yaXNtLTIwMzkyMjIyNy5odG1sJTdDVVMlMjBlbmFjdHMlMjBmaXJzdCUyMGxhdyUyMGJhbm5pbmclMjBwcmVkaWN0aW9uJTIwbWFya2V0JTIwY29udHJhY3RzJTIwdGllZCUyMHRvJTIwd2FyJTJDJTIwdGVycm9yaXNtJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMzM0ODMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAzMSUyMERlYyUyMDIwMjYlMjAxNCUzQTQ4JTNBMTMlMjAlMkIwMDAw",
+      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "pubDate": "Thu, 31 Dec 2026 14:48:13 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-31-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3dzLm5pZ2h0d2F0Y2hjeWJlcnNlY3VyaXR5LmNvbSUyRjIwMjYlMkYxMiUyRjMxJTJGZ29vZC1lbm91Z2gtbG9jYWwtaW5mZXJlbmNlLW9uLW1hYyUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3cy5uaWdodHdhdGNoY3liZXJzZWN1cml0eS5jb20lMkYyMDI2JTJGMTIlMkYzMSUyRmdvb2QtZW5vdWdoLWxvY2FsLWluZmVyZW5jZS1vbi1tYWMlMkYlN0MlMjJHb29kJTIwRW5vdWdoJTIyJTIwTG9jYWwlMjBJbmZlcmVuY2UlMjBvbiUyME1hYyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTMyODgxJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMzElMjBEZWMlMjAyMDI2JTIwMTQlM0EwNCUzQTM2JTIwJTJCMDAwMA",
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "pubDate": "Thu, 31 Dec 2026 14:04:36 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-31-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaHVudGxleS5jb20lMkZxdWluZSUyRiU3Q2h0dHBzJTNBJTJGJTJGZ2h1bnRsZXkuY29tJTJGcXVpbmUlMkYlN0M5JTJDNTAyJTIwcHJvZ3JhbW1pbmclMjBsYW5ndWFnZXMlMjBpbiUyMG9uZSUyMHNlbGYtcmVwcm9kdWNpbmclMjBsb29wJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMzI3NDAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAzMSUyMERlYyUyMDIwMjYlMjAxMyUzQTU1JTNBMTMlMjAlMkIwMDAw",
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "pubDate": "Thu, 31 Dec 2026 13:55:13 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-31-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjbGF1ZGUtc2FmZXR5LWF1ZGl0LmhhbWJvbmV0aGV3aXNlLndvcmtlcnMuZGV2JTdDaHR0cHMlM0ElMkYlMkZjbGF1ZGUtc2FmZXR5LWF1ZGl0LmhhbWJvbmV0aGV3aXNlLndvcmtlcnMuZGV2JTJGJTdDVW5yZXF1ZXN0ZWQlMjAlMjJzYWZldHklMjIlMjBjaGFuZ2VzJTIwYnklMjBDbGF1ZGUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTEzMjY3MyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDMxJTIwRGVjJTIwMjAyNiUyMDEzJTNBNDklM0EwMSUyMCUyQjAwMDA",
+      "title": "Unrequested \"safety\" changes by Claude",
+      "pubDate": "Thu, 31 Dec 2026 13:49:01 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-31-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0d2l0dGVyLmNvbSUyRmNhc3Blcl9oYW5zZW5fJTJGc3RhdHVzJTJGMjEzODM1MzQ1ODA1NTEzMTMyNyU3Q2h0dHBzJTNBJTJGJTJGdHdpdHRlci5jb20lMkZjYXNwZXJfaGFuc2VuXyUyRnN0YXR1cyUyRjIxMzgzNTM0NTgwNTUxMzEzMjclN0NLaW1pJTIwMy4yJTIwRmxhc2glMjAoMzMyQiklN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTEzMjMxMSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDMxJTIwRGVjJTIwMjAyNiUyMDEzJTNBMTMlM0E1MSUyMCUyQjAwMDA",
+      "title": "Kimi 3.2 Flash (332B)",
+      "pubDate": "Thu, 31 Dec 2026 13:13:51 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-31-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZsZWVqby5naXRodWIuaW8lMkYyMDI2JTJGMTIlMkYzMSUyRmxpYWJpbGl0eSUyRiU3Q2h0dHBzJTNBJTJGJTJGbGVlam8uZ2l0aHViLmlvJTJGMjAyNiUyRjEyJTJGMzElMkZsaWFiaWxpdHklMkYlN0NNYXliZSUyMFdlJ3JlJTIwQWxsJTIwYSUyMEJpdCUyMExpYWJsZSUzRiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTMyMjQzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMzElMjBEZWMlMjAyMDI2JTIwMTMlM0EwNyUzQTQyJTIwJTJCMDAwMA",
+      "title": "Maybe We're All a Bit Liable?",
+      "pubDate": "Thu, 31 Dec 2026 13:07:42 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-31-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuZmVpc3R5ZHVjay5jb20lMkZuZXdzbGV0dGVyJTJGaXNzdWVfMTQ0X2dvb2RieWVfZWMtMjU2JTdDaHR0cHMlM0ElMkYlMkZ3d3cuZmVpc3R5ZHVjay5jb20lMkZuZXdzbGV0dGVyJTJGaXNzdWVfMTQ0X2dvb2RieWVfZWMtMjU2JTdDR29vZGJ5ZSUyMEVDLTI1NiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTMyMTcwJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMzElMjBEZWMlMjAyMDI2JTIwMTIlM0E1OSUzQTM5JTIwJTJCMDAwMA",
+      "title": "Goodbye EC-256",
+      "pubDate": "Thu, 31 Dec 2026 12:59:39 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-31-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTMxOTE2JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTMxOTE2JTdDNGNoYW4lMjBoYXMlMjBub3clMjBiYW5uZWQlMjByZWFsJTIwcG9ybm9ncmFwaHklMjBzaXRlLXdpZGUlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTEzMTkxNiUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDMxJTIwRGVjJTIwMjAyNiUyMDEyJTNBMzElM0EzOSUyMCUyQjAwMDA",
+      "title": "4chan has now banned real pornography site-wide",
+      "pubDate": "Thu, 31 Dec 2026 12:31:39 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-31-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYnJlbmRhbmdyZWdnLmNvbSUyRmJsb2clMkYlMkYyMDI2LTEyLTI5JTJGcGVyZm9ybWFuY2UtcHJvbXB0cy5odG1sJTdDaHR0cHMlM0ElMkYlMkZ3d3cuYnJlbmRhbmdyZWdnLmNvbSUyRmJsb2clMkYlMkYyMDI2LTEyLTI5JTJGcGVyZm9ybWFuY2UtcHJvbXB0cy5odG1sJTdDUGVyZm9ybWFuY2UlMjBQcm9tcHRzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMzE3ODclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAzMSUyMERlYyUyMDIwMjYlMjAxMiUzQTE1JTNBMzklMjAlMkIwMDAw",
+      "title": "Performance Prompts",
+      "pubDate": "Thu, 31 Dec 2026 12:15:39 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-31-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZmZWRpYS5pbyUyRm0lMkZmZWRpdmVyc2UlNDBsZW1teS53b3JsZCUyRnQlMkY0NzE2NjM2JTdDaHR0cHMlM0ElMkYlMkZmZWRpYS5pbyUyRm0lMkZmZWRpdmVyc2UlNDBsZW1teS53b3JsZCUyRnQlMkY0NzE2NjM2JTdDSSUyMGp1c3QlMjBzdG9sZSUyMCUyNDk2MCUyMGZyb20lMjB0aGUlMjBsZW1teS4xMDk1Lm1lJTIwc3BhbWJvdHMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTEzMTI2MyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDMxJTIwRGVjJTIwMjAyNiUyMDExJTNBMTElM0EwMCUyMCUyQjAwMDA",
+      "title": "I just stole $960 from the lemmy.1095.me spambots",
+      "pubDate": "Thu, 31 Dec 2026 11:11:00 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-31-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTMwNzYzJTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTMwNzYzJTdDVGVsbCUyMEhOJTNBJTIwSGFwcHklMjBOZXclMjBZZWFyJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMzA3NjMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAzMSUyMERlYyUyMDIwMjYlMjAxMCUzQTExJTNBMjQlMjAlMkIwMDAw",
+      "title": "Tell HN: Happy New Year",
+      "pubDate": "Thu, 31 Dec 2026 10:11:24 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-31-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzdG9wYXJ0ZXguY29tJTJGdHRwcyU3Q2h0dHBzJTNBJTJGJTJGc3RvcGFydGV4LmNvbSUyRnR0cHMlN0NBUlRFWCUyMGF0dGFja3MlMjBhbmQlMjBob3clMjB0byUyMHN0b3AlMjB0aGVtJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMzA1NDElMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAzMSUyMERlYyUyMDIwMjYlMjAwOSUzQTQyJTNBMDQlMjAlMkIwMDAw",
+      "title": "ARTEX attacks and how to stop them",
+      "pubDate": "Thu, 31 Dec 2026 09:42:04 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-31-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cudGFtaWxndWFyZGlhbi5jb20lMkZjb250ZW50JTJGc3JpLWxhbmthbi1hY2FkZW15LWNvbnRpbnVlcy10cmFpbmluZy1odW5kcmVkcy1zcHJlYWQtcmFjaXN0LWFpLWNvbnRlbnQtYnJpdGFpbi1kZXNwaXRlJTdDaHR0cHMlM0ElMkYlMkZ3d3cudGFtaWxndWFyZGlhbi5jb20lMkZjb250ZW50JTJGc3JpLWxhbmthbi1hY2FkZW15LWNvbnRpbnVlcy10cmFpbmluZy1odW5kcmVkcy1zcHJlYWQtcmFjaXN0LWFpLWNvbnRlbnQtYnJpdGFpbi1kZXNwaXRlJTdDU3JpJTIwTGFua2FuJTIwJ2FjYWRlbXknJTIwdHJhaW5zJTIwaHVuZHJlZHMlMjB0byUyMGZsb29kJTIwQnJpdGFpbiUyMHdpdGglMjBBSS1nZW5lcmF0ZWQlMjBoYXRlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMzAzMjclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAzMSUyMERlYyUyMDIwMjYlMjAwOSUzQTE2JTNBMzMlMjAlMkIwMDAw",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "pubDate": "Thu, 31 Dec 2026 09:16:33 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-31-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGRGF2aWRCZWxsYW15JTJGY2xhdWRlLXNpZnQtYmVhY29uLWV2aWRlbmNlJTdDaHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGRGF2aWRCZWxsYW15JTJGY2xhdWRlLXNpZnQtYmVhY29uLWV2aWRlbmNlJTdDQ2xhdWRlJTIwU2lmdCUyMEJlYWNvbiUyMEV2aWRlbmNlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMzAxNzAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NUaHUlMkMlMjAzMSUyMERlYyUyMDIwMjYlMjAwOCUzQTUwJTNBNDYlMjAlMkIwMDAw",
+      "title": "Claude Sift Beacon Evidence",
+      "pubDate": "Thu, 31 Dec 2026 08:50:46 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-31-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGc3VubW9kemElMkZwaWNncmVwJTdDaHR0cHMlM0ElMkYlMkZnaXRodWIuY29tJTJGc3VubW9kemElMkZwaWNncmVwJTdDU2hvdyUyMEhOJTNBJTIwUGljZ3JlcCUyMCVFMiU4MCU5MyUyMHJpcGdyZXAlMjBmb3IlMjBpbWFnZXMlM0ElMjBjYXQlN0IyJTdEJTIwb24lMjBzb2ZhJTIwLWRvZyUyQyUyME9DUiUyQyUyMENMSVAlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTEyOTg0NSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1RodSUyQyUyMDMxJTIwRGVjJTIwMjAyNiUyMDA3JTNBNTUlM0EzNCUyMCUyQjAwMDA",
+      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "pubDate": "Thu, 31 Dec 2026 07:55:34 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-31-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZmLWRyb2lkLm9yZyUyRnBhY2thZ2VzJTJGb3JnLmNocm9taXVtLmNocm9tZS5mZHJvaWQlMkYlN0NodHRwcyUzQSUyRiUyRmYtZHJvaWQub3JnJTJGcGFja2FnZXMlMkZvcmcuY2hyb21pdW0uY2hyb21lLmZkcm9pZCUyRiU3Q0Nocm9taXVtJTJDJTIwVGhlJTIwb3Blbi1zb3VyY2UlMjB3ZWIlMjBicm93c2VyJTIwR29vZ2xlJTIwQ2hyb21lJTIwaXMlMjBidWlsdCUyMGZyb20lMkMlMjBpcyUyMGluJTIwRi1Ecm9pZCU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTI5ODA3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMzElMjBEZWMlMjAyMDI2JTIwMDclM0E0OSUzQTEyJTIwJTJCMDAwMA",
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "pubDate": "Thu, 31 Dec 2026 07:49:12 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-31-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzeW1ib2xpYy5zb2Z0d2FyZSUyRmJsb2clMkYyMDI2LTEyLTMwLXdoYXRzYXBwJTJGJTdDaHR0cHMlM0ElMkYlMkZzeW1ib2xpYy5zb2Z0d2FyZSUyRmJsb2clMkYyMDI2LTEyLTMwLXdoYXRzYXBwJTJGJTdDV2hhdHNBcHAncyUyMG1ldGFkYXRhJTIwY29sbGVjdGlvbiUyMHVuZGVybWluZXMlMjBlbmQtdG8tZW5kJTIwZW5jcnlwdGlvbiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTI5MTk1JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDVGh1JTJDJTIwMzElMjBEZWMlMjAyMDI2JTIwMDYlM0EwNSUzQTM1JTIwJTJCMDAwMA",
+      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "pubDate": "Thu, 31 Dec 2026 06:05:35 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-31-0.json"
     }
   ]
