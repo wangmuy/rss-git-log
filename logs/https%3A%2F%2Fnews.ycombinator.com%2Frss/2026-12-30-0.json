@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-30",
     "newestItemDate": "2026-12-30",
-    "itemCount": 28,
-    "generatedAt": "2026-12-30T22:14:01.885Z"
+    "itemCount": 38,
+    "generatedAt": "2026-12-31T06:50:02.848Z"
   },
   "items": [
     {
@@ -174,6 +174,66 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuYWRyaWFua3JlYnMuY2glMkZibG9nJTJGaG9saWRheS1zaHV0ZG93bnMlMkYlN0NodHRwcyUzQSUyRiUyRnd3dy5hZHJpYW5rcmVicy5jaCUyRmJsb2clMkZob2xpZGF5LXNodXRkb3ducyUyRiU3Q0ElMjBsaXN0JTIwb2YlMjB3ZWJzaXRlcyUyMHRoYXQlMjBhcmUlMjBjbG9zZWQlMjBmb3IlMjB0aGUlMjBob2xpZGF5cyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTE3MTc2JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMzAlMjBEZWMlMjAyMDI2JTIwMTAlM0EzNyUzQTQ1JTIwJTJCMDAwMA",
       "title": "A list of websites that are closed for the holidays",
       "pubDate": "Wed, 30 Dec 2026 10:37:45 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ4ZWlhc28ubmV0JTJGYmxvZyUyRjIwMjYlMkZhbnViaXMtc3RlYW0tZGVjayUyRiU3Q2h0dHBzJTNBJTJGJTJGeGVpYXNvLm5ldCUyRmJsb2clMkYyMDI2JTJGYW51YmlzLXN0ZWFtLWRlY2slMkYlN0NIb3clMjB0byUyMGluc3RhbGwlMjBBbnViaXMlMjBvbiUyMFN0ZWFtT1MlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTEyNTg2OCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDMwJTIwRGVjJTIwMjAyNiUyMDIzJTNBMDAlM0E1MiUyMCUyQjAwMDA",
+      "title": "How to install Anubis on SteamOS",
+      "pubDate": "Wed, 30 Dec 2026 23:00:52 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjc3JjLm5pc3QuZ292JTJGcHJvamVjdHMlMkZjcnlwdG8tdHJhbnNpdGlvbnMlN0NodHRwcyUzQSUyRiUyRmNzcmMubmlzdC5nb3YlMkZwcm9qZWN0cyUyRmNyeXB0by10cmFuc2l0aW9ucyU3Q05JU1QlMjAlRTIlODAlOTMlMjBDcnlwdG9ncmFwaGljJTIwQWxnb3JpdGhtJTIwVHJhbnNpdGlvbnMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTEyNTcyNCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDMwJTIwRGVjJTIwMjAyNiUyMDIyJTNBNDclM0EzMiUyMCUyQjAwMDA",
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "pubDate": "Wed, 30 Dec 2026 22:47:32 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZyZ3NpbHZhLmNvbSUyRmJsb2clMkZwczItbnQlMkYlN0NodHRwcyUzQSUyRiUyRnJnc2lsdmEuY29tJTJGYmxvZyUyRnBzMi1udCUyRiU3Q1J1bm5pbmclMjBXaW5kb3dzJTIwTlQlMjBvbiUyMGElMjBQbGF5U3RhdGlvbiUyMDIlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTEyNTYxMCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDMwJTIwRGVjJTIwMjAyNiUyMDIyJTNBMzclM0EyNyUyMCUyQjAwMDA",
+      "title": "Running Windows NT on a PlayStation 2",
+      "pubDate": "Wed, 30 Dec 2026 22:37:27 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuaWNrZHJvemQuZ2l0aHViLmlvJTJGMjAyNiUyRjEyJTJGMDglMkZiZWVwaW5nLWJ1c3ktYmVhdmVyLXJlY29yZC5odG1sJTdDaHR0cHMlM0ElMkYlMkZuaWNrZHJvemQuZ2l0aHViLmlvJTJGMjAyNiUyRjEyJTJGMDglMkZiZWVwaW5nLWJ1c3ktYmVhdmVyLXJlY29yZC5odG1sJTdDQkJCKDMlMkMlMjAzKSUyMCUzRSUyMDEwJTIwJUUyJTg2JTkxJUUyJTg2JTkxJUUyJTg2JTkxJTIwMyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTI1MjEyJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMzAlMjBEZWMlMjAyMDI2JTIwMjIlM0EwOSUzQTQ5JTIwJTJCMDAwMA",
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "pubDate": "Wed, 30 Dec 2026 22:09:49 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjaHJzLndhbGVzJTJGcG9zdHMlMkZyc3MtaXMtdGhlLWJlc3Qtc29jaWFsLW1lZGlhLW5ldHdvcmtwbGF0Zm9ybXByb3RvY29sJTJDLWhlcmVzLXdoeS5odG1sJTdDaHR0cHMlM0ElMkYlMkZjaHJzLndhbGVzJTJGcG9zdHMlMkZyc3MtaXMtdGhlLWJlc3Qtc29jaWFsLW1lZGlhLW5ldHdvcmtwbGF0Zm9ybXByb3RvY29sJTJDLWhlcmVzLXdoeS5odG1sJTdDUlNTJTIwaXMlMjB0aGUlMjBtb2Rlcm4lMjB3ZWIlMjBhdCUyMGElMjBtb3JlJTIwc2Vuc2libGUlMjBwYWNlJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMjM3MTglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAzMCUyMERlYyUyMDIwMjYlMjAyMCUzQTEyJTNBMjMlMjAlMkIwMDAw",
+      "title": "RSS is the modern web at a more sensible pace",
+      "pubDate": "Wed, 30 Dec 2026 20:12:23 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ0d2l0dGVyLmNvbSUyRlNjb3R0X0hlbG1lJTJGc3RhdHVzJTJGMjEzODIzMDIzOTU5NTUwMzY0MSU3Q2h0dHBzJTNBJTJGJTJGdHdpdHRlci5jb20lMkZTY290dF9IZWxtZSUyRnN0YXR1cyUyRjIxMzgyMzAyMzk1OTU1MDM2NDElN0NDYXJkJTIwc2tpbW1lciUyMGhpZGluZyUyMGluc2lkZSUyMGFuJTIwaWNvbiUyMGFzJTIwYW4lMjBpbnZpc2libGUlMjAxcHglMjBpbWFnZSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTIyNjAzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMzAlMjBEZWMlMjAyMDI2JTIwMTglM0E1OCUzQTQwJTIwJTJCMDAwMA",
+      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+      "pubDate": "Wed, 30 Dec 2026 18:58:40 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuaW5kZXBlbmRlbnQuY28udWslMkZuZXdzJTJGdWslMkZob21lLW5ld3MlMkZ2ZWdldGFibGVzLW51dHJpdGlvbi1jYXJyb3RzLXNvaWwtcXVhbGl0eS1kZWNsaW5lLWIzMTEwMDU4Lmh0bWwlN0NodHRwcyUzQSUyRiUyRnd3dy5pbmRlcGVuZGVudC5jby51ayUyRm5ld3MlMkZ1ayUyRmhvbWUtbmV3cyUyRnZlZ2V0YWJsZXMtbnV0cml0aW9uLWNhcnJvdHMtc29pbC1xdWFsaXR5LWRlY2xpbmUtYjMxMTAwNTguaHRtbCU3Q1ZlZ2V0YWJsZXMlMjBhcmUlMjBub3clMjBoYWxmJTIwYXMlMjBudXRyaXRpb3VzJTIwdGhhbiUyMDYwJTIweWVhcnMlMjBhZ28lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTEyMDg5MCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q1dlZCUyQyUyMDMwJTIwRGVjJTIwMjAyNiUyMDE2JTNBMzglM0E0MiUyMCUyQjAwMDA",
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "pubDate": "Wed, 30 Dec 2026 16:38:42 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzcGVjdHJ1bS5pZWVlLm9yZyUyRm1vb24tcmFkaW8tc3BlY3RydW0lN0NodHRwcyUzQSUyRiUyRnNwZWN0cnVtLmllZWUub3JnJTJGbW9vbi1yYWRpby1zcGVjdHJ1bSU3Q1dobyUyMGdldHMlMjB0aGUlMjBtb29uJ3MlMjByYWRpbyUyMHNwZWN0cnVtJTNGJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMTk3MTMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAzMCUyMERlYyUyMDIwMjYlMjAxNSUzQTA2JTNBNDklMjAlMkIwMDAw",
+      "title": "Who gets the moon's radio spectrum?",
+      "pubDate": "Wed, 30 Dec 2026 15:06:49 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLm9mZGlzb3JkZXIuZGUlMkZibG9ncyUyRjAwNi5odG1sJTdDaHR0cHMlM0ElMkYlMkZibG9nLm9mZGlzb3JkZXIuZGUlMkZibG9ncyUyRjAwNi5odG1sJTdDV2h5JTIwSSUyMGxvdmUlMjBKdWxpYSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTE2NTYzJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMzAlMjBEZWMlMjAyMDI2JTIwMDklM0EyMiUzQTIwJTIwJTJCMDAwMA",
+      "title": "Why I love Julia",
+      "pubDate": "Wed, 30 Dec 2026 09:22:20 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZzdHJlYW1pbmcubWVkaWEuY2NjLmRlJTJGNDBjMyUyRnJlbGl2ZSUyRmQ5YTgzNTM1LWFlMjAtNWQ3Yy1iZWY2LTYzNGZjYWJjNzhkNiU3Q2h0dHBzJTNBJTJGJTJGc3RyZWFtaW5nLm1lZGlhLmNjYy5kZSUyRjQwYzMlMkZyZWxpdmUlMkZkOWE4MzUzNS1hZTIwLTVkN2MtYmVmNi02MzRmY2FiYzc4ZDYlN0NPb29vcHMlMjB0aGV5JTIwZGlkJTIwaXQlMjBhZ2FpbiUyMCU1QnZpZGVvJTVEJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMTIyNzIlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAzMCUyMERlYyUyMDIwMjYlMjAwMCUzQTA0JTNBNTglMjAlMkIwMDAw",
+      "title": "Oooops they did it again [video]",
+      "pubDate": "Wed, 30 Dec 2026 00:04:58 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
     }
   ]
