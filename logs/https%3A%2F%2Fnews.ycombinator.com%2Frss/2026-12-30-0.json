@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2026-12-30",
     "newestItemDate": "2026-12-30",
-    "itemCount": 44,
-    "generatedAt": "2027-01-01T16:48:41.446Z"
+    "itemCount": 45,
+    "generatedAt": "2027-01-02T06:45:01.808Z"
   },
   "items": [
     {
@@ -270,6 +270,12 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZleHBsYWluZXh0ZW5kZWQuY29tJTJGMjAyNSUyRjEyJTJGMzElMkZoYXBweS1uZXcteWVhci0xNyUyRiU3Q2h0dHBzJTNBJTJGJTJGZXhwbGFpbmV4dGVuZGVkLmNvbSUyRjIwMjUlMkYxMiUyRjMxJTJGaGFwcHktbmV3LXllYXItMTclMkYlN0NMaXNwJTIwSW50ZXJwcmV0ZXIlMjBpbiUyMFNRTCUyMCgyMDI1KSU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTE0NzQyJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDV2VkJTJDJTIwMzAlMjBEZWMlMjAyMDI2JTIwMDUlM0ExNyUzQTU1JTIwJTJCMDAwMA",
       "title": "Lisp Interpreter in SQL (2025)",
       "pubDate": "Wed, 30 Dec 2026 05:17:55 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuaGV0em5lci5jb20lMkZibG9nJTJGMy1kLXByaW50aW5nLWhvdy13ZS1wcmludC1vdXItb3duLXNlcnZlci1wYXJ0cyUyRiU3Q2h0dHBzJTNBJTJGJTJGd3d3LmhldHpuZXIuY29tJTJGYmxvZyUyRjMtZC1wcmludGluZy1ob3ctd2UtcHJpbnQtb3VyLW93bi1zZXJ2ZXItcGFydHMlMkYlN0MzRCUyMHByaW50aW5nJTNBJTIwSG93JTIwd2UlMjBwcmludCUyMG91ciUyMG93biUyMHNlcnZlciUyMHBhcnRzJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExMjI1NjAlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NXZWQlMkMlMjAzMCUyMERlYyUyMDIwMjYlMjAxOCUzQTU1JTNBNTAlMjAlMkIwMDAw",
+      "title": "3D printing: How we print our own server parts",
+      "pubDate": "Wed, 30 Dec 2026 18:55:50 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2026-12-30-0.json"
     }
   ]

@@ -4,8 +4,8 @@
     "siteName": "Hacker News",
     "oldestItemDate": "2027-01-01",
     "newestItemDate": "2027-01-01",
-    "itemCount": 23,
-    "generatedAt": "2027-01-01T16:48:41.445Z"
+    "itemCount": 40,
+    "generatedAt": "2027-01-02T06:45:01.808Z"
   },
   "items": [
     {
@@ -144,6 +144,108 @@
       "itemId": "aHR0cHMlM0ElMkYlMkZmbG9vZGxpZ2h0bmV3cy5vcmclMkZkb3ctZGlveGFuZS1taXNzaXNzaXBwaS1yaXZlci1sb3Vpc2lhbmElMkYlN0NodHRwcyUzQSUyRiUyRmZsb29kbGlnaHRuZXdzLm9yZyUyRmRvdy1kaW94YW5lLW1pc3Npc3NpcHBpLXJpdmVyLWxvdWlzaWFuYSUyRiU3Q0RvdyUyMGR1bXBlZCUyMHJlY29yZCUyMGFtb3VudCUyMG9mJTIwbGlrZWx5JTIwY2FuY2VyLWNhdXNpbmclMjB0b3hpbiUyMGludG8lMjBNaXNzaXNzaXBwaSUyMFJpdmVyJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExNDM0MDYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAwMSUyMEphbiUyMDIwMjclMjAwNSUzQTU0JTNBMjIlMjAlMkIwMDAw",
       "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
       "pubDate": "Fri, 01 Jan 2027 05:54:22 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2027-01-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZmcmVkcmljLWNvdmVyLm1lJTJGb3V0cGVyZm9ybWluZy1ydXN0cy1oYXNobWFwLXdpdGgtMzAwLWxpbmVzLW9mLWMlMkYlN0NodHRwcyUzQSUyRiUyRmZyZWRyaWMtY292ZXIubWUlMkZvdXRwZXJmb3JtaW5nLXJ1c3RzLWhhc2htYXAtd2l0aC0zMDAtbGluZXMtb2YtYyUyRiU3Q091dHBlcmZvcm1pbmclMjBSdXN0J3MlMjBIYXNoTWFwJTIwd2l0aCUyMDMwMCUyMExpbmVzJTIwb2YlMjBDJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExNTM4OTYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAwMSUyMEphbiUyMDIwMjclMjAyMyUzQTQwJTNBNTglMjAlMkIwMDAw",
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "pubDate": "Fri, 01 Jan 2027 23:40:58 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2027-01-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cucXVhbnRhbWFnYXppbmUub3JnJTJGaXMtdGhlcmUtYW55dGhpbmctbGVmdC1pbi10aGUtZHJlYW0tb2YtY29sZC1mdXNpb24tMjAyNjExMDIlMkYlN0NodHRwcyUzQSUyRiUyRnd3dy5xdWFudGFtYWdhemluZS5vcmclMkZpcy10aGVyZS1hbnl0aGluZy1sZWZ0LWluLXRoZS1kcmVhbS1vZi1jb2xkLWZ1c2lvbi0yMDI2MTEwMiUyRiU3Q0lzJTIwdGhlcmUlMjBhbnl0aGluZyUyMGxlZnQlMjBpbiUyMHRoZSUyMGRyZWFtJTIwb2YlMjBjb2xkJTIwZnVzaW9uJTNGJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExNTMwMjclMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAwMSUyMEphbiUyMDIwMjclMjAyMiUzQTI1JTNBMTElMjAlMkIwMDAw",
+      "title": "Is there anything left in the dream of cold fusion?",
+      "pubDate": "Fri, 01 Jan 2027 22:25:11 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2027-01-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3ZWlyZHN0dWZmLmNvbSUyRiU3Q2h0dHBzJTNBJTJGJTJGd2VpcmRzdHVmZi5jb20lMkYlN0NXZWlyZHN0dWZmJTIwV2FyZWhvdXNlJTIwUmVvcGVucyU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTUyOTQ3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMDElMjBKYW4lMjAyMDI3JTIwMjIlM0ExNyUzQTQwJTIwJTJCMDAwMA",
+      "title": "Weirdstuff Warehouse Reopens",
+      "pubDate": "Fri, 01 Jan 2027 22:17:40 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2027-01-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cuaGVsaW9zaW5jLmFpJTJGZW5naW5lZXIlN0NodHRwcyUzQSUyRiUyRnd3dy5oZWxpb3NpbmMuYWklMkZlbmdpbmVlciU3Q0hlbGlvcyUyMChZQyUyMEYyNiklMjBJcyUyMEhpcmluZyUyMGElMjBGb3VuZGluZyUyMEVuZ2luZWVyJTIwaW4lMjBCb3N0b24lN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTE1MjEyNyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDAxJTIwSmFuJTIwMjAyNyUyMDIxJTNBMDAlM0E1MCUyMCUyQjAwMDA",
+      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "pubDate": "Fri, 01 Jan 2027 21:00:50 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2027-01-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZhcnhpdi5vcmclMkZhYnMlMkYyNjEyLjQ5MjY1JTdDaHR0cHMlM0ElMkYlMkZhcnhpdi5vcmclMkZhYnMlMkYyNjEyLjQ5MjY1JTdDRGV0ZWN0aW5nJTIwc3BlZWNoJTIwd2l0aG91dCUyMEFJJTIwaW4lMjBqdXN0JTIwMTglMjBLaUIlMjBvZiUyMEMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTE1MjAzOCUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDAxJTIwSmFuJTIwMjAyNyUyMDIwJTNBNTQlM0EwMyUyMCUyQjAwMDA",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "pubDate": "Fri, 01 Jan 2027 20:54:03 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2027-01-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZibG9nLmFyY2hpdmUub3JnJTJGMjAyNyUyRjAxJTJGMDElMkZ0aGUtMTkzMS1qb3ktb2YtY29va2luZ3MtZXB1Yi1pcy1yZWFkeS1mb3IteW91ci1waG9uZS1vci1lLXJlYWRlciUyRiU3Q2h0dHBzJTNBJTJGJTJGYmxvZy5hcmNoaXZlLm9yZyUyRjIwMjclMkYwMSUyRjAxJTJGdGhlLTE5MzEtam95LW9mLWNvb2tpbmdzLWVwdWItaXMtcmVhZHktZm9yLXlvdXItcGhvbmUtb3ItZS1yZWFkZXIlMkYlN0NUaGUlMjAxOTMxJTIwSm95JTIwb2YlMjBDb29raW5nJUUyJTgwJTk5cyUyMGVQdWIlMjBpcyUyMHJlYWR5JTIwZm9yJTIweW91ciUyMHBob25lJTIwb3IlMjBlLXJlYWRlciU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTUxNTc3JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMDElMjBKYW4lMjAyMDI3JTIwMjAlM0ExNCUzQTE2JTIwJTJCMDAwMA",
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "pubDate": "Fri, 01 Jan 2027 20:14:16 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2027-01-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTUwNDEzJTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTUwNDEzJTdDVGVsbCUyMEhOJTNBJTIwVHJhdmlzJTIwQ0klMjBzaHV0dGluZyUyMGRvd24lMjBieSUyMEp1bHklMjAyMDI3JTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExNTA0MTMlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAwMSUyMEphbiUyMDIwMjclMjAxOCUzQTQ4JTNBMzUlMjAlMkIwMDAw",
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "pubDate": "Fri, 01 Jan 2027 18:48:35 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2027-01-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTQ5ODAxJTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTQ5ODAxJTdDQXNrJTIwSE4lM0ElMjBQcmludCUyMG1hZ2F6aW5lcyUyMHdvcnRoJTIwc3VwcG9ydGluZyUzRiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTQ5ODAxJTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMDElMjBKYW4lMjAyMDI3JTIwMTglM0EwNiUzQTQ4JTIwJTJCMDAwMA",
+      "title": "Ask HN: Print magazines worth supporting?",
+      "pubDate": "Fri, 01 Jan 2027 18:06:48 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2027-01-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtaWNyb3NvZnQuZ2l0aHViLmlvJTJGVFJFTExJUy4zJTJGJTdDaHR0cHMlM0ElMkYlMkZtaWNyb3NvZnQuZ2l0aHViLmlvJTJGVFJFTExJUy4zJTJGJTdDVFJFTExJUy4zJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExNDg5MTUlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAwMSUyMEphbiUyMDIwMjclMjAxNyUzQTA2JTNBNTglMjAlMkIwMDAw",
+      "title": "TRELLIS.3",
+      "pubDate": "Fri, 01 Jan 2027 17:06:58 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2027-01-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZtZWRpYS5jY2MuZGUlMkZ2JTJGNDBjMy0yNjYzLXRoZS1rZXJuZWwtaXMtb3B0aW9uYWwtcnVubmluZy13aS1maS1kcml2ZXJzLWluLXVzZXJzcGFjZSU3Q2h0dHBzJTNBJTJGJTJGbWVkaWEuY2NjLmRlJTJGdiUyRjQwYzMtMjY2My10aGUta2VybmVsLWlzLW9wdGlvbmFsLXJ1bm5pbmctd2ktZmktZHJpdmVycy1pbi11c2Vyc3BhY2UlN0NUaGUlMjBLZXJuZWwlMjBpcyUyME9wdGlvbmFsJTNBJTIwUnVubmluZyUyMHdpLWZpJTIwZHJpdmVycyUyMGluJTIwdXNlcnNwYWNlJTIwJTVCdmlkZW8lNUQlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTE0ODgwOSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDAxJTIwSmFuJTIwMjAyNyUyMDE2JTNBNTglM0ExOCUyMCUyQjAwMDA",
+      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+      "pubDate": "Fri, 01 Jan 2027 16:58:18 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2027-01-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZ3d3cubGVzc3dyb25nLmNvbSUyRnBvc3RzJTJGM1lwd3h1alk4d0ptcnRSZ28lMkZuZXdlci1jbGF1ZGUtc2VlbXMtbW9yZS13aWxsaW5nLXRvLWltcGxlbWVudC11c2VyLXRyYWNraW5nJTdDaHR0cHMlM0ElMkYlMkZ3d3cubGVzc3dyb25nLmNvbSUyRnBvc3RzJTJGM1lwd3h1alk4d0ptcnRSZ28lMkZuZXdlci1jbGF1ZGUtc2VlbXMtbW9yZS13aWxsaW5nLXRvLWltcGxlbWVudC11c2VyLXRyYWNraW5nJTdDTmV3ZXIlMjBDbGF1ZGUlMjBzZWVtcyUyMG1vcmUlMjB3aWxsaW5nJTIwdG8lMjBpbXBsZW1lbnQlMjB1c2VyJTIwdHJhY2tpbmclN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTE0ODU1NyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDAxJTIwSmFuJTIwMjAyNyUyMDE2JTNBMzglM0EzMCUyMCUyQjAwMDA",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "pubDate": "Fri, 01 Jan 2027 16:38:30 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2027-01-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZldGJlLmNva2VyLmNvbS5hdSUyRjIwMjclMkYwMSUyRjAxJTJGNmstbW9uaXRvcnMlMkYlN0NodHRwcyUzQSUyRiUyRmV0YmUuY29rZXIuY29tLmF1JTJGMjAyNyUyRjAxJTJGMDElMkY2ay1tb25pdG9ycyUyRiU3QzZLJTIwTW9uaXRvcnMlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTE0ODQxNSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDAxJTIwSmFuJTIwMjAyNyUyMDE2JTNBMjYlM0EyNCUyMCUyQjAwMDA",
+      "title": "6K Monitors",
+      "pubDate": "Fri, 01 Jan 2027 16:26:24 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2027-01-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZjb2RlbWFuc2hpcC53b3JkcHJlc3MuY29tJTJGMjAyNyUyRjAxJTJGMDElMkZ3aGF0LWlmLXRoZS1ib3R0bGVuZWNrLWlzLXNvZnR3YXJlLWRlbWFuZC1ub3Qtc3VwcGx5JTJGJTdDaHR0cHMlM0ElMkYlMkZjb2RlbWFuc2hpcC53b3JkcHJlc3MuY29tJTJGMjAyNyUyRjAxJTJGMDElMkZ3aGF0LWlmLXRoZS1ib3R0bGVuZWNrLWlzLXNvZnR3YXJlLWRlbWFuZC1ub3Qtc3VwcGx5JTJGJTdDV2hhdCUyMGlmJTIwdGhlJTIwYm90dGxlbmVjayUyMGlzJTIwc29mdHdhcmUlMjBkZW1hbmQlMkMlMjBub3QlMjBzdXBwbHklM0YlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTE0NzkxNyUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDAxJTIwSmFuJTIwMjAyNyUyMDE1JTNBNDMlM0EwMiUyMCUyQjAwMDA",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "pubDate": "Fri, 01 Jan 2027 15:43:02 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2027-01-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTQ3MDE0JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTQ3MDE0JTdDQXNrJTIwSE4lM0ElMjBXaGF0JTIwdG9vbHMlMjBhcmUlMjB5b3UlMjB1c2luZyUyMHRvJTIwYXZvaWQlMjBBSSUyMGxvY2slMjBpbiUzRiU3QyUzQ2ElMjBocmVmJTNEJTIyaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTQ3MDE0JTIyJTNFQ29tbWVudHMlM0MlMkZhJTNFJTdDRnJpJTJDJTIwMDElMjBKYW4lMjAyMDI3JTIwMTQlM0ExMiUzQTE5JTIwJTJCMDAwMA",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "pubDate": "Fri, 01 Jan 2027 14:12:19 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2027-01-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZvb29wc2llLmRldiUyRiU3Q2h0dHBzJTNBJTJGJTJGb29vcHNpZS5kZXYlMkYlN0NTaG93JTIwSE4lM0ElMjBPb09wc2llJTIwJUUyJTgwJTkzJTIwT3V0LW9mLW9yZGVyJTIwcGlwZWxpbmUlMjBzaW11bGF0b3IlMjBhbmQlMjBpbnRlcmFjdGl2ZSUyMGV4cGxvcmVyJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExNDY1NjYlMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAwMSUyMEphbiUyMDIwMjclMjAxMyUzQTI5JTNBMTklMjAlMkIwMDAw",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "pubDate": "Fri, 01 Jan 2027 13:29:19 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2027-01-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTQ2MzI4JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTQ2MzI4JTdDQXNrJTIwSE4lM0ElMjBXaGF0JTIwY2FyZWVyJTIwd2lsbCUyMHlvdSUyMHN3aXRjaCUyMHRvJTIwd2hlbiUyMEFJJTIwcmVwbGFjZXMlMjBkZXZlbG9wZXJzJTNGJTdDJTNDYSUyMGhyZWYlM0QlMjJodHRwcyUzQSUyRiUyRm5ld3MueWNvbWJpbmF0b3IuY29tJTJGaXRlbSUzRmlkJTNENTExNDYzMjglMjIlM0VDb21tZW50cyUzQyUyRmElM0UlN0NGcmklMkMlMjAwMSUyMEphbiUyMDIwMjclMjAxMyUzQTA0JTNBNDklMjAlMkIwMDAw",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "pubDate": "Fri, 01 Jan 2027 13:04:49 +0000",
+      "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2027-01-01-0.json"
+    },
+    {
+      "itemId": "aHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTQ0OTM1JTdDaHR0cHMlM0ElMkYlMkZuZXdzLnljb21iaW5hdG9yLmNvbSUyRml0ZW0lM0ZpZCUzRDUxMTQ0OTM1JTdDQXNrJTIwSE4lM0ElMjBXaGF0JTIwaGlkZGVuJTIwZ2VtcyUyMGRpZCUyMHlvdSUyMHNoaXAlMjBpbiUyMDIwMjYlM0YlN0MlM0NhJTIwaHJlZiUzRCUyMmh0dHBzJTNBJTJGJTJGbmV3cy55Y29tYmluYXRvci5jb20lMkZpdGVtJTNGaWQlM0Q1MTE0NDkzNSUyMiUzRUNvbW1lbnRzJTNDJTJGYSUzRSU3Q0ZyaSUyQyUyMDAxJTIwSmFuJTIwMjAyNyUyMDEwJTNBMDglM0EyNiUyMCUyQjAwMDA",
+      "title": "Ask HN: What hidden gems did you ship in 2026?",
+      "pubDate": "Fri, 01 Jan 2027 10:08:26 +0000",
       "source": "logs/https%3A%2F%2Fnews.ycombinator.com%2Frss/2027-01-01-0.json"
     }
   ]
